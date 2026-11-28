@@ -364,9 +364,9 @@
     "sourceUpdatedAt": "2026-11-28",
     "fullDescription": "Best graphics visual pack for Minecraft bedrock edition u can experience with a great lighting, inbuilt PBR pack and ultimate water with bright light and gre…",
     "detailsFiltered": false,
-    "publishedAt": "2025-07-21 12:24:54Z",
-    "updatedAt": "2026-11-27 01:56:31Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2025-07-21",
+    "updatedAt": "2026-11-28",
+    "detailsFetchedAt": "2026-11-28"
   },
   {
     "id": "seed-016",
@@ -2941,11 +2941,11 @@
     ],
     "imagesFetchedAt": "2026-11-27",
     "sourceUpdatedAt": "2026-11-28",
-    "fullDescription": "New Sun Texture and Reflection New Moon phases Added Particles PBR Textures Improved Water waves and Higher Quality now Fixed Pixelated water in some more scenarios Added Point lights Custom color json",
+    "fullDescription": "Infinity Visuals is a Vibrant Visuals pack for Minecraft Bedrock latest version to provide you all with a immersive visuals exprience, PBR, reflections, new…",
     "detailsFiltered": false,
-    "publishedAt": "2025-09-10 12:04:52Z",
-    "updatedAt": "2026-11-27 01:57:43Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2025-09-10",
+    "updatedAt": "2026-11-28",
+    "detailsFetchedAt": "2026-11-28"
   },
   {
     "id": "mcpedl-sepworks-rg-shader",
@@ -24772,7 +24772,7 @@
   {
     "id": "mcpedl-pandamines-3d-skin-layer",
     "title": "PandaMine's 3D Skin Layer | Skin Layers 3D A&S",
-    "author": "",
+    "author": ",text:\"On normal mode it dose not show the inner layer, but it works",
     "category": "その他",
     "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
     "sourceUrl": "https://mcpedl.com/pandamines-3d-skin-layer/",
@@ -24803,9 +24803,9 @@
     "imagesFetchedAt": "2026-11-27",
     "fullDescription": "Adds 3D Skin layer, supports 64x, 128x skins and supports Actions & Stuff and Vibrant Visuals.",
     "detailsFiltered": false,
-    "publishedAt": "2025-08-06 07:43:04Z",
-    "updatedAt": "2026-10-30 18:19:37Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2025-08-06",
+    "updatedAt": "2026-11-28",
+    "detailsFetchedAt": "2026-11-28"
   },
   {
     "id": "mcpedl-archived-visuals",
@@ -29715,9 +29715,9 @@
     "imagesFetchedAt": "2026-11-27",
     "fullDescription": "Ressourcepack made for the best PVP performance",
     "detailsFiltered": false,
-    "publishedAt": "2026-04-13 12:07:12Z",
-    "updatedAt": "2026-10-19 17:27:22Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-04-13",
+    "updatedAt": "2026-11-28",
+    "detailsFetchedAt": "2026-11-28"
   },
   {
     "id": "mcpedl-block-variations",
@@ -79503,8 +79503,8 @@
     "fullDescription": "Baku's Carnival Shader by Baku_Studio — Ultra cinematic Vibrant Visuals with strong golden sun rays, warm peach-orange atmosphere, rich emerald greens, soft…",
     "detailsFiltered": false,
     "publishedAt": "2026-09-01",
-    "updatedAt": "2026-09-01",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-11-28",
+    "detailsFetchedAt": "2026-11-28"
   },
   {
     "id": "mcpedl-war-world-z-menu-ui-92a3640b219b",
@@ -80810,8 +80810,8 @@
     "fullDescription": "Baku Abandoned City Shader by Baku_Studio – Soft cinematic Vibrant Visuals with warm sunlight, atmospheric haze, muted greens and ...",
     "detailsFiltered": false,
     "publishedAt": "2026-08-30",
-    "updatedAt": "2026-08-30",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-11-28",
+    "detailsFetchedAt": "2026-11-28"
   },
   {
     "id": "mcpedl-sirgato-better-ore-borders-c2f93ff32aaf",
@@ -86549,8 +86549,8 @@
     "fullDescription": "A cinematic golden-hour visual enhancement pack for Minecraft Bedrock’s Vibrant Visuals. It adds warm atmospheric lighting, volumetric golden haze, enhanced…",
     "detailsFiltered": false,
     "publishedAt": "2026-08-15",
-    "updatedAt": "2026-08-15",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-11-28",
+    "detailsFetchedAt": "2026-11-28"
   },
   {
     "id": "mcpedl-yellow-hearts-pro-71d86d2dc09d",
@@ -88500,8 +88500,8 @@
     "fullDescription": "General Improvements to GUI and various things, intended (but not limited) for improving the experience of the Hive multiplayer server.",
     "detailsFiltered": false,
     "publishedAt": "2026-06-19",
-    "updatedAt": "2026-09-12",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-11-28",
+    "detailsFetchedAt": "2026-11-28"
   },
   {
     "id": "mcpedl-cream-the-rabbit-4d-skin-cff0e343de23",
@@ -91199,8 +91199,8 @@
     "fullDescription": "Baku X Night is a Vibrant Visuals shader for Minecraft Bedrock that transforms the sky, lighting, fog, water, and atmosphere with vivid purple and magenta to…",
     "detailsFiltered": false,
     "publishedAt": "2026-07-28",
-    "updatedAt": "2026-09-19",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-11-28",
+    "detailsFetchedAt": "2026-11-28"
   },
   {
     "id": "mcpedl-boss-health-indicator-1eecf77081f1",
@@ -93519,8 +93519,8 @@
     "fullDescription": "Solo Leveling Animated UI Pack brings an epic anime battle to Minecraft's UI. Enjoy animated backgrounds across the Home Screen, Settings, and menus, featuri…",
     "detailsFiltered": false,
     "publishedAt": "2026-07-20",
-    "updatedAt": "2026-07-20",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-11-28",
+    "detailsFetchedAt": "2026-11-28"
   },
   {
     "id": "mcpedl-sakury-pvp-pack-5db63a9c6a49",
@@ -135644,6 +135644,11 @@
     "createdAt": "2026-11-28",
     "sourceUpdatedAt": "2026-11-28",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "Resource pack that adds a more attractive and saturated style to the user interface, with additional features.",
+    "detailsFiltered": false,
+    "publishedAt": "2025-09-17",
+    "updatedAt": "2026-11-28",
+    "detailsFetchedAt": "2026-11-28"
   }
 ]
