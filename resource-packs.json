@@ -361,7 +361,7 @@
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
     "imagesFetchedAt": "2026-11-27",
-    "sourceUpdatedAt": "2026-11-27",
+    "sourceUpdatedAt": "2026-11-28",
     "fullDescription": "Best graphics visual pack for Minecraft bedrock edition u can experience with a great lighting, inbuilt PBR pack and ultimate water with bright light and gre…",
     "detailsFiltered": false,
     "publishedAt": "2025-07-21 12:24:54Z",
@@ -2940,7 +2940,7 @@
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
     "imagesFetchedAt": "2026-11-27",
-    "sourceUpdatedAt": "2026-11-27",
+    "sourceUpdatedAt": "2026-11-28",
     "fullDescription": "New Sun Texture and Reflection New Moon phases Added Particles PBR Textures Improved Water waves and Higher Quality now Fixed Pixelated water in some more scenarios Added Point lights Custom color json",
     "detailsFiltered": false,
     "publishedAt": "2025-09-10 12:04:52Z",
@@ -24780,7 +24780,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-10-30",
-    "sourceUpdatedAt": "2026-10-30",
+    "sourceUpdatedAt": "2026-11-28",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1864/584/mcpedl-jpg.jpg",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1864/584/mcpedl-jpg.jpg",
@@ -29702,7 +29702,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-10-20",
-    "sourceUpdatedAt": "2026-10-19",
+    "sourceUpdatedAt": "2026-11-28",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1628/575/pvp-vanilla-cover-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1628/575/pvp-vanilla-cover-png.png",
@@ -79488,7 +79488,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-09-01",
-    "sourceUpdatedAt": "2026-09-01",
+    "sourceUpdatedAt": "2026-11-28",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1913/849/minecraft_shader_style_scene_render_202609011742.jpeg",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1913/849/minecraft_shader_style_scene_render_202609011742.jpeg",
@@ -80793,7 +80793,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-08-30",
-    "sourceUpdatedAt": "2026-08-30",
+    "sourceUpdatedAt": "2026-11-28",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1904/289/a-a_aa_aaaaa-_aaaa_aaaaaa_202608291814-jpeg.jpeg",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1904/289/a-a_aa_aaaaa-_aaaa_aaaaaa_202608291814-jpeg.jpeg",
@@ -86534,7 +86534,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-08-15",
-    "sourceUpdatedAt": "2026-08-15",
+    "sourceUpdatedAt": "2026-11-28",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1866/999/enhance_20260730140621353-jpg.jpg",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1866/999/enhance_20260730140621353-jpg.jpg",
@@ -88484,7 +88484,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-09-12",
-    "sourceUpdatedAt": "2026-11-27",
+    "sourceUpdatedAt": "2026-11-28",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1744/218/image_2026-06-19_145317658-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1744/218/image_2026-06-19_145317658-png.png",
@@ -91185,7 +91185,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-09-19",
-    "sourceUpdatedAt": "2026-09-19",
+    "sourceUpdatedAt": "2026-11-28",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1825/158/img_20260724231548007-jpg.jpg",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1825/158/img_20260724231548007-jpg.jpg",
@@ -93505,7 +93505,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-07-20",
-    "sourceUpdatedAt": "2026-07-20",
+    "sourceUpdatedAt": "2026-11-28",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1806/411/mcpeuday-com_on_image_2k_202607201448-jpeg.jpeg",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1806/411/mcpeuday-com_on_image_2k_202607201448-jpeg.jpeg",
@@ -135630,5 +135630,20 @@
     "detailsFiltered": true,
     "detailsFetchedAt": "2026-11-28",
     "imagesFetchedAt": "2026-11-28"
+  },
+  {
+    "id": "mcpedl-lapis-lazuli-ui-pack-d60533968f6f",
+    "title": "Lapis Lazuli UI Pack v2.0",
+    "author": "",
+    "category": "UI・テーマ",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/lapis-lazuli-ui-pack/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-11-28",
+    "sourceUpdatedAt": "2026-11-28",
+    "thumbnailUrl": "",
+    "galleryImages": []
   }
 ]
