@@ -33,7 +33,7 @@ class ApiError extends Error{constructor(message,status=0){super(message);this.n
 async function api(path){
  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),6000);
  try{
-  const response=await fetch(API+path,{method:"GET",headers:{Authorization:"Bearer "+token,Accept:"application/json"},cache:"no-store",signal:controller.signal});
+  const response=await fetch(API+path,{method:"GET",headers:{...(token?{Authorization:"Bearer "+token}:{}),Accept:"application/json"},cache:"no-store",credentials:"include",signal:controller.signal});
   let data;try{data=await response.json();}catch{throw new ApiError("サーバーから正しいJSON応答がありません。",response.status);}
   if(!response.ok)throw new ApiError(data?.error||("APIエラー（HTTP "+response.status+"）"),response.status);
   return data;
@@ -251,13 +251,13 @@ async function renderPage(){
 }
 function pageFromHash(){const p=location.hash.replace(/^#/,"");return ["overview","updates","debug","storage","access"].includes(p)?p:"overview";}
 async function init(){
- if(!token){location.href="index.html";return;}
+ 
  try{await api("/api/admin/session");}
  catch(error){
   if(error.status===401){clearSavedAdminToken();location.href="index.html";return;}
   status(error.message,"error");$("pageContent").innerHTML=failurePanel(error);return;
  }
- $("logoutBtn")?.addEventListener("click",async()=>{try{await fetch(API+"/api/admin/logout",{method:"POST",headers:{Authorization:"Bearer "+token,Accept:"application/json"}});}catch{}clearSavedAdminToken();location.href="index.html";});
+ $("logoutBtn")?.addEventListener("click",async()=>{try{await fetch(API+"/api/admin/logout",{method:"POST",headers:{...(token?{Authorization:"Bearer "+token}:{}),Accept:"application/json"},credentials:"include"});}catch{}clearSavedAdminToken();location.href="index.html";});
  $("refreshBtn")?.addEventListener("click",()=>renderPage());
  document.querySelectorAll("[data-nav]").forEach(a=>a.addEventListener("click",e=>{
   e.preventDefault();const next=a.dataset.nav;
