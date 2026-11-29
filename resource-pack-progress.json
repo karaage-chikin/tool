@@ -1,12 +1,12 @@
 {
   "schema": 2,
-  "updatedAt": "2026-11-29T02:21:38.899Z",
+  "updatedAt": "2026-11-29T02:22:50.196Z",
   "status": "running",
   "runStartedAt": "2026-11-29T02:21:03.277Z",
   "runFinishedAt": null,
   "baselineCount": 4651,
   "currentCount": 4651,
-  "stage": "MCPEDL収集完了・追加サイト収集中",
+  "stage": "追加サイト収集完了・説明情報取得中",
   "stageHistory": [
     {
       "at": "2026-11-29T02:21:03.277Z",
@@ -16,6 +16,11 @@
     {
       "at": "2026-11-29T02:21:38.899Z",
       "stage": "MCPEDL収集完了・追加サイト収集中",
+      "count": 4651
+    },
+    {
+      "at": "2026-11-29T02:22:50.196Z",
+      "stage": "追加サイト収集完了・説明情報取得中",
       "count": 4651
     }
   ],
@@ -720,5 +725,58 @@
         }
       ]
     }
-  ]
+  ],
+  "sourceStats": {
+    "MCPEDL category listing": {
+      "scanned": 0,
+      "added": 0,
+      "updated": 0,
+      "removed": 0
+    },
+    "MCPEDL REST API": {
+      "scanned": 0,
+      "added": 0,
+      "duplicates": 0,
+      "tooOld": 0,
+      "noDate": 0,
+      "notBedrock": 0,
+      "errors": 1
+    },
+    "GitHub": {
+      "scanned": 32,
+      "added": 0,
+      "duplicates": 2,
+      "tooOld": 0,
+      "noDate": 0,
+      "notBedrock": 1,
+      "errors": 29
+    },
+    "ModBay": {
+      "scanned": 64,
+      "added": 0,
+      "duplicates": 158,
+      "tooOld": 4,
+      "noDate": 62,
+      "notBedrock": 0,
+      "errors": 0
+    },
+    "Planet Minecraft": {
+      "scanned": 0,
+      "added": 0,
+      "duplicates": 0,
+      "tooOld": 0,
+      "noDate": 0,
+      "notBedrock": 0,
+      "errors": 1
+    },
+    "CurseForge": {
+      "scanned": 0,
+      "added": 0,
+      "duplicates": 23,
+      "tooOld": 0,
+      "noDate": 227,
+      "notBedrock": 0,
+      "errors": 0
+    }
+  }
 }
