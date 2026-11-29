@@ -11466,7 +11466,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-18",
-    "sourceUpdatedAt": "2026-11-18",
+    "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "https://cdn.mcpedl.com/web/content/logo.png",
     "galleryImages": [
       "https://cdn.mcpedl.com/web/content/logo.png",
@@ -11475,12 +11475,16 @@
       "https://media.forgecdn.net/attachments/1874/141/picsart_26-08-17_17-38-56-179_copy_4096x2305-jpg.jpeg",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-11-29",
     "fullDescription": "Works on every servers. Find Rare ores easily.",
     "detailsFiltered": false,
-    "publishedAt": "2026-05-22 09:11:38Z",
-    "updatedAt": "2026-11-18 04:21:13Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-05-22",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T18:33:46.466Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T18:33:47.854Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-cobalt-ui",
@@ -23371,26 +23375,30 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-02",
-    "sourceUpdatedAt": "2026-11-02",
+    "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1921/470/47329-jpg.jpg",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1921/470/47329-jpg.jpg",
       "https://cdn.mcpedl.com/web/content/logo.png",
-      "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
       "https://media.forgecdn.net/attachments/1308/602/mcpedl.png",
-      "https://r2.mcpedl.com/submissions/129006/100/file00000000d80061f6843ff3d8328177d8conversationid67f9aeb3ee4c800c855f80c9f2da6daemessageid365a926ca9a441ffadf3c5f8302bed02_1-520x245.png",
+      "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
+      "https://media.forgecdn.net/attachments/2161/549/screenshot_20261107_102022_minecraft-jpg.jpg",
       "https://r2.mcpedl.com/users/5655417/ad67624039538a06cde7f35d3de19a85.png",
       "https://r2.mcpedl.com/users/5801450/7eda218cac5b9b7ff95e2950ec8338cb.png",
       "https://r2.mcpedl.com/users/5162311/59830dcb166c74ad3af7edc73cd7213a.png",
       "https://r2.mcpedl.com/users/4364816/0cb170995e31822a09310b476ac1307c.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-11-29",
     "fullDescription": "Aesthetic Fantasy shader variant of newb with softlighting, colorful night sky, and reflective ground for Minecraft Bedrock edition",
     "detailsFiltered": false,
-    "publishedAt": "2026-07-18 08:41:33Z",
-    "updatedAt": "2026-11-02 04:48:34Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-07-18",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T18:33:46.634Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T18:33:47.855Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-vanilla-ragdoll",
