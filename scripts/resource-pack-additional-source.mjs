@@ -150,8 +150,19 @@ function cardTitle($,a){
 }
 async function processListingCandidates(provider,candidates,base){
  let added=0;
- for(let i=0;i<candidates.length&&added<maxNew;i+=5){
-  const batch=candidates.slice(i,i+5);
+ const eligible=[];
+ for(const candidate of candidates){
+  const listedDate=cardDateFromCard(candidate.$,candidate.card);
+  if(listedDate&&listedDate<cutoff){stats[provider].tooOld++;continue;}
+  const key=titleKey(candidate.title);
+  if(knownUrls.has(normalizeSourceUrl(candidate.href))||knownTitles.has(key)||isRestricted(candidate.title,candidate.href)){
+   stats[provider].duplicates++;continue;
+  }
+  eligible.push(candidate);
+ }
+ liveLog("candidate_filter",provider,{listed:candidates.length,eligible:eligible.length,skipped:candidates.length-eligible.length});
+ for(let i=0;i<eligible.length&&added<maxNew;i+=5){
+  const batch=eligible.slice(i,i+5);
   const results=await Promise.all(batch.map(c=>addExternal(provider,c.href,c.title,c.$,c.card,base)));
   added+=results.filter(Boolean).length;
   await wait(350);
@@ -196,48 +207,59 @@ async function scanMcpedlRest(){
 
 async function scanGithubRepos(){
  const provider="GitHub",st=stats[provider];let added=0;
- const vettedRepos=["Faithful-Resource-Pack/Faithful-32x-Bedrock"];
- for(const fullName of vettedRepos){
+ const queryTerms=["bedrock resource pack","mcpe texture pack","minecraft bedrock texture pack"];
+ const repoMap=new Map();
+ const addRepo=repo=>{if(repo?.full_name&&!repoMap.has(repo.full_name.toLowerCase()))repoMap.set(repo.full_name.toLowerCase(),repo);};
+ for(const term of queryTerms){
+  for(let page=1;page<=3;page++){
+   const q=encodeURIComponent(term+" in:name,description,readme pushed:>="+cutoff.toISOString().slice(0,10));
+   const url="https://api.github.com/search/repositories?q="+q+"&sort=updated&order=desc&per_page=100&page="+page;
+   try{
+    const payload=JSON.parse(await fetchText(url,"application/vnd.github+json"));
+    const items=Array.isArray(payload.items)?payload.items:[];
+    for(const repo of items)addRepo(repo);
+    liveLog("discovery_result",provider,{query:term,page,found:items.length,totalUnique:repoMap.size});
+    if(items.length<100)break;
+   }catch(error){
+    st.errors++;liveLog("discovery_error",provider,{query:term,page,reason:String(error?.message||error).slice(0,180)});break;
+   }
+  }
+ }
+ const candidates=[...repoMap.values()].filter(repo=>{
+  const updated=parseDate(repo.pushed_at||repo.updated_at);
+  const evidence=(clean(repo.name)+" "+clean(repo.description)+" "+(Array.isArray(repo.topics)?repo.topics.join(" "):"")).toLowerCase();
+  return updated&&updated>=cutoff&&!repo.archived&&!repo.fork&&/(bedrock|mcpe)/.test(evidence)&&/(resource.?pack|texture.?pack)/.test(evidence)&&!isRestricted(repo.name,repo.description,repo.html_url);
+ }).slice(0,300);
+ liveLog("discovery_candidates",provider,{repositories:candidates.length,uniqueRepositories:repoMap.size});
+ async function verifyRepo(repo){
   st.scanned++;
+  const updated=parseDate(repo.pushed_at||repo.updated_at),repoUrl=String(repo.html_url||""),canonical=normalizeSourceUrl(repoUrl);
+  if(!canonical||knownUrls.has(canonical)){st.duplicates++;return false;}
   try{
-   const repo=JSON.parse(await fetchText("https://api.github.com/repos/"+fullName,"application/vnd.github+json"));
-   const updated=parseDate(repo.pushed_at||repo.updated_at);
-   if(!updated){st.noDate++;continue;}
-   if(updated<cutoff){st.tooOld++;continue;}
-   const topics=Array.isArray(repo.topics)?repo.topics.join(" "):"";
-   const evidence=(clean(repo.description)+" "+topics).toLowerCase();
-   if(repo.archived||!/(bedrock|mcpe)/.test(evidence)||!/(resource.?pack|texture.?pack)/.test(evidence)||isRestricted(repo.name,repo.description,topics,repo.html_url)){st.notBedrock++;continue;}
-   const repoUrl=String(repo.html_url||"");
-   const canonical=normalizeSourceUrl(repoUrl);
-   if(!canonical||knownUrls.has(canonical)){st.duplicates++;continue;}
-   const rootUrl="https://api.github.com/repos/"+fullName+"/contents?ref="+encodeURIComponent(repo.default_branch||"main");
-   const root=JSON.parse(await fetchText(rootUrl,"application/vnd.github+json"));
-   if(!Array.isArray(root)){st.notBedrock++;continue;}
-   const manifestFile=root.find(x=>x.type==="file"&&x.name.toLowerCase()==="manifest.json");
-   if(!manifestFile){st.notBedrock++;continue;}
-   const rawBase="https://raw.githubusercontent.com/"+fullName+"/"+encodeURIComponent(repo.default_branch||"main")+"/";
+   const branch=repo.default_branch||"main";
+   const rawBase="https://raw.githubusercontent.com/"+repo.full_name+"/"+encodeURIComponent(branch)+"/";
    const manifest=JSON.parse(await fetchText(rawBase+"manifest.json","application/json"));
    const resourceModule=Array.isArray(manifest.modules)&&manifest.modules.some(m=>m?.type==="resources");
    const finalTitle=clean(manifest.header?.name||repo.name).replace(/[-_]+/g," ").slice(0,160);
    const description=clean(manifest.header?.description||repo.description).slice(0,1200);
-   if(!resourceModule||isRestricted(finalTitle,description,topics,repoUrl)){st.notBedrock++;continue;}
+   if(!resourceModule||!updated||updated<cutoff||isRestricted(finalTitle,description,repo.topics?.join(" ")||"",repoUrl)){st.notBedrock++;return false;}
    const key=titleKey(finalTitle);
-   if(!key||knownTitles.has(key)){st.duplicates++;continue;}
-   const icon=root.find(x=>x.type==="file"&&x.name.toLowerCase()==="pack_icon.png");
-   const image=icon?safeImage(rawBase+"pack_icon.png",repoUrl):"";
-   const record=makeRecord(provider,repoUrl,finalTitle,repo.owner?.login||"",description,updated,image);
-   if(knownIds.has(record.id)){st.duplicates++;continue;}
+   if(!key||knownTitles.has(key)){st.duplicates++;return false;}
+   const record=makeRecord(provider,repoUrl,finalTitle,repo.owner?.login||"",description,updated,"");
+   if(knownIds.has(record.id)){st.duplicates++;return false;}
    packs.push(record);knownUrls.add(canonical);knownTitles.add(key);knownIds.add(record.id);
-   st.added++;added++;
-   liveLog("candidate_added",provider,{title:finalTitle,sourceUrl:repoUrl,hasImage:Boolean(image),updatedAt:updated.toISOString().slice(0,10)});
+   st.added++;added++;liveLog("candidate_added",provider,{title:finalTitle,sourceUrl:repoUrl,hasImage:false,updatedAt:updated.toISOString().slice(0,10)});
+   return true;
   }catch(error){
-   st.errors++;liveLog("candidate_skipped",provider,{repository:fullName,reason:"GitHub manifest/metadata verification failed"});
-   console.log("GitHub repository skipped:",fullName,error?.message||error);
+   st.errors++;liveLog("candidate_skipped",provider,{repository:repo.full_name,reason:"Recent repository did not expose a valid root Bedrock resource manifest"});return false;
   }
+ }
+ for(let i=0;i<candidates.length;i+=8){
+  await Promise.all(candidates.slice(i,i+8).map(verifyRepo));
+  if(i+8<candidates.length)await wait(250);
  }
  return added;
 }
-
 async function scanHtmlSource(provider){
  let added=0,stale=0;
  for(let pageNo=1;pageNo<=maxPages&&added<maxNew;pageNo++){
