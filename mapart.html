@@ -2044,7 +2044,7 @@
         for (let x = 0; x < MAP_SIZE; x++) {
           const idx = (y * MAP_SIZE + x) * 4;
           let r = work[idx], g = work[idx + 1], b = work[idx + 2];
-          if(ditherMethod==="ordered"){const mt=[[0,8,2,10],[12,4,14,6],[3,11,1,9],[15,7,13,5]],t=(mt[y%4][x%4]-7.5)*strength*3.2;r=clamp(r+t);g=clamp(g+t);b=clamp(b+t);}
+          if(ditherMethod==="ordered"){const mt=[[0,8,2,10],[12,4,14,6],[3,11,1,9],[15,7,13,5]],here=edgeLuma[y*MAP_SIZE+x],left=x?edgeLuma[y*MAP_SIZE+x-1]:here,up=y?edgeLuma[(y-1)*MAP_SIZE+x]:here,edge=Math.max(Math.abs(here-left),Math.abs(here-up)),protect=1-.8*Math.min(1,edge/64),t=(mt[y%4][x%4]-7.5)*strength*3.2*protect;r=clamp(r+t);g=clamp(g+t);b=clamp(b+t);}
           const matched = findClosestBlockLab(r, g, b, activeBlocks);
           grid[y * MAP_SIZE + x] = matched;
           counts.set(matched.id, (counts.get(matched.id) || 0) + 1);
@@ -2892,16 +2892,22 @@
       finally{if(runId===window.__mapartOptimizationRun){btn.disabled=false;cancel.hidden=true;bar.hidden=true;}}
     }
 
-    function evaluateOptimizationCandidateFallback(source,blocks,p){
-      const N=128,total=N*N,work=new Float32Array(total*3),sourceL=new Float32Array(total),outputRGB=new Uint8Array(total*3),originalBlurLab=new Array(total);let error=0,blurError=0;
+    const originalBlurLabCache=new WeakMap();
+    function getOriginalBlurLab(source){
+      let cached=originalBlurLabCache.get(source);if(cached)return cached;
+      const N=128,out=new Array(N*N);
       for(let y=0;y<N;y++)for(let x=0;x<N;x++){
         let r=0,g=0,b=0,wSum=0;
         for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++){
           const xx=Math.max(0,Math.min(N-1,x+dx)),yy=Math.max(0,Math.min(N-1,y+dy)),w=(dx===0?2:1)*(dy===0?2:1),q=(yy*N+xx)*4;
           r+=source[q]*w;g+=source[q+1]*w;b+=source[q+2]*w;wSum+=w;
         }
-        originalBlurLab[y*N+x]=rgbToLab(r/wSum,g/wSum,b/wSum);
+        out[y*N+x]=rgbToLab(r/wSum,g/wSum,b/wSum);
       }
+      originalBlurLabCache.set(source,out);return out;
+    }
+    function evaluateOptimizationCandidateFallback(source,blocks,p){
+      const N=128,total=N*N,work=new Float32Array(total*3),sourceL=new Float32Array(total),outputRGB=new Uint8Array(total*3),originalBlurLab=getOriginalBlurLab(source);let error=0,blurError=0;
       for(let i=0;i<total;i++){const q=i*4,z=i*3,v=adjustRgbForCandidate(source[q],source[q+1],source[q+2],p);work[z]=v[0];work[z+1]=v[1];work[z+2]=v[2];sourceL[i]=.2126*source[q]+.7152*source[q+1]+.0722*source[q+2];}
       if(p.sharpness>0){
         const original=new Float32Array(work),amount=p.sharpness/100*1.15;
