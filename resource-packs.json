@@ -151299,5 +151299,20 @@
     "imagesAttemptedAt": "2026-11-29T13:48:54.157Z",
     "imagesAttemptedSourceUpdatedAt": "2026-11-29",
     "imagesFetchedAt": "2026-11-29"
+  },
+  {
+    "id": "curseforge-leovisuals-d88b546d7b5f",
+    "title": "LeoVisuals",
+    "author": "",
+    "category": "シェーダー",
+    "description": "A Minecraft Vibrant Visuals resource pack inspired by GTA 6 1 Downloads | Texture Packs",
+    "sourceUrl": "https://curseforge.com/minecraft-bedrock/texture-packs/leovisuals/",
+    "compatibility": "Bedrock Edition（対応バージョンは配布元で確認）",
+    "source": "CurseForge",
+    "sourceType": "automatic",
+    "createdAt": "2026-11-28",
+    "sourceUpdatedAt": "2026-11-28",
+    "thumbnailUrl": "",
+    "galleryImages": []
   }
 ]
