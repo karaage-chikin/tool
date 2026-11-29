@@ -102,9 +102,9 @@ function uiAdd(type){
 }
 function uiClamp(n){n.x=Math.max(0,Math.min(720-n.w,Math.round(+n.x||0)));n.y=Math.max(0,Math.min(480-n.h,Math.round(+n.y||0)));n.w=Math.max(1,Math.min(720,Math.round(+n.w||1)));n.h=Math.max(1,Math.min(480,Math.round(+n.h||1)));n.x=Math.min(n.x,720-n.w);n.y=Math.min(n.y,480-n.h)}
 const UI_SCREEN_TARGETS={hud:{path:'ui/hud_screen.json',namespace:'hud',insert:'root_panel',label:'HUD'},inventory:{path:'ui/inventory_screen.json',namespace:'crafting',insert:'recipe_inventory_screen_content',label:'インベントリ'},title:{path:'ui/start_screen.json',namespace:'start',insert:'start_screen_content',label:'タイトル・メニュー'},pause:{path:'ui/pause_screen.json',namespace:'pause',insert:'pause_screen_content',label:'ポーズ'},settings:{path:'ui/settings_screen.json',namespace:'settings',insert:'settings_screen_base@settings_common.screen_base',label:'設定'},chat:{path:'ui/chat_screen.json',namespace:'chat',insert:'chat_screen_content',label:'チャット'},crafting:{path:'ui/inventory_screen.json',namespace:'crafting',insert:['work_bench_panel_3x3','crafting_panel_2x2'],label:'作業台・クラフト'},container:{path:'ui/chest_screen.json',namespace:'chest',insert:['small_chest_panel','large_chest_panel','ender_chest_panel','shulker_box_panel','barrel_panel'],label:'チェスト・コンテナ'}};
-function uiSelectedTargets(){if($('#uiApplyAllScreens')?.checked)return Object.keys(UI_SCREEN_TARGETS);const el=$('#uiTarget');return el&&UI_SCREEN_TARGETS[el.value]?[el.value]:['hud']}
-function uiActiveTarget(){return uiSelectedTargets()[0]||'hud'}
-function uiSetTargetSelection(keys){const el=$('#uiTarget');if(!el)return;const wanted=new Set(keys);[...el.options].forEach(o=>o.selected=wanted.has(o.value));uiTargetChanged()}
+function uiActiveTarget(){const el=$('#uiTarget');return el&&UI_SCREEN_TARGETS[el.value]?el.value:'hud'}
+function uiSelectedTargets(){return $('#uiApplyAllScreens')?.checked?Object.keys(UI_SCREEN_TARGETS):[uiActiveTarget()]}
+function uiSetTargetSelection(keys){const el=$('#uiTarget');if(!el)return;const list=Array.isArray(keys)?keys:[];$('#uiApplyAllScreens').checked=list.length>1;el.value=list[0]||'hud';uiTargetChanged()}
 function uiTargetChanged(){const key=uiActiveTarget(),cfg=UI_SCREEN_TARGETS[key];$('#uiNamespace').value=cfg.namespace;$('#uiJsonPath').value=cfg.path;if(uiStage){uiStage.setAttribute('data-screen-label',cfg.label+' 見本');uiStage.dataset.screen=key;if(typeof uiNodes!=='undefined')uiRender()}}
 let uiJsonTargetKey='hud';
 function uiMakeJson(targetKey=uiActiveTarget()){
@@ -190,7 +190,7 @@ if(uiEditor){
  const endDrag=()=>{uiDrag=null};uiStage.addEventListener('pointerup',endDrag);uiStage.addEventListener('pointercancel',endDrag);
  const bindProp=(id,key,convert)=>$('#'+id).addEventListener('input',e=>{const n=uiNodes[uiSelected];if(!n)return;n[key]=convert?convert(e.target.value):e.target.value;if(['x','y','w','h'].includes(key))uiClamp(n);uiRender()});
  bindProp('uiNodeName','name');bindProp('uiNodeType','type');bindProp('uiNodeX','x',Number);bindProp('uiNodeY','y',Number);bindProp('uiNodeW','w',Number);bindProp('uiNodeH','h',Number);bindProp('uiNodeText','text');bindProp('uiNodeTexture','texture');bindProp('uiNodeExtra','extra');
- $('#uiTarget').onchange=()=>{uiTargetChanged();uiStatus.textContent=UI_SCREEN_TARGETS[uiActiveTarget()].label+'の見本に切り替えました。青い枠のパーツを追加してください。'};
+ $('#uiTarget').onchange=()=>{uiTargetChanged();uiStatus.textContent=UI_SCREEN_TARGETS[uiActiveTarget()].label+'の見本に切り替えました。青い枠のパーツを追加してください。'};$('#uiApplyAllScreens').onchange=()=>{uiStatus.textContent=$('#uiApplyAllScreens').checked?'全8画面へ同じパーツを出力します。':'選択中の画面だけに出力します。'};
  $('#uiGenerateJson').onclick=uiSyncJson;
  $('#uiLoadJsonVisual').onclick=()=>{try{uiParseVisual(JSON.parse(uiEditor.value))}catch(err){uiStatus.textContent='配置読み込み失敗：'+err.message}};
  $('#uiJsonFile').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{uiEditor.value=await f.text();$('#uiJsonPath').value='ui/'+f.name.replace(/[^a-z0-9_.-]/gi,'_');uiJsonTargetKey=uiActiveTarget();uiStatus.textContent='JSONを読み込みました。必要なら「JSONから配置を読み込む」を押してください。'}catch(err){uiStatus.textContent='読み込み失敗：'+err.message}};
