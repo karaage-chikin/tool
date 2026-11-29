@@ -151266,6 +151266,13 @@
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "Resource pack that adds a more colorful and lively style to the user interface, with extra features.",
+    "detailsFiltered": false,
+    "publishedAt": "2025-07-31",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T13:48:51.003Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   }
 ]
