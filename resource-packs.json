@@ -72300,8 +72300,10 @@
     "fullDescription": "A lightly enhanced version of Newb X with brighter sun, richer fog colors, and more vibrant environment textures. Made for that extra glow & color feel while…",
     "detailsFiltered": false,
     "publishedAt": "2026-09-18",
-    "updatedAt": "2026-09-18",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T08:44:50.259Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-smooth-pixels-pack-f3cd8a7b466f",
