@@ -135587,7 +135587,7 @@
       "https://cdn.mcpedl.com/web/content/logo.png",
       "https://media.forgecdn.net/attachments/2259/744/thumbnail-png.png",
       "https://media.forgecdn.net/attachments/2259/79/thumbnail-png.png",
-      "https://media.forgecdn.net/attachments/1839/95/captura-de-pantalla-2026-08-02-150145-png.png",
+      "https://media.forgecdn.net/attachments/2215/8/thumbnail-png.png",
       "https://r2.mcpedl.com/users/4474999/3c7d185a8bd6e99b9cf72ed6a3d7ee98.png",
       "https://r2.mcpedl.com/users/1144768/36407e0fa76880c7be5c42caf10bc1d8.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
@@ -135597,7 +135597,7 @@
     "publishedAt": "2025-09-17",
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
-    "imagesFetchedAt": "2026-11-28"
+    "imagesFetchedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-ethercraft-dream-dimension-b48af24bba6e",
@@ -135611,13 +135611,29 @@
     "sourceType": "automatic",
     "createdAt": "2026-11-28",
     "sourceUpdatedAt": "2026-11-28",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/1848/496/mcpedl-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/1848/496/mcpedl-png.png",
+      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://media.forgecdn.net/attachments/1911/510/mcpedl-png.png",
+      "https://media.forgecdn.net/attachments/1523/799/mcpdel-png.png",
+      "https://r2.mcpedl.com/submissions/32551/113/packicon_1-520x245.png",
+      "https://r2.mcpedl.com/users/5702846/5a6739690bdf6e54959e8435aecf04e5.png",
+      "https://r2.mcpedl.com/users/3935293/dd6fa84456edb87a027946a8050a1d77.png",
+      "https://r2.mcpedl.com/users/3592585/c087111ff31f113b436a19c049480317.png",
+      "https://r2.mcpedl.com/users/5082649/c454fb3bc20965fd0e5a7a403444da36.png",
+      "https://r2.mcpedl.com/users/4982070/40ac71c4aa7368aa8214a72f0c5b8f83.png",
+      "https://r2.mcpedl.com/users/239859/e61afb4e9e50409c3cf6170dcc3554a9.png",
+      "https://r2.mcpedl.com/users/197827/927304b306586c8fba1d6f5f0a404bb8.png",
+      "https://r2.mcpedl.com/users/4979119/8b78fdcb2c48610746414d803d195545.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
     "fullDescription": "",
     "detailsFiltered": true,
     "publishedAt": "2026-07-31",
     "updatedAt": "2026-11-28",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "imagesFetchedAt": "2026-11-29"
   },
   {
     "id": "github-chest-overlay-69a49dcef52c",
@@ -135667,12 +135683,23 @@
     "sourceType": "automatic",
     "createdAt": "2025-11-29",
     "sourceUpdatedAt": "2025-11-29",
-    "thumbnailUrl": "https://modbay.org/uploads/fotos/foto_4084.webp?1764426610",
+    "thumbnailUrl": "https://modbay.org/uploads/posts/2025-12/3e18ce63a4_minatlikha-filipino-language-cover.webp",
     "galleryImages": [
-      "https://modbay.org/uploads/fotos/foto_4084.webp?1764426610"
+      "https://modbay.org/uploads/posts/2025-12/3e18ce63a4_minatlikha-filipino-language-cover.webp",
+      "https://modbay.org/templates/Modbay2/images/logo_s.png",
+      "https://modbay.org/uploads/posts/2025-11/medium/59ad6f5b29dff_minatlikha-filipino-language-screenshot.webp",
+      "https://modbay.org/uploads/posts/2025-12/medium/c5523b891b_minatlikha-filipino-language.webp",
+      "https://modbay.org/uploads/posts/2025-11/medium/f1772a44885c8_minatlikha-filipino-language-screenshot.webp",
+      "https://modbay.org/uploads/posts/2025-11/medium/33010491d023f_minatlikha-filipino-language-screenshot.webp",
+      "https://modbay.org/uploads/posts/2026-06/fde28f68d7_classic-textures-fix-cover.webp",
+      "https://modbay.org/uploads/posts/2025-05/73a66f0d36_vanilla-rtx-texture-pack-cover.webp",
+      "https://modbay.org/uploads/posts/2024-04/overgrown-a-nature-overhaul-main-cover.webp",
+      "https://modbay.org/uploads/posts/2024-12/vanilla-pbr-v2-10-cover.webp",
+      "https://modbay.org/uploads/posts/2025-01/gui-overhaul-main-cover.webp"
     ],
     "fullDescription": "",
     "detailsFiltered": true,
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "imagesFetchedAt": "2026-11-29"
   }
 ]
