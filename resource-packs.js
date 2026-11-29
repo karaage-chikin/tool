@@ -10,7 +10,15 @@ function clearSavedAdminToken(){
  try{localStorage.removeItem(TOKEN_KEY);localStorage.removeItem(TOKEN_EXPIRY_KEY);}catch{}
  try{sessionStorage.removeItem(TOKEN_KEY);sessionStorage.removeItem(TOKEN_EXPIRY_KEY);}catch{}
 }
-function getSavedAdminToken(){clearSavedAdminToken();return "";}
+function getSavedAdminToken(){
+ try{
+  const value=sessionStorage.getItem(TOKEN_KEY)||"",expires=Number(sessionStorage.getItem(TOKEN_EXPIRY_KEY)||0);
+  if(!/^[A-Za-z0-9_.-]{20,2048}$/.test(value)||!Number.isFinite(expires)||expires<=Date.now()){
+   sessionStorage.removeItem(TOKEN_KEY);sessionStorage.removeItem(TOKEN_EXPIRY_KEY);return "";
+  }
+  return value;
+ }catch{return "";}
+}
 
 let imageOffset = 0, packs = [], seedPacks = [], deletedPackIds = new Set(), galleryPollTimer = 0, activeCategory = "すべて", favoritesOnly = false, currentPage = 1, pageSize = 60, searchTimer = 0, suggestionActiveIndex = -1, modalReturnFocus = null, token = getSavedAdminToken(), currentModalId = null, currentGalleryImages = [], favoriteStorageAvailable = true, galleryPollEtag = "";
 const volatileFavorites = new Set();
