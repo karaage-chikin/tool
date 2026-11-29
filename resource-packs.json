@@ -151192,5 +151192,20 @@
     "imagesAttemptedAt": "2026-11-29T13:08:35.142Z",
     "imagesAttemptedSourceUpdatedAt": "2026-11-29",
     "imagesFetchedAt": "2026-11-29"
+  },
+  {
+    "id": "curseforge-click-sounds-6b0fa7d3c2bd",
+    "title": "Click Sounds",
+    "author": "",
+    "category": "サウンド",
+    "description": "This pack adds Clicking Sounds in the game. 0 Downloads | Texture Packs",
+    "sourceUrl": "https://curseforge.com/minecraft-bedrock/texture-packs/click-sounds/",
+    "compatibility": "Bedrock Edition（対応バージョンは配布元で確認）",
+    "source": "CurseForge",
+    "sourceType": "automatic",
+    "createdAt": "2026-11-28",
+    "sourceUpdatedAt": "2026-11-28",
+    "thumbnailUrl": "",
+    "galleryImages": []
   }
 ]
