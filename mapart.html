@@ -416,16 +416,6 @@
       cursor: pointer;
     }
     .map-block-tile.is-unknown .map-block-name { color: var(--subtext); }
-    .map-block-tile input {
-      position: absolute;
-      top: 1px;
-      left: 1px;
-      width: 12px;
-      height: 12px;
-      margin: 0;
-      accent-color: #48d36b;
-      cursor: pointer;
-    }
     .map-block-tile.is-off { opacity: .38; }
     .map-block-tile.is-unknown { cursor: not-allowed; opacity: .35; }
     .map-color-unknown-heading {
@@ -777,7 +767,7 @@
           <h2>1. 画像アップロード</h2>
           <div class="field"><label>元画像を選択（128×128に変換）</label>
             <div class="image-upload-area" id="imageUploadArea">
-              <input type="file" id="imageInput" accept="image/*,.heic,.heif" aria-label="画像ファイルを選択">
+              <input type="file" id="imageInput" accept="image/png,image/jpeg,image/webp,image/gif,image/bmp,image/avif" aria-label="画像ファイルを選択">
               <span id="selectedImageName" class="selected-image-name" aria-live="polite">画像が選択されていません</span>
               <div class="upload-hint">ここに画像をドラッグ＆ドロップすることもできます</div>
             </div>
@@ -2456,6 +2446,7 @@
       errorBox.hidden = true; errorBox.textContent = "";
       if (!file) return;
       const name = file.name || "選択した画像";
+      if (/\.(heic|heif)$/i.test(name) || /image\/(heic|heif)/i.test(file.type || "")) { errorBox.hidden=false; errorBox.textContent="HEIC / HEIF形式は直接読み込めない場合があります。JPEGまたはPNGに変換してから選択してください。"; return; }
       const allowedType = ["image/png", "image/jpeg", "image/webp", "image/gif", "image/bmp", "image/avif"].includes((file.type || "").toLowerCase());
       const extensionAllowed = /\.(png|jpe?g|webp|gif|bmp|avif)$/i.test(name);
       if (file.size > MAX_IMAGE_FILE_BYTES) {
@@ -2841,12 +2832,12 @@
       for(let i=0;i<candidates.length;i++){
         const value=evaluateOptimizationCandidateFallback(source,blocks,candidates[i]);
         if(value<score){score=value;best=candidates[i];}
-        if(i%2===0){progress(i+1,candidates.length,label+"（代替）");await new Promise(r=>setTimeout(r,0));}
+        if(i%12===0){progress(i+1,candidates.length,label+"（代替）");await new Promise(r=>setTimeout(r,0));}
         if(optimizationCancelled)return null;
       }
       return {best,score,tested:candidates.length};
     }
-    function optimizationSettingsSignature(){const ids=["fitMode","bgFillToggle","bgColorInput","ditherMethod","ditherStrength","brightness","contrast","saturation","gamma","sharpness","temperature","vibrance","highlights","shadows","whites","blacks","hue","clarity","denoise"];return JSON.stringify(ids.map(id=>{const e=document.getElementById(id);return e?(e.type==="checkbox"?e.checked:e.value):null;}));}
+    function optimizationSettingsSignature(){const ids=["fitMode","bgFillToggle","bgColorInput","ditherMethod","ditherStrength","brightness","contrast","saturation","gamma","sharpness","temperature","vibrance","highlights","shadows","whites","blacks","hue","clarity","denoise"];let out="";for(const id of ids){const e=document.getElementById(id);out+=id+":"+(e?(e.type==="checkbox"?(e.checked?1:0):e.value):"")+";";}return out;}
     async function optimizeImageAutomatically(){
       const status=document.getElementById("optimizationStatus"),btn=document.getElementById("autoImageOptimizeBtn"),cancel=document.getElementById("cancelOptimizationBtn"),bar=document.getElementById("optimizationProgress"),pt=document.getElementById("optimizationProgressText"),stats=analyzeImageForAutoCorrection();
       if(!stats){status.textContent="先に画像をアップロードしてください。";return;}const active=BLOCK_DATA.filter(b=>b.checked&&b.mapRgb&&b.lab);if(!active.length||btn.disabled)return;
@@ -3367,6 +3358,7 @@
       blueprintSnapshot.getContext("2d").drawImage(els.blueprintPreviewCanvas, 0, 0);
       const opened = window.open("about:blank", "_blank");
       if (!opened) { setPngStatus("新しいタブを開けませんでした。ポップアップを許可してください。", "error"); return; }
+      try { opened.opener = null; } catch (_) {}
       opened.document.title = "MapArt - クラウド保存中";
       opened.document.body.textContent = "設計図をクラウドに保存しています…";
       button.disabled = true;
