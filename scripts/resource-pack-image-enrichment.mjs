@@ -34,12 +34,12 @@ async function fetchOne(pack){
   if(response.status===429)throw new Error("HTTP 429 (rate limited)");
   if(!response.ok)throw new Error("HTTP "+response.status);
   const html=(await response.text()).slice(0,5000000);
-  return {pack,images:extractImages(html,pack.sourceUrl)};
- }catch(error){console.log("No image:",pack.title,error.message);return {pack,images:[]};}
+  return {pack,images:extractImages(html,pack.sourceUrl),attempted:true};
+ }catch(error){console.log("No image:",pack.title,error.message);return {pack,images:[],attempted:true};}
 }
 (async()=>{
  let updated=0,totalImages=0,failed=0;
- const targets=packs.filter(p=>/^https:\/\/(?:mcpedl\.com|www\.curseforge\.com|www\.planetminecraft\.com|modbay\.org)\//i.test(p.sourceUrl||"")&&(!p.imagesFetchedAt||p.imagesFetchedAt<(p.sourceUpdatedAt||p.createdAt||"")));
+ const targets=packs.filter(p=>/^https:\/\/(?:mcpedl\.com|www\.curseforge\.com|www\.planetminecraft\.com|modbay\.org)\//i.test(p.sourceUrl||"")&&(!p.imagesFetchedAt||p.imagesFetchedAt<(p.sourceUpdatedAt||p.createdAt||""))&&(!(p.imagesAttemptedAt&&p.imagesAttemptedSourceUpdatedAt===(p.sourceUpdatedAt||p.createdAt||""))||Date.now()-Date.parse(p.imagesAttemptedAt)>=7*24*60*60*1000));
  console.log("Eligible packs for image enrichment:",targets.length,"of",packs.length);
  for(let i=0;i<targets.length;i+=10){
   const batch=await Promise.all(targets.slice(i,i+10).map(fetchOne));
