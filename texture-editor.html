@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#181825">
+<title>テクスチャ工房 | Minecraft Bedrock</title>
+<style>
+:root{color-scheme:dark;--bg:#181825;--panel:#1e1e2e;--card:#313244;--border:#45475a;--text:#cdd6f4;--muted:#a6adc8;--accent:#89b4fa;--good:#a6e3a1;--danger:#f38ba8}
+:root[data-theme="light"]{color-scheme:light;--bg:#eff1f5;--panel:#fff;--card:#e6e9ef;--border:#bcc0cc;--text:#4c4f69;--muted:#6c6f85}
+*{box-sizing:border-box}body{margin:0;padding:12px;background:var(--bg);color:var(--text);font:14px/1.5 system-ui,"Yu Gothic",sans-serif}
+button,input,select{font:inherit}button{cursor:pointer;border:1px solid var(--border);border-radius:8px;padding:8px 11px;background:var(--accent);color:#11111b;font-weight:700}button.secondary{background:var(--card);color:var(--text)}button:disabled{opacity:.45;cursor:not-allowed}
+a{color:var(--accent)}.app{max-width:1600px;margin:auto}header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--border);padding:4px 0 12px;margin-bottom:12px}h1{font-size:1.35rem;margin:0}h2{font-size:1rem;margin:0 0 9px}.muted,.hint{color:var(--muted);font-size:.82rem}.head-actions,.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.workspace{display:grid;grid-template-columns:140px minmax(0,1fr);gap:10px;min-height:calc(100dvh - 100px)}
+.tabs{display:flex;flex-direction:column;gap:6px;padding:7px;background:var(--panel);border:1px solid var(--border);border-radius:11px;height:max-content;position:sticky;top:10px}
+.tabs button{background:transparent;color:var(--muted);text-align:left;border-color:transparent}.tabs button.active{background:var(--card);color:var(--accent);border-color:var(--border)}
+.main{min-width:0}.tabpage{display:none}.tabpage.active{display:block}
+.toolbar{display:flex;gap:7px;flex-wrap:wrap;padding:9px;background:var(--panel);border:1px solid var(--border);border-radius:10px;margin-bottom:10px}.tool.active{outline:2px solid var(--accent)}
+.board{display:grid;grid-template-columns:minmax(260px,1.5fr) minmax(220px,1fr);grid-template-rows:minmax(270px,1fr) auto;gap:10px;min-height:560px;align-items:stretch}
+.panel{background:var(--panel);border:1px solid var(--border);border-radius:11px;padding:11px;min-width:0;min-height:100px;overflow:auto;resize:both}
+.panel[draggable="true"]{cursor:default}.panel.dragging{opacity:.45}.panel.drop-target{outline:2px dashed var(--accent)}
+.panel-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}.panel-head h2{margin:0}.panel-actions{display:flex;gap:5px}.panel-actions button{padding:3px 7px;font-size:.75rem}
+.canvas-wrap{display:grid;place-items:center;min-height:320px;background:var(--card);border:1px solid var(--border);border-radius:8px;padding:10px;overflow:auto}
+#artCanvas{width:min(100%,560px);height:auto;aspect-ratio:1;image-rendering:pixelated;background-color:#fff;background-image:linear-gradient(45deg,#ddd 25%,transparent 25%),linear-gradient(-45deg,#ddd 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#ddd 75%),linear-gradient(-45deg,transparent 75%,#ddd 75%);background-size:16px 16px;background-position:0 0,0 8px,8px -8px,-8px 0;touch-action:none;cursor:crosshair}
+.preview-placeholder{display:grid;place-items:center;min-height:260px;border:1px dashed var(--border);border-radius:8px;color:var(--muted);text-align:center;padding:20px}
+.field{display:grid;gap:5px;margin:10px 0}.field input,.field select{width:100%;background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:7px;padding:8px}.swatches{display:flex;gap:6px;flex-wrap:wrap}.swatches button{width:26px;height:26px;padding:0;border:2px solid var(--border);border-radius:6px}
+.hidden{display:none!important}.status{padding:8px;background:var(--card);border-radius:8px;margin-top:8px;color:var(--muted);overflow-wrap:anywhere}
+.settings-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.setting-card{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:14px}.setting-card h2{margin-bottom:12px}
+.panel-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:7px}.panel-list label{display:flex;align-items:center;gap:8px;padding:8px;background:var(--card);border-radius:7px}
+@media(max-width:850px){.workspace{grid-template-columns:1fr}.tabs{position:static;flex-direction:row;overflow-x:auto}.tabs button{white-space:nowrap;text-align:center}.board{grid-template-columns:1fr;grid-template-rows:auto}.settings-grid{grid-template-columns:1fr}.panel{resize:vertical}}
+@media(max-width:520px){body{padding:8px}.board{min-height:0}.canvas-wrap{min-height:260px}.tabs button{font-size:.78rem;padding:8px}}
+</style>
+</head>
+<body><div class="app">
+<header><div><h1>テクスチャ工房</h1><div class="muted">Minecraft Bedrock Edition 専用・開発中</div></div><div class="head-actions"><a href="index.html">⌂ ホーム</a><span class="muted">UI試作 v0.1</span></div></header>
+<div class="workspace">
+<nav class="tabs" id="mainTabs" aria-label="制作メニュー">
+<button class="active" data-page="editor">編集</button><button data-page="library">テクスチャ一覧</button><button data-page="layers">レイヤー</button><button data-page="settings">UI設定</button><button data-page="export">書き出し</button>
+</nav>
+<main class="main">
+<section class="tabpage active" data-page-content="editor">
+<div class="toolbar" aria-label="編集ツール">
+<button class="tool active secondary" data-tool="pen">ペン</button><button class="tool secondary" data-tool="eraser">消しゴム</button><button class="tool secondary" data-tool="fill">塗りつぶし</button><button class="tool secondary" data-tool="eyedropper">スポイト</button><button id="undoBtn" class="secondary" disabled>元に戻す</button><button id="redoBtn" class="secondary" disabled>やり直し</button><button id="clearBtn" class="secondary">クリア</button>
+</div>
+<div class="board" id="panelBoard">
+<section class="panel" data-panel="canvas" draggable="true"><div class="panel-head"><h2>2Dキャンバス</h2><div class="panel-actions"><button class="secondary" data-hide="canvas" title="パネルを隠す">隠す</button></div></div>
+<div class="row"><label class="hint">サイズ <select id="canvasSize"><option>16</option><option selected>32</option><option>64</option><option>128</option></select> px</label><label class="hint">色 <input id="brushColor" type="color" value="#55aa44"></label><label class="hint">ブラシ <input id="brushSize" type="number" min="1" max="16" value="1" style="width:55px"></label></div>
+<div class="canvas-wrap"><canvas id="artCanvas" width="32" height="32" aria-label="テクスチャ編集キャンバス"></canvas></div>
+<div class="row" style="margin-top:8px"><label class="hint">画像を読み込む <input id="imageInput" type="file" accept="image/png,image/jpeg,image/webp"></label><button id="downloadPng">PNG保存</button></div><p class="hint">ペン・消しゴム・塗りつぶし・スポイトに対応。キャンバスを拡大して編集できます。</p></section>
+<section class="panel" data-panel="preview" draggable="true"><div class="panel-head"><h2>プレビュー</h2><div class="panel-actions"><button class="secondary" data-hide="preview">隠す</button></div></div><div class="preview-placeholder"><div><strong>3Dプレビュー準備中</strong><p>ブロック・アイテム・モブのモデル連携は次段階で実装します。</p><div id="preview2d" style="width:128px;height:128px;margin:auto;border:1px solid var(--border);image-rendering:pixelated"></div></div></div></section>
+<section class="panel" data-panel="properties" draggable="true"><div class="panel-head"><h2>テクスチャ設定</h2><div class="panel-actions"><button class="secondary" data-hide="properties">隠す</button></div></div>
+<div class="field"><label for="textureName">名前</label><input id="textureName" value="my_texture"></div><div class="field"><label for="textureCategory">カテゴリ</label><select id="textureCategory"><option>ブロック</option><option>アイテム</option><option>モブ</option><option>UI</option></select></div><div class="field"><label for="texturePath">保存先パス（予定）</label><input id="texturePath" value="textures/blocks/my_texture.png"></div><div class="status" id="editorStatus">編集内容はこのページ内で反映されます。プロジェクト保存は今後追加します。</div></section>
+</div>
+</section>
+<section class="tabpage" data-page-content="library"><section class="panel"><h2>テクスチャ一覧</h2><p class="hint">Bedrock用テクスチャの読み込み・検索機能は次段階で追加します。権利上、無断でゲーム素材を再配布せず、ユーザーが用意したパックから読み込む方式を基本にします。</p><label>手元の画像を読み込む <input id="libraryImageInput" type="file" accept="image/png,image/jpeg,image/webp"></label></section></section>
+<section class="tabpage" data-page-content="layers"><section class="panel"><h2>レイヤー</h2><p class="hint">レイヤー機能は次段階で追加します。現在は背景を含む1枚のキャンバスとして編集します。</p></section></section>
+<section class="tabpage" data-page-content="settings"><div class="settings-grid">
+<section class="setting-card"><h2>外観</h2><div class="field"><label for="themeSelect">テーマ</label><select id="themeSelect"><option value="dark">ダーク</option><option value="light">ライト</option></select></div><div class="field"><label for="accentSelect">アクセントカラー</label><input id="accentSelect" type="color" value="#89b4fa"></div><div class="field"><label for="tabOrientation">タブの向き</label><select id="tabOrientation"><option value="vertical">縦タブ</option><option value="horizontal">横タブ</option></select></div></section>
+<section class="setting-card"><h2>パネル管理</h2><div class="panel-list"><label><input type="checkbox" data-panel-toggle="canvas" checked> 2Dキャンバス</label><label><input type="checkbox" data-panel-toggle="preview" checked> プレビュー</label><label><input type="checkbox" data-panel-toggle="properties" checked> テクスチャ設定</label></div><p class="hint">パネルは編集画面上でドラッグして順番を変更できます。角をドラッグするとサイズを調整できます。</p><button id="resetLayout" class="secondary">レイアウトを初期状態に戻す</button></section>
+<section class="setting-card"><h2>プレビュー配置</h2><div class="field"><label for="previewPosition">プレビュー位置</label><select id="previewPosition"><option value="right">右側</option><option value="bottom">下側</option></select></div><div class="field"><label for="densitySelect">表示密度</label><select id="densitySelect"><option value="comfortable">標準</option><option value="compact">コンパクト</option></select></div></section>
+<section class="setting-card"><h2>直接カスタマイズ</h2><p class="hint">編集タブに戻り、各パネル上部をドラッグして移動できます。不要なパネルは「隠す」で閉じられます。ここから再表示もできます。</p><div id="restorePanels" class="panel-list"></div></section>
+</div></section>
+<section class="tabpage" data-page-content="export"><section class="panel"><h2>リソースパック書き出し</h2><p class="hint">mcpack・ZIP出力、manifest.json生成、Bedrock内での動作検証は今後の段階で実装します。現時点では編集画像をPNGとして保存できます。</p><button class="secondary" id="exportPngAgain">現在の画像をPNG保存</button></section></section>
+</main></div></div>
+<script src="texture-editor.js?v=0.1.0" defer></script></body></html>
