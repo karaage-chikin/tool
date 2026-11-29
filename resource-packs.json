@@ -150938,5 +150938,35 @@
     "imagesAttemptedAt": "2026-11-29T13:03:44.181Z",
     "imagesAttemptedSourceUpdatedAt": "2026-11-29",
     "imagesFetchedAt": "2026-11-29"
+  },
+  {
+    "id": "mcpedl-ultra-x-ray-6e0e9701252a",
+    "title": "Ultra X-RAY",
+    "author": "",
+    "category": "その他",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/ultra-x-ray/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-11-29",
+    "sourceUpdatedAt": "2026-11-29",
+    "thumbnailUrl": "",
+    "galleryImages": []
+  },
+  {
+    "id": "mcpedl-shenron-ender-dragon-c3fa92ed393c",
+    "title": "Shenron Ender Dragon",
+    "author": "",
+    "category": "その他",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/shenron-ender-dragon/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-11-29",
+    "sourceUpdatedAt": "2026-11-29",
+    "thumbnailUrl": "",
+    "galleryImages": []
   }
 ]
