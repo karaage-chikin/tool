@@ -386,9 +386,13 @@ function save(){fs.writeFileSync(file,JSON.stringify(packs,null,2)+"\n");}
  stats["MCPEDL REST API"].unavailable=true;
  stats["MCPEDL REST API"].reason="公開REST APIがJSONではなくHTMLを返すため停止。通常のカテゴリ一覧巡回は継続";
  results["MCPEDL REST API"]=0;
+ // GitHubはBedrock向け配布パックの候補がほぼないため、今後の自動収集対象から除外。
+ stats.GitHub.unavailable=true;
+ stats.GitHub.reason="収録候補がほぼないため自動収集対象から除外";
+ results.GitHub=0;
  await Promise.all([
   runWorker("Worker 1",[]),
-  runWorker("Worker 2",[["GitHub",scanGithubRepos]]),
+  runWorker("Worker 2",[]),
   runWorker("Worker 3",[["CurseForge",()=>scanHtmlSource("CurseForge")],["ModBay",()=>scanHtmlSource("ModBay")],["Planet Minecraft",()=>scanHtmlSource("Planet Minecraft")]])
  ]);
  const added=Object.values(results).reduce((sum,n)=>sum+n,0);
