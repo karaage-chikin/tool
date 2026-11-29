@@ -35,7 +35,8 @@ function cardDate($,card){
  return null;
 }
 (async()=>{
- let added=0,updated=0,removed=0,scanned=0,reachedOld=false,stalePages=0;\n const seenListingUrls=new Set();
+ let added=0,updated=0,removed=0,scanned=0,reachedOld=false,stalePages=0;
+ const seenListingUrls=new Set();
  for(let page=1;page<=maxPages&&added<maxNew&&!reachedOld;page++){
   const html=await getPage(page),$=load(html),anchors=$("a[href]").toArray();
   let pageItems=0,pageChanges=0,validListingLinks=0;
@@ -44,7 +45,7 @@ function cardDate($,card){
    const parts=url.pathname.split("/").filter(Boolean);
    if(url.hostname!=="mcpedl.com"||parts.length!==1||/^(category|tag|author|page|wp-json|login|register|search)$/i.test(parts[0]))continue;
    validListingLinks++;
-   const key=normalizeSourceUrl(url.href);if(!key||seenListingUrls.has(key))continue;\n   seenListingUrls.add(key);
+   const key=normalizeSourceUrl(url.href);if(!key||seenListingUrls.has(key))continue;
    const card=a.closest("article, li, .post, .entry, .card, .type-post").first();
    const title=clean(a.text()||a.attr("title")||a.find("img").attr("alt"));
    if(!title||title.length<4||title.length>160||/^\d+(?:\.\d+)?$/.test(title)||/^image$/i.test(title)||isRestricted(title,key))continue;
