@@ -11,7 +11,7 @@ const ids=new Set(packs.map(p=>p.id));
 const headers={"User-Agent":"Mozilla/5.0 (compatible; KaraageChikinBedrockPackDirectory/3.1)","Accept":"text/html,application/xhtml+xml"};
 const maxPages=Math.max(1,Math.min(5000,Number(process.env.MAX_MCPEDL_PAGES)||1000));
 const maxNew=Math.max(0,Math.min(20000,Number(process.env.MAX_NEW_PACKS)||3000));
-const staleLimit=Math.max(2,Math.min(20,Number(process.env.STALE_PAGE_LIMIT)||3));
+const staleLimit=Math.max(2,Math.min(20,Number(process.env.STALE_PAGE_LIMIT)||12));
 const clean=s=>String(s||"").replace(/\s+/g," ").trim();
 let oidcToken=process.env.ACTIONS_ID_TOKEN||"",liveQueue=Promise.resolve();
 function liveLog(type,provider,detail={}){const event={at:new Date().toISOString(),type,provider,...detail};console.log("[LIVE_SCAN] "+JSON.stringify(event));liveQueue=liveQueue.then(async()=>{if(!oidcToken||!process.env.RESOURCE_PACK_LIVE_LOG_URL)return;try{await fetch(process.env.RESOURCE_PACK_LIVE_LOG_URL,{method:"POST",headers:{"Authorization":"Bearer "+oidcToken,"Content-Type":"application/json"},body:JSON.stringify(event),signal:AbortSignal.timeout(8000)});}catch(error){console.warn("Live log delivery failed:",error?.message||error);}});}
@@ -50,6 +50,7 @@ function cardDate($,card){
    const title=clean(a.text()||a.attr("title")||a.find("img").attr("alt"));
    if(!title||title.length<4||title.length>160||/^\d+(?:\.\d+)?$/.test(title)||/^image$/i.test(title)||isRestricted(title,key))continue;
    seenListingUrls.add(key);
+   scanned++;
    liveLog("candidate_found","MCPEDL",{title,sourceUrl:key});
    const modified=card.length?cardDate($,card):null;
    if(modified&&modified<cutoff){reachedOld=true;break;}
@@ -73,7 +74,7 @@ function cardDate($,card){
    if(ids.has(id))continue;
    const dateText=modified.toISOString().slice(0,10);
    const record={id,title,author:"",category:category(title),description:"Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",sourceUrl:key+"/",compatibility:"Bedrock向け（配布元でバージョン確認）",source:"MCPEDL",sourceType:"automatic",createdAt:dateText,sourceUpdatedAt:dateText,thumbnailUrl:"",galleryImages:[]};
-   packs.push(record);known.set(key,record);ids.add(id);added++;pageItems++;pageChanges++;scanned++;liveLog("candidate_added","MCPEDL",{title,sourceUrl:key});
+   packs.push(record);known.set(key,record);ids.add(id);added++;pageItems++;pageChanges++;liveLog("candidate_added","MCPEDL",{title,sourceUrl:key});
    if(added>=maxNew)break;
   }
   console.log("MCPEDL page",page,"valid links",validListingLinks,"new",pageItems,"changed",pageChanges,"total new",added);liveLog("listing_result","MCPEDL",{page,url:"https://mcpedl.com/category/texture-packs/"+(page>1?"page/"+page+"/":""),candidateLinks:validListingLinks,added:pageItems,totalAdded:added});
