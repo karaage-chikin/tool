@@ -149533,15 +149533,25 @@
     "sourceType": "automatic",
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2274/827/mcpedl-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2274/827/mcpedl-png.png",
+      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://media.forgecdn.net/attachments/2251/547/mcpedl-png.png",
+      "https://media.forgecdn.net/attachments/2255/153/mcpedl-png.png",
+      "https://media.forgecdn.net/attachments/2248/33/mcpedl-png.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
     "fullDescription": "Two optimized Bedrock shader editions in one project: Vibrant Visuals PBR (godrays, caustics, shadow-synced nature) + Universal RenderDragon (skybox, 8-phase…",
     "detailsFiltered": false,
     "publishedAt": "2026-11-29",
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T12:33:28.597Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T12:33:32.480Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesFetchedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-white-pink-ui-22fa6d253616",
@@ -149555,14 +149565,24 @@
     "sourceType": "automatic",
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2273/776/mcpedl-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2273/776/mcpedl-png.png",
+      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://media.forgecdn.net/attachments/1689/835/mcpedl-png.png",
+      "https://media.forgecdn.net/attachments/1308/602/mcpedl.png",
+      "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
     "fullDescription": "A soft and visually pleasing texture in white and pink colors",
     "detailsFiltered": false,
     "publishedAt": "2026-11-29",
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T12:33:28.994Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T12:33:32.480Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesFetchedAt": "2026-11-29"
   }
 ]
