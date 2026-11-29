@@ -220,9 +220,11 @@
     "sourceUpdatedAt": "2026-11-29",
     "fullDescription": "Cinematic, anime-inspired Vibrant Visuals (Deferred PBR) shader for Minecraft Bedrock 1.21.80+. Experience soft peach-golden sunrises, volumetric god rays, c…",
     "detailsFiltered": false,
-    "publishedAt": "2026-11-26 10:57:58Z",
-    "updatedAt": "2026-11-27 02:26:47Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-11-26",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T08:32:38.653Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "seed-011",
@@ -2379,11 +2381,13 @@
     ],
     "imagesFetchedAt": "2026-11-27",
     "sourceUpdatedAt": "2026-11-29",
-    "fullDescription": "General Changes + Fixed a bug that caused the game to crash and freeze without warning. + The bug that prevented the Nautilus effect from displaying has been fixed by adding its corresponding texture: &ldquo;breath_of_the_nautilus_effect.png&rdquo; Changes in Mode 2 + The &ldquo;terrain.material&rdquo; and &ldquo;entity.material&rdquo; files have been updated to improve performance and correct data errors.",
+    "fullDescription": "Resource pack that adds a more interesting and mysterious style to the user interface, with extra features.",
     "detailsFiltered": false,
-    "publishedAt": "2025-08-13 12:34:51Z",
-    "updatedAt": "2026-11-23 03:25:10Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2025-08-13",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T08:32:38.757Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "seed-092",
@@ -6921,8 +6925,10 @@
     "fullDescription": "🔴 The Red Best Tools is a custom Minecraft Bedrock texture pack featuring unique red, dark purple, and black tool designs. Give your tools a bold new look!",
     "detailsFiltered": false,
     "publishedAt": "2026-11-17",
-    "updatedAt": "2026-11-28",
-    "detailsFetchedAt": "2026-11-28"
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T08:32:38.608Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-garota-happy-ghast",
@@ -9252,11 +9258,13 @@
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
     "imagesFetchedAt": "2026-11-28",
-    "fullDescription": "Upgrade Minecraft visuals: vibrant colors, realistic lighting, immersive effects",
+    "fullDescription": "Newb X Manyzz - Upgrade Minecraft visuals: vibrant colors, realistic lighting, immersive effects",
     "detailsFiltered": false,
     "publishedAt": "2026-03-04",
-    "updatedAt": "2026-11-28",
-    "detailsFetchedAt": "2026-11-28"
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T08:32:38.854Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-baku-x-rtx-shader",
@@ -20322,11 +20330,13 @@
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
     "imagesFetchedAt": "2026-11-27",
-    "fullDescription": "1.0.0 — Initial SepWorks release for Bedrock 26.50 and 26.40. Original addon by Sepworks, previously private use only, rebranded from the user's old RisabGamerz brand.",
+    "fullDescription": "Brightens dark areas so you can see at night and underground, with subpacks for normal Minecraft and patched APK.",
     "detailsFiltered": false,
-    "publishedAt": "2026-11-01 10:53:53Z",
-    "updatedAt": "2026-11-06 17:22:36Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-11-01",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T08:32:38.670Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-verity-ui-inventory",
@@ -54979,8 +54989,10 @@
     "fullDescription": "A sound pack that gives Minecraft's everyday sounds a soft hall-style echo, with custom block-break, step and hit sounds.",
     "detailsFiltered": false,
     "publishedAt": "2026-11-09",
-    "updatedAt": "2026-11-27",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T08:32:38.792Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-partical-disabler-fps-boost-optimizer-f0082adad4e1",
@@ -61216,8 +61228,10 @@
     "fullDescription": "YG SHADER brings a vivid, glowing Vibrant Visuals atmosphere to Minecraft Bedrock — pink sun rays in cherry blossom groves, green rays in forests, dramatic p…",
     "detailsFiltered": false,
     "publishedAt": "2026-10-08",
-    "updatedAt": "2026-10-08",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T08:32:38.770Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-base-visuals-9f274477cf2b",
@@ -66539,8 +66553,10 @@
     "fullDescription": "A retro nostalgia pack that restores classic Minecraft textures, colors, sounds and mobs. Includes old ores, Alpha foliage, old planks, classic UI, old cloud…",
     "detailsFiltered": false,
     "publishedAt": "2025-12-03",
-    "updatedAt": "2026-09-28",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T08:32:38.985Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-apexcraft-01df240ef7d8",
@@ -72643,8 +72659,10 @@
     "fullDescription": "YG Fantasy Shader transforms Minecraft Bedrock with radiant sunrises, bold sun rays, richly colorful skies, immersive volumetric fog, and brilliant glowing o…",
     "detailsFiltered": false,
     "publishedAt": "2026-09-17",
-    "updatedAt": "2026-09-17",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T08:32:38.463Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-ggshader-917490afb3ac",
@@ -107087,8 +107105,10 @@
     "fullDescription": "",
     "detailsFiltered": true,
     "publishedAt": "2026-04-01",
-    "updatedAt": "2026-11-28",
-    "detailsFetchedAt": "2026-11-28"
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T08:32:38.841Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-pink-diamond-5a15e9a59d56",
@@ -149285,7 +149305,14 @@
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "Prismatic Vibrant Visual brings Minecraft to life with bright cyan skies, soft glowing light, shimmering caustic-lit water, and a calm, dreamy atmosphere acr…",
+    "detailsFiltered": false,
+    "publishedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T08:32:38.801Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-nordic-operations-ca83ccca89db",
@@ -149300,6 +149327,13 @@
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "Nordic Operations has a Swedish and Nordic visual influence, with names and game mechanics tailored for Minecraft.",
+    "detailsFiltered": false,
+    "publishedAt": "2026-10-01",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T08:32:38.518Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   }
 ]
