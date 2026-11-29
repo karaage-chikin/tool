@@ -34,8 +34,19 @@ function cardDate($,card){
  for(const re of patterns){const raw=text.match(re)?.[0];if(raw){const d=new Date(raw);if(!Number.isNaN(d.getTime()))return d;}}
  return null;
 }
+function listingCard($,anchor){
+ const selectors="article, li, .post, .entry, .card, .type-post";
+ const matched=anchor.closest(selectors).first();
+ if(matched.length&&cardDate($,matched))return matched;
+ let node=anchor.parent(),fallback=matched;
+ for(let depth=0;depth<5&&node.length;depth++,node=node.parent()){
+  if(cardDate($,node))return node;
+  if(!fallback.length&&node.text().trim().length<1800)fallback=node;
+ }
+ return fallback.length?fallback:anchor.parent().parent().parent();
+}
 (async()=>{
- let added=0,updated=0,removed=0,scanned=0,reachedOld=false,stalePages=0;
+ let added=0,updated=0,removed=0,scanned=0,noDate=0,tooOld=0,reachedOld=false,stalePages=0;
  const seenListingUrls=new Set();
  for(let page=1;page<=maxPages&&added<maxNew&&!reachedOld;page++){
   const html=await getPage(page),$=load(html),anchors=$("a[href]").toArray();
