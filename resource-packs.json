@@ -134789,9 +134789,11 @@
     "fullDescription": "",
     "detailsFiltered": true,
     "publishedAt": "2026-11-03",
-    "updatedAt": "2026-11-08",
-    "detailsFetchedAt": "2026-11-28",
-    "imagesFetchedAt": "2026-11-28"
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "imagesFetchedAt": "2026-11-28",
+    "detailsAttemptedAt": "2026-11-29T05:24:04.654Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-short-tools-shorter-tools-dc6e98e53073",
