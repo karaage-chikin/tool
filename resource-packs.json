@@ -7041,11 +7041,13 @@
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
     "imagesFetchedAt": "2026-11-27",
-    "fullDescription": "⚡ Glowing Armor Trims Pro — v1.0.3 (Lighting & Performance Polish) Welcome to v1.0.3 of Glowing Armor Trims Pro by ZenXveda ! This update delivers smoother lighting transitions, enhanced UI and Armor Stand preview accuracy, and optimized cross-platform RenderDragon frame pacing. 🛠️ What's New & Improved in v1.0.3: Natural Ambient-to-Emissive Transitions: Refined the contrast curve when stepping from brightly lit areas (sunlight, torches, lanterns) into pitch-black caves and the Deep Dark. Trims now transition with organic, vibrant neon glow without abrupt stepping or color banding. Armor Stand & UI Paperdoll Accuracy: Fine-tuned attachable rendering so equipped trims maintain 100% emissive accuracy when displayed on decorative Armor Stands and in the player's third-person inventory paperdoll. Cross-Platform RenderDragon Pacing: Further optimized draw-call dispatching to ensure completely stutter-free 60+ FPS performance during high-intensity multiplayer and PvP engagements on Android, iOS, Windows 10/11, and consoles. Dual-Tone Palette Stability: Solidified dual-tone trim contrast across darker material variants (such as Netherite Darker, Gold Darker, and Iron Darker), preventing color washout under environmental fog. Automatic In-Game Upgrade: Pack manifest updated to [1, 0, 3] . Minecraft Bedrock will automatically update your active resource pack upon import without needing to reactivate it in your world settings. 🛡️ Universal Compatibility: Works across all 18 trim templates and all 15 material palettes (including Pale Garden Resin ). Full mob and player model support across Netherite, Diamond, Iron, Gold, Chainmail, and Turtle Shell Helmets. 100% Client-Side & Xbox Achievement Safe: Fully compatible with Realms, dedicated servers, and single-player worlds. 💬 Community & Feedback: 🎮 Discord: Join the ZenXveda Community 📺 YouTube: @zenXveda 💖 Support Us: Patreon | Ko-fi",
+    "fullDescription": "Experience vibrant glowing armor trims with neon emissive lighting in the dark! Fully optimized for Minecraft Bedrock latest with zero lag.",
     "detailsFiltered": false,
-    "publishedAt": "2026-11-05 09:34:47Z",
-    "updatedAt": "2026-11-23 13:18:49Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-11-05",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T14:50:40.603Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-new-style-buttons",
@@ -151393,6 +151395,13 @@
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "Transform Minecraft's menus into a more immersive and visually engaging experience.",
+    "detailsFiltered": false,
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T14:50:40.558Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   }
 ]
