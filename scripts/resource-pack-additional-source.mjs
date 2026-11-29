@@ -111,7 +111,8 @@ function makeRecord(provider,canonical,title,author,description,date,image){
  const slug=new URL(canonical).pathname.split("/").filter(Boolean).at(-1)||"pack";
  const hash=createHash("sha256").update(canonical).digest("hex").slice(0,12);
  const id=provider.toLowerCase().replace(/[^a-z0-9]+/g,"-")+"-"+slug.replace(/[^a-z0-9_-]/gi,"-").slice(0,38)+"-"+hash;
- return {id,title,author,category:category(title),description:description||"Bedrock Edition向けリソースパックです。詳細・対応バージョンは配布元ページで確認してください。",sourceUrl:canonical.endsWith("/")?canonical:canonical+"/",compatibility:"Bedrock Edition（対応バージョンは配布元で確認）",source:provider,sourceType:"automatic",createdAt:date.toISOString().slice(0,10),sourceUpdatedAt:date.toISOString().slice(0,10),thumbnailUrl:image,galleryImages:image?[image]:[]};
+ const parsedUrl=new URL(canonical),sourceUrl=parsedUrl.pathname.endsWith("/")||/\\.[a-z0-9]+$/i.test(parsedUrl.pathname)?canonical:canonical+"/";
+ return {id,title,author,category:category(title),description:description||"Bedrock Edition向けリソースパックです。詳細・対応バージョンは配布元ページで確認してください。",sourceUrl,compatibility:"Bedrock Edition（対応バージョンは配布元で確認）",source:provider,sourceType:"automatic",createdAt:date.toISOString().slice(0,10),sourceUpdatedAt:date.toISOString().slice(0,10),thumbnailUrl:image,galleryImages:image?[image]:[]};
 }
 async function addExternal(provider,href,title,card$,card,base){
  const st=stats[provider];st.scanned++;liveLog("candidate_found",provider,{title,sourceUrl:href});
@@ -156,6 +157,7 @@ async function processListingCandidates(provider,candidates,base){
  for(const candidate of candidates){
   const listedDate=cardDateFromCard(candidate.$,candidate.card);
   if(listedDate&&listedDate<cutoff){stats[provider].tooOld++;continue;}
+  if(provider==="CurseForge"&&!listedDate){stats[provider].noDate++;continue;}
   const normalizedUrl=normalizeSourceUrl(candidate.href),key=titleKey(candidate.title);
   if(knownUrls.has(normalizedUrl)||knownTitles.has(key)||attemptedUrls.has(normalizedUrl)||attemptedTitles.has(key)||isRestricted(candidate.title,candidate.href)){
    stats[provider].duplicates++;continue;
@@ -313,7 +315,8 @@ async function scanHtmlSource(provider){
   liveLog("listing_result",provider,{page:pageNo,url,candidateLinks:candidates.length,added:pageAdded,totalAdded:added});
   if(candidates.length===0){console.warn(provider+" parser found no candidate links; stopping.");break;}
   stale=pageAdded===0?stale+1:0;
-  if(stale>=staleLimit){console.log(provider+" stopped after "+stale+" pages without new verified Bedrock entries.");break;}
+  const providerStaleLimit=provider==="CurseForge"?5:staleLimit;
+  if(stale>=providerStaleLimit){console.log(provider+" stopped after "+stale+" pages without new verified Bedrock entries.");break;}
   await wait(450);
  }
  return added;
