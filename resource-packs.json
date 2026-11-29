@@ -6234,7 +6234,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-26",
-    "sourceUpdatedAt": "2026-11-26",
+    "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1996/87/572537-clean-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1996/87/572537-clean-png.png",
@@ -6244,12 +6244,16 @@
       "https://media.forgecdn.net/attachments/1662/659/22779-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-11-29",
     "fullDescription": "Borderless Glass, a lightweight resource pack for Minecraft, transforms how glass blocks and panes seamlessly integrate into your build. By removing the hars…",
     "detailsFiltered": false,
-    "publishedAt": "2026-08-19 12:13:36Z",
-    "updatedAt": "2026-11-26 05:59:56Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-08-19",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T17:25:24.532Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T17:25:25.409Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-g-flow-xray",
