@@ -9,6 +9,7 @@ const cutoff=subtractCalendarYear();
 const knownUrls=new Set(packs.map(p=>normalizeSourceUrl(p.sourceUrl)).filter(Boolean));
 const knownTitles=new Set(packs.map(p=>titleKey(p.title)).filter(Boolean));
 const knownIds=new Set(packs.map(p=>p.id));
+const attemptedUrls=new Set(),attemptedTitles=new Set();
 const headers={"User-Agent":"Mozilla/5.0 (compatible; KaraageChikinBedrockPackDirectory/4.1; +https://karaage-chikin.github.io/tool/)","Accept":"text/html,application/xhtml+xml,application/json"};
 const maxNew=Math.max(0,Math.min(20000,Number(process.env.MAX_NEW_PACKS)||3000));
 const maxPages=Math.max(1,Math.min(1000,Number(process.env.MAX_ADDITIONAL_PAGES)||1000));
@@ -154,10 +155,12 @@ async function processListingCandidates(provider,candidates,base){
  for(const candidate of candidates){
   const listedDate=cardDateFromCard(candidate.$,candidate.card);
   if(listedDate&&listedDate<cutoff){stats[provider].tooOld++;continue;}
-  const key=titleKey(candidate.title);
-  if(knownUrls.has(normalizeSourceUrl(candidate.href))||knownTitles.has(key)||isRestricted(candidate.title,candidate.href)){
+  const normalizedUrl=normalizeSourceUrl(candidate.href),key=titleKey(candidate.title);
+  if(knownUrls.has(normalizedUrl)||knownTitles.has(key)||attemptedUrls.has(normalizedUrl)||attemptedTitles.has(key)||isRestricted(candidate.title,candidate.href)){
    stats[provider].duplicates++;continue;
   }
+  attemptedUrls.add(normalizedUrl);
+  attemptedTitles.add(key);
   eligible.push(candidate);
  }
  liveLog("candidate_filter",provider,{listed:candidates.length,eligible:eligible.length,skipped:candidates.length-eligible.length});
