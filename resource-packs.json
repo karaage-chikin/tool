@@ -365,13 +365,17 @@
       "https://r2.mcpedl.com/users/103329/748e2cbe4391f50c3d3b3b7336f6f386.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-28",
-    "sourceUpdatedAt": "2026-11-28",
+    "imagesFetchedAt": "2026-11-29",
+    "sourceUpdatedAt": "2026-11-29",
     "fullDescription": "Best graphics visual pack for Minecraft bedrock edition u can experience with a great lighting, inbuilt PBR pack and ultimate water with bright light and gre…",
     "detailsFiltered": false,
     "publishedAt": "2025-07-21",
-    "updatedAt": "2026-11-28",
-    "detailsFetchedAt": "2026-11-28"
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T18:04:29.146Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T18:04:30.081Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "seed-016",
@@ -1490,13 +1494,17 @@
       "https://media.forgecdn.net/attachments/2176/547/gurjars-better-leaves-2-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
-    "sourceUpdatedAt": "2026-11-24",
+    "imagesFetchedAt": "2026-11-29",
+    "sourceUpdatedAt": "2026-11-29",
     "fullDescription": "GURJAR X Newb Shader is an original, vibrant shader for Minecraft Bedrock — rich saturated colors, dramatic soft-bloom lighting, and a colorful atmosphere ac…",
     "detailsFiltered": false,
-    "publishedAt": "2026-09-27 13:13:38Z",
-    "updatedAt": "2026-11-24 17:29:50Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-09-27",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T18:04:29.074Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T18:04:30.081Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "seed-059",
