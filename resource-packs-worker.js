@@ -4,8 +4,7 @@ const PACK_CATEGORIES=["シェーダー","軽量化","UI・テーマ","UI・操�
 const encoder = new TextEncoder();
 
 function cors(origin) {
-  return {
-    "Access-Control-Allow-Origin": ORIGIN,
+  const headers={
     "Access-Control-Allow-Methods": "GET, POST, PUT, DELETE, OPTIONS",
     "Access-Control-Allow-Headers": "Content-Type, Authorization, If-None-Match",
     "Access-Control-Max-Age": "86400",
@@ -13,6 +12,8 @@ function cors(origin) {
     "Access-Control-Expose-Headers": "Content-Disposition, ETag",
     "X-Content-Type-Options": "nosniff"
   };
+  if(origin===ORIGIN)headers["Access-Control-Allow-Origin"]=ORIGIN;
+  return headers;
 }
 function reply(data, status, origin, extraHeaders = {}) {
   return new Response(JSON.stringify(data), {
@@ -170,7 +171,7 @@ function decodeHtml(value) {
     .replace(/&#(\d+);/g,(_,n)=>{const cp=Number(n);return cp>0&&cp<=0x10ffff?String.fromCodePoint(cp):_;})
     .replace(/&#x([0-9a-f]+);/gi,(_,n)=>{const cp=parseInt(n,16);return cp>0&&cp<=0x10ffff?String.fromCodePoint(cp):_;});
 }
-function extractPageImages(html) {
+function extractPageImages(html,baseUrl){
   const found=[];
   const metaRe=/<meta\b[^>]*(?:property|name)=["'](?:og:image|twitter:image|twitter:image:src)["'][^>]*>/gi;
   for(const match of html.matchAll(metaRe)){
@@ -193,7 +194,7 @@ function extractPageImages(html) {
     }
   }
   return [...new Set(found.map(raw=>{
-    try{const u=new URL(raw);if(u.protocol!=="https:"||!u.hostname.includes(".")||u.hostname==="localhost"||u.hostname.endsWith(".local")||/\.(svg)(?:$|\?)/i.test(u.pathname))return "";return u.href;}
+    try{const u=new URL(raw,baseUrl);if(!isSafePublicDownloadUrl(u.href)||/\.(svg)(?:$|\?)/i.test(u.pathname))return "";return u.href;}
     catch{return "";}
   }).filter(Boolean))].slice(0,20);
 }
@@ -212,7 +213,7 @@ async function enrichMcpedlImages(env, offset=0, limit=20) {
         if(!response.ok)return {id:row.id,images:[]};
         const html=await response.text();
         if(html.length>4000000)return {id:row.id,images:[]};
-        return {id:row.id,images:extractPageImages(html)};
+        return {id:row.id,images:extractPageImages(html,row.source_url)};
       }catch{return {id:row.id,images:[]};}
     }));
     const writes=[];
@@ -232,9 +233,9 @@ async function enrichMcpedlImages(env, offset=0, limit=20) {
 }
 async function discoverMcpedl(env, posts=null) {
   posts=posts||await fetchMcpedlPosts();let added=0,skipped=0;
+  const clean=s=>decodeHtml(String(s||"").replace(/<[^>]*>/g," ")).replace(/\s+/g," ").trim();
   for(const p of posts){
-    const link=String(p.link||"");let valid=false;try{valid=new URL(link).hostname==="mcpedl.com";}catch{}
-    const clean=s=>decodeHtml(String(s||"").replace(/<[^>]*>/g," ")).replace(/\s+/g," ").trim();
+    const link=String(p.link||"");let valid=false;try{const u=new URL(link);valid=u.protocol==="https:"&&u.hostname.toLowerCase()==="mcpedl.com";}catch{}
     const title=clean(p.title?.rendered),description=clean(p.excerpt?.rendered).slice(0,1000),author=String(p._embedded?.author?.[0]?.name||"").slice(0,120),images=extractPostImages(p);
     if(!valid||!title||!description){skipped++;continue;}
     const published=await env.DB.prepare("SELECT id FROM resource_packs WHERE source_url=? LIMIT 1").bind(link).first();
@@ -487,7 +488,9 @@ export default {
         const result = await env.DB.prepare(
           "SELECT id,title,author,category,description,source_url,compatibility,source,created_at,thumbnail_url,gallery_json,direct_download_url,direct_download_allowed FROM resource_packs ORDER BY created_at DESC, title COLLATE NOCASE"
         ).all();
-        return reply({ packs: (result.results || []).map(normalize) }, 200, origin, {ETag:etag});
+        await ensureDeletedTable(env);
+        const deleted=await env.DB.prepare("SELECT id FROM resource_pack_deleted WHERE restored_at IS NULL").all();
+        return reply({ packs: (result.results || []).map(normalize), deletedIds:(deleted.results||[]).map(row=>row.id) }, 200, origin, {ETag:etag});
       } catch (error) {
         console.error("Pack listing failed", error);
         return reply({ error: "一覧を読み込めませんでした。" }, 503, origin);
