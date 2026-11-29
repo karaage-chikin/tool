@@ -535,18 +535,20 @@ export default {
       await env.DB.prepare("INSERT INTO resource_pack_live_scan_logs (at,provider,event_type,title,url,detail) VALUES (?,?,?,?,?,?)")
         .bind(String(body.at||new Date().toISOString()).slice(0,40),provider,type,String(body.title||"").slice(0,200),String(body.url||body.sourceUrl||"").slice(0,1000),JSON.stringify(body).slice(0,3000)).run();
       await env.DB.prepare("DELETE FROM resource_pack_live_scan_logs WHERE id NOT IN (SELECT id FROM resource_pack_live_scan_logs ORDER BY id DESC LIMIT 1200)").run();
-      return reply({ok:true},200,origin,{"Set-Cookie":"rp_admin=; HttpOnly; Secure; SameSite=None; Path=/; Max-Age=0"});
+      return reply({ok:true},200,origin);
     }
 
     if(request.method==="POST"&&url.pathname==="/api/admin/logout"){
       if(!env.SESSION_SECRET||!(await isAdmin(request,env.SESSION_SECRET,env)))return reply({error:"管理者セッションが無効です。"},401,origin);
       const bearer=(request.headers.get("Authorization")||"").replace(/^Bearer /,"");
-      const payload=JSON.parse(new TextDecoder().decode(unb64url(bearer.split(".")[0])));
-      const tokenHash=b64url(new Uint8Array(await crypto.subtle.digest("SHA-256",encoder.encode(bearer))));
+      const cookie=(request.headers.get("Cookie")||"").split(";").map(x=>x.trim()).find(x=>x.startsWith("rp_admin="))?.slice(9)||"";
+      const sessionToken=bearer||cookie;
+      const payload=JSON.parse(new TextDecoder().decode(unb64url(sessionToken.split(".")[0])));
+      const tokenHash=b64url(new Uint8Array(await crypto.subtle.digest("SHA-256",encoder.encode(sessionToken))));
       await ensureAdminLogTables(env);
       await env.DB.prepare("INSERT OR REPLACE INTO resource_pack_revoked_sessions(token_hash,expires_at,revoked_at) VALUES (?,?,?)").bind(tokenHash,Number(payload.exp),Date.now()).run();
       await auditEvent(env,request,"access","logout","管理者ログアウト");
-      return reply({ok:true},200,origin);
+      return reply({ok:true},200,origin,{"Set-Cookie":"rp_admin=; HttpOnly; Secure; SameSite=None; Path=/; Max-Age=0"});
     }
     if (request.method === "POST" && url.pathname === "/api/admin/login") {
       if (!env.ADMIN_PASSWORD || !env.SESSION_SECRET) return reply({ error: "管理者認証がまだ設定されていません。管理者用シークレットを設定してください。" }, 503, origin);
