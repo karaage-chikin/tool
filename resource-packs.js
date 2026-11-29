@@ -220,7 +220,7 @@ async function api(path,options={}){
  if(token&&/^[A-Za-z0-9_.-]{20,2048}$/.test(token))headers.Authorization="Bearer "+token;
  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),12000);
  try{
-  const res=await fetch(API+path,{...options,headers,cache:"no-store",signal:controller.signal});
+  const res=await fetch(API+path,{...options,headers,cache:"no-store",credentials:"include",signal:controller.signal});
   let body;try{body=await res.json();}catch{throw new Error("サーバーから正しい応答がありません。");}
   if(!res.ok)throw new Error(body.error||("APIエラー "+res.status));
   return body;
@@ -342,7 +342,7 @@ async function load(){
  else if(liveError)catalogueNotice("追加データとの同期に失敗しました。基本カタログを表示しています。","warning");
  else catalogueNotice("");
  if(packs.some(p=>!p.thumbnailUrl&&!(p.galleryImages||[]).length))pollGalleryImages();
- if(token){
+ {
   try{await api("/api/admin/session");showEditor(true);await loadCandidates();await loadTrash();}
   catch(error){
    if(/401|ログインしてください|認証/i.test(error.message)){token="";clearSavedAdminToken();showEditor(false);setStatus("ログイン期限が切れました。再度ログインしてください。","error");}
@@ -371,12 +371,12 @@ $("search").addEventListener("input",()=>{clearTimeout(searchTimer);searchTimer=
 $("loadMorePacks").addEventListener("click",()=>{currentPage++;render();});if($("prevPacks"))$("prevPacks").addEventListener("click",()=>{currentPage=Math.max(1,currentPage-1);render();});
 $("favoritesOnly").addEventListener("click",()=>{favoritesOnly=!favoritesOnly;currentPage=1;$("favoritesOnly").classList.toggle("primary",favoritesOnly);render();});
 $("adminToggle").addEventListener("click",()=>{const panel=$("adminPanel"),opening=panel.classList.contains("hidden");panel.classList.toggle("hidden");$("adminToggle").setAttribute("aria-expanded",String(opening));});
-$("logoutBtn").addEventListener("click",async()=>{try{await fetch(API+"/api/admin/logout",{method:"POST",headers:{Authorization:"Bearer "+token,Accept:"application/json"}});}catch{}token="";clearSavedAdminToken();showEditor(false);render();setStatus("ログアウトしました。");});
+$("logoutBtn").addEventListener("click",async()=>{try{await fetch(API+"/api/admin/logout",{method:"POST",headers:{...(token?{Authorization:"Bearer "+token}:{}),Accept:"application/json"},credentials:"include"});}catch{}token="";clearSavedAdminToken();showEditor(false);render();setStatus("ログアウトしました。");});
 
 $("uploadPackFile").addEventListener("click",async()=>{
  const file=$("editPackFile").files?.[0];
  if(!file){$("uploadPackStatus").textContent="先にファイルを選択してください。";return;}
- if(!token){$("uploadPackStatus").textContent="管理者ログインが必要です。";return;}
+ try{await api("/api/admin/session");}catch{$("uploadPackStatus").textContent="管理者ログインが必要です。";return;}
  if(!$("editDownloadAllowed").checked||!$("editPermissionUrl").value.trim()){$("uploadPackStatus").textContent="再配布許可の根拠URLを入力し、確認欄にチェックしてください。";return;}
  if(!/\.(mcpack|mcaddon|zip)$/i.test(file.name)||file.size>50*1024*1024){$("uploadPackStatus").textContent="mcpack / mcaddon / zip形式、50MB以下のファイルを選んでください。";return;}
  let permission;try{permission=new URL($("editPermissionUrl").value.trim());}catch{$("uploadPackStatus").textContent="再配布許可の根拠URLを確認してください。";return;}
@@ -388,7 +388,7 @@ $("uploadPackFile").addEventListener("click",async()=>{
   const form=new FormData();form.append("file",file);form.append("permissionUrl",$("editPermissionUrl").value.trim());
   const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),90000);
   let response;
-  try{response=await fetch(API+"/api/admin/storage/upload",{method:"POST",headers:{Authorization:"Bearer "+token},body:form,cache:"no-store",signal:controller.signal});}
+  try{response=await fetch(API+"/api/admin/storage/upload",{method:"POST",headers:{...(token?{Authorization:"Bearer "+token}: {})},body:form,cache:"no-store",credentials:"include",signal:controller.signal});}
   finally{clearTimeout(timer);}
   let data;try{data=await response.json();}catch{throw new Error("サーバーから正しい応答がありません。");}
   if(!response.ok)throw new Error(data.error||("アップロードエラー "+response.status));
