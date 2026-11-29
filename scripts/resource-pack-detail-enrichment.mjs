@@ -56,7 +56,8 @@ function validDate(value){if(!value)return "";const d=new Date(value);return Num
 async function one(pack){
  if(!/^https:\/\//i.test(pack.sourceUrl||""))return false;
  if((pack.fullDescription||pack.detailsFiltered)&&pack.detailsFetchedAt>=(pack.sourceUpdatedAt||""))return false;
- const attemptedAt=pack.detailsAttemptedAt||"";\n if(attemptedAt&&pack.detailsAttemptedSourceUpdatedAt===(pack.sourceUpdatedAt||"")&&Date.now()-Date.parse(attemptedAt)<7*24*60*60*1000)return false;
+ const attemptedAt=pack.detailsAttemptedAt||"";
+ if(attemptedAt&&pack.detailsAttemptedSourceUpdatedAt===(pack.sourceUpdatedAt||"")&&Date.now()-Date.parse(attemptedAt)<7*24*60*60*1000)return false;
  try{
   const response=await fetch(pack.sourceUrl,{headers,signal:AbortSignal.timeout(15000)});
   if(response.status===429)throw new Error("HTTP 429 (rate limited)");
