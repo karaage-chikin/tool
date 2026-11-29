@@ -150427,7 +150427,14 @@
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "Transform your Minecraft Bedrock/PE interface with Dark + White Transparent UI! Enjoy sleek dark menus, clean white accents and transparent interface element…",
+    "detailsFiltered": false,
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T12:58:23.979Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-full-grass-clear-glass-21b1b1a73241",
@@ -150442,7 +150449,14 @@
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "A lightweight Minecraft Bedrock resource pack that combines Full Grass Blocks and Clear Glass for a cleaner building experience. Customize your grass style w…",
+    "detailsFiltered": false,
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T12:58:23.970Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-goku-visuals-b19b2590f283",
@@ -150457,7 +150471,14 @@
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "Bringing golden sunbeams, crystal-clear turquoise water, glowing ores, warm lanterns, and cinematic Nether & End atmospheres without hurting performance.",
+    "detailsFiltered": false,
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T12:58:23.996Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-darkmode-ui-6f9e0077c6de",
@@ -150472,7 +150493,14 @@
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "Dark Mode UI redraws Minecraft Bedrock's interface for the dark 318 textures are remapped on one curve, so every bevel keeps its depth and every label stays…",
+    "detailsFiltered": false,
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T12:58:24.166Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-lithium-16x-2decbde8ea15",
@@ -150487,12 +150515,19 @@
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "Lithium 16x is a clean and lightweight MCPE PvP texture pack designed to enhance visuals and deliver a smooth, optimized Minecraft experience.",
+    "detailsFiltered": false,
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T12:58:24.107Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "curseforge-nuboj-f24e971072dd",
     "title": "Nuboj",
-    "author": "",
+    "author": "vcmonge",
     "category": "その他",
     "description": "Realistic Cubemaps 0 Downloads | Texture Packs",
     "sourceUrl": "https://curseforge.com/minecraft-bedrock/texture-packs/nuboj/",
@@ -150502,12 +150537,17 @@
     "createdAt": "2026-11-28",
     "sourceUpdatedAt": "2026-11-28",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "NubojByvcmongeRealistic CubemapsDownloadDescriptionCommentsFilesGallery (13)RelationsVibrant VisualsVibrant VisualsFancy GraphicsVibrant VisualsVibrant VisualsFancy GraphicsVibrant VisualsVibrant VisualsVibrant VisualsVibrant VisualsDescriptionNuboj is a cloud cubemap resource pack designed to enhance your skies with realistic cloud formations. 1024 × 1024 textures bring added depth and atmosphere to your skies, while keeping the pack lightweight. Nuboj only modifies sky cubemap and cloud files, leaving all other visual elements untouched. Two Selectable Cloud Styles: Choose between two distinct cloud presets directly through the pack settings. INCLUDED SUBPACKS — 1: Classic, scattered, fluffy clouds stretching across the horizon and overhead, creating a bright and open sky. — 2: Wider, denser cloud formations that create a fuller, more dramatic sky. The cloud style in Nuboj is inspired by the clouds from the Mirai shader by bambosan: https://www.curseforge.com/minecraft-bedrock/texture-packs/mirai-shaders LICENSE Nuboj is released under the MIT License (Copyright (c) 2026 vcmonge). You are free to use, modify, share, and include this resource pack in your packs, as long as you include the original copyright notice and license text. For full details, please refer to the LICENSE file included in the pack.Nuboj TeamvcmongeOwner1Projects",
+    "detailsFiltered": false,
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T12:58:23.695Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-28"
   },
   {
     "id": "curseforge-valhalla-31e405079d3a",
     "title": "Valhalla",
-    "author": "",
+    "author": "Nex_estudio",
     "category": "その他",
     "description": "A 100% vanilla texture With superior visual quality to the default textures 0 Downloads | Texture Packs",
     "sourceUrl": "https://curseforge.com/minecraft-bedrock/texture-packs/valhalla/",
@@ -150517,12 +150557,17 @@
     "createdAt": "2026-08-31",
     "sourceUpdatedAt": "2026-08-31",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "",
+    "detailsFiltered": true,
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T12:58:23.900Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-31"
   },
   {
     "id": "curseforge-pvp-red-cobweb-f4d669f6efa6",
     "title": "PVP Red Cobweb",
-    "author": "",
+    "author": "RoyalGamer",
     "category": "その他",
     "description": "Turning a normal cobweb into a more noticeable Red version for PVP 0 Downloads | Texture Packs",
     "sourceUrl": "https://curseforge.com/minecraft-bedrock/texture-packs/pvp-red-cobweb/",
@@ -150532,12 +150577,17 @@
     "createdAt": "2026-11-28",
     "sourceUpdatedAt": "2026-11-28",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "PVP Red CobwebByRoyalGamerTurning a normal cobweb into a more noticeable Red version for PVPDownloadDescriptionCommentsFilesGallery (6)Relations This Lightweight Texture Pack Makes The Hard to See Cobweb Really Noticeable With a New Retextured Red Variant Good for PVP or Just Playing MinecraftPVP Red Cobweb TeamRoyalGamerOwner2Projects40DownloadsI like to make minecraft maps and I make minigame to play with friends my thing is that I do it fully vanilla, no mods just command blocks.More from RoyalGamerThe Bridge Game ModeByRoyalGamer40MapsThe Bridge Is a PVP Game Mode With 2 Team of Any Amount of Players First to 5 Points Wins!40November 27, 2026Maps+2ViewDownloadThe Bridge Game ModeByRoyalGamer40MapsThe Bridge Is a PVP Game Mode With 2 Team of Any Amount of Players First to 5 Points Wins!40November 27, 2026Maps+2ViewDownload",
+    "detailsFiltered": false,
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T12:58:23.847Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-28"
   },
   {
     "id": "curseforge-grass-eater-hunger-bar-373d0a876a4b",
     "title": "Grass eater hunger bar",
-    "author": "",
+    "author": "Jeffrey9",
     "category": "自然・植物",
     "description": "Change your hunger bar to grass 0 Downloads | Texture Packs",
     "sourceUrl": "https://curseforge.com/minecraft-bedrock/texture-packs/grass-eater-hunger-bar/",
@@ -150547,12 +150597,17 @@
     "createdAt": "2026-11-28",
     "sourceUpdatedAt": "2026-11-28",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "Grass eater hunger barByJeffrey9Change your hunger bar to grassDownloadDescriptionCommentsFilesGalleryRelationsDoes your Minecraft hunger bar ever get boring? Or are you simply a fan of eating grass? Well, whatever the reason here comes Grass Eater! Your hunger bar is now... well... grass Here with hunger effect Enjoy 👍Grass eater hunger bar TeamJeffrey9Owner6Projects2.9KDownloadsMore from Jeffrey9View alllight bandageByJeffrey936Addonsbandage add-on designed for maximum compatibility with other add-ons36November 19, 2026AddonsViewDownloadUndead resurrectionByJeffrey9829AddonsDie and rise again as a skeleton!829October 31, 2026Addons+3ViewDownloadFeathered JuggernautByJeffrey9148Addonsadd-on that turns chicken into a loyal companion, follows its owner, and helps fight enemies148October 28, 2026Addons+1ViewDownloadThe Most Unnecessary BlockByJeffrey942Addonsadd-on that gives a more complicated way to obtain Dirt and Sand42October 27, 2026AddonsViewDownloadlight bandageByJeffrey936Addonsbandage add-on designed for maximum compatibility with other add-ons36November 19, 2026AddonsViewDownloadUndead resurrectionByJeffrey9829AddonsDie and rise again as a skeleton!829October 31, 2026Addons+3ViewDownloadFeathered JuggernautByJeffrey9148Addonsadd-on that turns chicken into a loyal companion, follows its owner, and helps fight enemies148October 28, 2026Addons+1ViewDownloadThe Most Unnecessary BlockByJeffrey942Addonsadd-on that gives a more complicated way to obtain Dirt and Sand42October 27, 2026AddonsViewDownload",
+    "detailsFiltered": false,
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T12:58:23.778Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-28"
   },
   {
     "id": "curseforge-lots-of-hotbar-fba2ccd02a9f",
     "title": "Lot's of Hotbar",
-    "author": "",
+    "author": "mugside",
     "category": "その他",
     "description": "Nine Hand drawn hotbar textures to make your HUD feel fancy, clean, and nice! 0 Downloads | Texture Packs",
     "sourceUrl": "https://curseforge.com/minecraft-bedrock/texture-packs/lots-of-hotbar/",
@@ -150562,12 +150617,17 @@
     "createdAt": "2026-11-28",
     "sourceUpdatedAt": "2026-11-28",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "Lot's of HotbarBymugsideNine Hand drawn hotbar textures to make your HUD feel fancy, clean, and nice!DownloadDescriptionCommentsFilesGalleryRelationsLOT'S OF HOTBAR'S [1.1.0 Release Build] The default hotbar has been the same for years, I rebuilt it nine different ways, each with its own identity and all of it still Minecraft. Every design comes from blocks and materials already in the game, and more are coming :) 1. Corrupted Cinnabar Cknnabar bricks scorched by polished blackstone, u can say.. Candy that got too close to the fire, 2. Panda's dinner A bamboo based design with custom details and texture, My personal favorite :o 3. Beamin I use obsidian sides with hand drawn glass panes packed into a tiny, very small pixel frame, The most timeconsuming build in the pack lol, and I think, it shows 4. Flex In my opinion, the base gold texture are a bit too ugly, so i create a custom texture (again) that looks expensive without pulling focus from the game 5. Copper Addition Fatly inspired by the Copper Update and one of the my favorite blocks, It looks bold enough to notice, clean enough to forget, you should try this one! 6. Infested Pale-oak I use custom Pale Oak textures using some pinterest reference and a recolored leaf base (birch / oak) Requested by mu younger brother 7. Forged One of the first subpacks i ever built/draw, It runs slightly larger after a scaling issue with the iron ingot on my software lol, it suits anyone who spends too long underground, a miner, or underground bases 8. Blockionaire Requested by a oldfriend, Bedrock's default diamond texture felt too mainstream again, I use one of my custom block that I already have in the past and recolor it, but the colors setting were a mess at first 9. Harvest Simpleat and distraction-free, First Subpack, Intended for farmers and casual players who don't want to be too flashy, and the easiest place to start if you're new to the pack :) This is my first Pack, I will make more in the future, and you can give suggestions or criticism to my discord @dashflags :)Lot's of Hotbar TeammugsideOwner1Projectsyour lovely coffe mug :) dm's open",
+    "detailsFiltered": false,
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T12:58:23.833Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-28"
   },
   {
     "id": "curseforge-interfaces-reimagined-37a78ace1c4d",
     "title": "Interfaces Reimagined",
-    "author": "",
+    "author": "vDoom",
     "category": "その他",
     "description": "Transform Minecraft's menus into a more immersive and visually engaging experience. 0 Downloads | Texture Packs",
     "sourceUrl": "https://curseforge.com/minecraft-bedrock/texture-packs/interfaces-reimagined/",
@@ -150577,12 +150637,17 @@
     "createdAt": "2026-11-28",
     "sourceUpdatedAt": "2026-11-28",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "Interfaces ReimaginedByvDoomTransform Minecraft's menus into a more immersive and visually engaging experience.DownloadDescriptionCommentsFilesGallery (7)Relations698616.jpg698609.jpg698610.jpg698611.jpg698612.jpgDescription✦ THE INTERFACES REIMAGINED A NEW PERSPECTIVE ON MINECRAFT'S INTERFACES. Transform the familiar Minecraft Bedrock experience with redesigned GUIs, immersive visuals, custom interface textures, and pixel character details. ✧ FEATURES - Redesigned inventory and container interfaces. - Custom GUI backgrounds and textures. - Immersive 3D-inspired interface elements. - Unique designs for various Minecraft menus. - Custom illustrated interface elements. Here are some images ✧ COMPATIBILITY Choose between two available modes: - Standalone: Use the redesigned interfaces independently. - Deesse UI: Designed for compatibility with Deesse UI 1.3.96. ✦ STAY CONNECTED Want to see what's coming next? Join our Discord community for early updates, previews, announcements, and more! THE INTERFACES REIMAGINED — SEE MINECRAFT DIFFERENTLY.Interfaces Reimagined TeamvDoomOwner1ProjectsGet The Minecraft doomed With some Amazing Packs",
+    "detailsFiltered": false,
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T12:58:23.739Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-28"
   },
   {
     "id": "curseforge-semi-realistic-exotica-s-r-e-fa8ad9e70afd",
     "title": "Semi-Realistic Exotica (S.R.E.)",
-    "author": "",
+    "author": "Roodrax",
     "category": "その他",
     "description": "A semi-realistic Minecraft Bedrock resource pack featuring enhanced PBR textures, custom water, atmospheric fog, vibrant skies, biome-specific lighting, and immersive visuals with Vibrant Visuals. 2 Downloads | Texture Packs",
     "sourceUrl": "https://curseforge.com/minecraft-bedrock/texture-packs/semi-realistic-exotica-s-r-e/",
@@ -150592,12 +150657,17 @@
     "createdAt": "2026-11-28",
     "sourceUpdatedAt": "2026-11-28",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "Semi-Realistic Exotica (S.R.E.)ByRoodraxA semi-realistic Minecraft Bedrock resource pack featuring enhanced PBR textures, custom water, atmospheric fog, vibrant skies, biome-specific lighting, and immersive visuals with Vibrant Visuals.DownloadDescriptionCommentsFilesGallery (5)Relations1000176534.jpg1000176535.jpg1000176539.jpg1000176537.jpg1000176543.jpgDescriptionSemi-Realistic Exotica (S.R.E.) Semi-Realistic Exotica (S.R.E.) is a vibrant, semi-realistic visual resource pack for Minecraft Bedrock Edition, designed for the Vibrant Visuals rendering system. It is not a GLSL shader. The pack uses JSON-based visual settings and PBR textures to enhance the appearance of blocks, water, lighting, fog, skies and biomes. Requires Vibrant Visuals to be enabled in Minecraft Video Settings. Features PBR Block Textures - Format: 32×32 PBR textures. - Each textured block includes a color map, normal map and MER (Metalness, Emissive and Roughness) map. - Enhanced textures for stone, dirt, grass, sand, oak planks, oak logs, oak leaves, ores and water. - Improved surface detail while retaining Minecraft's original block shapes and style. Tree Textures - Enhanced oak, spruce, birch, jungle, acacia and dark oak textures. - Recolored foliage and bark textures based on the pack's visual style. - Includes log tops, leaves and handheld foliage textures. - Birch bark features darker markings for a more natural appearance. Additional Block Textures 24 additional block texture variations, including: - Stone and terrain: Cobblestone, mossy cobblestone, gravel, snow, clay, bedrock, netherrack, red sand, andesite, diorite and granite. - Wood: Spruce, birch, jungle, acacia and dark oak planks. - Metal blocks: Iron, gold and copper with enhanced metallic appearance. - Gem and resource blocks: Diamond, emerald, lapis, redstone and coal with their own surface styles. Water Four water visual profiles: - Default water - Ocean water - Deep ocean water - River water Water is designed with a clean blue-green appearance, soft reflections, gentle waves and subtle caustics. Rivers feature a slightly warmer green-yellow tint, while ocean water retains a cooler tone. Sky, Lighting & Color - Custom blue sky appearance. - Warm orange and pink sunrise and sunset tones. - Near-white midday sunlight and blue moon visuals. - Custom ambient lighting adjustments for different environments. - Slightly enhanced contrast and saturation with neutral 6500K color grading. - Additional green tinting in forest environments. - Custom lighting colors for torches, lanterns, soul fire, glowstone, shroomlight, jack-o'-lanterns, campfires and sea lanterns. Fog & Atmosphere Two custom fog profiles: - Light Mist: Subtle, low-lying fog with gradual fading. - Forest Mist: Slightly thicker atmospheric fog for forest, jungle, taiga and swamp environments. Both profiles use soft blue-grey tones to create atmospheric depth. Biome Support Visual settings cover 31 biomes, including plains, forests, jungles, taigas, deserts, savannas, swamps, cherry groves, snowy environments, badlands, oceans, rivers and cave biomes. Biome-specific visual settings include water, fog, lighting and color adjustments. Atlas Optimization - Texture atlas padding: 8 pixels. - 4 mip levels to help reduce texture edge bleeding at a distance. Compatibility & Limitations - Designed for Minecraft Bedrock Edition with Vibrant Visuals enabled. - This is a resource pack, not a GLSL shader. - Blocks and assets not specifically listed remain on vanilla textures. - Deepslate, glass, most Nether blocks, mobs and items are currently unchanged. - Some additional textures and non-oak tree textures are based on existing pack artwork and may be refined in future updates. Development Status Version: 0.4.0 This pack is currently in development. Visual settings and texture adjustments are initial configurations and have not yet been fully tested in-game. Actual visual results may vary depending on Minecraft version, device and rendering settings. AI Disclosure Some supplementary textures and showcase artwork in this project were generated or assisted using AI. AI-generated showcase images are illustrative and may not accurately represent actual in-game visuals. The pack's actual gameplay appearance may differ.Semi-Realistic Exotica (S.R.E.) TeamRoodraxOwner1Projects5Downloads",
+    "detailsFiltered": false,
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T12:58:23.811Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-28"
   },
   {
     "id": "curseforge-solyx-shaders-ba43861ee992",
     "title": "SOLYX SHADERS",
-    "author": "",
+    "author": "Lit_MUNEEB",
     "category": "シェーダー",
     "description": "A lightweight cinematic shader bringing dreamy skies, atmospheric visuals, and beautiful lighting to Minecraft without compromising performance 0 Downloads | Texture Packs",
     "sourceUrl": "https://curseforge.com/minecraft-bedrock/texture-packs/solyx-shaders/",
@@ -150607,6 +150677,11 @@
     "createdAt": "2026-11-28",
     "sourceUpdatedAt": "2026-11-28",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "SOLYX SHADERSByLit_MUNEEBA lightweight cinematic shader bringing dreamy skies, atmospheric visuals, and beautiful lighting to Minecraft without compromising performanceDownloadDescriptionCommentsFilesGallery (2)RelationsDescriptionSOLYX SHADERS Experience Minecraft through a cinematic perspective with SOLYX SHADERS. Designed to bring a beautiful atmospheric look to your world, SOLYX combines dreamy skies, warm lighting, and soft visual tones to create an immersive environment without putting unnecessary pressure on your system. Whether you're exploring landscapes, building beautiful structures, or capturing cinematic screenshots, SOLYX enhances the overall atmosphere while keeping performance in mind. Features Cinematic Atmosphere: Creates a beautiful, immersive visual experience. Dreamy Sky Colors: Features soft pink and purple tones for a distinctive atmosphere. Warm Lighting: Adds a warm visual tone to the surrounding environment. Atmospheric Fog: Enhances environmental depth with soft atmospheric visuals. Lightweight Performance: Designed to minimize FPS impact while improving visuals. Java & Bedrock Support: Available for both Minecraft editions. Easy Setup: No additional mods required. Requirements & Compatibility Editions: Bedrock Type: Shaders Performance: Lightweight / Low FPS Impact Additional Mods: Not Required Simply install SOLYX SHADERS, enable it in your Minecraft settings, and experience your world with a fresh cinematic atmosphere! Preview :) Feature Comparison Feature Vanilla Minecraft SOLYX Visual Style Default Cinematic Sky Appearance Default Dreamy Lighting Default Warm Atmosphere Default Enhanced Fog Default Atmospheric Performance Focus Default Lightweight Additional Mods Not Required Not Required Installation Minecraft Java Edition Download the SOLYX shader files. Follow the included installation instructions. Enable SOLYX in your supported shader settings. Minecraft Bedrock Edition Download the SOLYX .mcpack file. Open the file with Minecraft. Activate SOLYX in your world settings under Resource Packs or supported graphics settings. License (ARR) 📜 You may use this project in your content with proper credit. You may not redistribute, reupload, or claim this project as your own. You may not sell or use this shader in any project that requires payment to access it. For any other concerns, feel free to message me on Discord (@lit_muneeb). Contact Have questions, feedback, or suggestions? Feel free to contact me through my website. Contact Me: HERE SOLYX SHADERS TeamLit_MUNEEBOwner1Followers36Projects19.4KDownloadsリット・ムニーブ creator / animator / texture artist/ Dev pixels by night, no sleep by defaultMore from Lit_MUNEEBView allAurora Sky (PE)ByLit_MUNEEB2.6KTexture PacksA beautiful night sky filled with glowing auroras, bringing magic to Minecraft2.6KNovember 25, 2026Texture Packs+1ViewDownloadRed Glint (PE)ByLit_MUNEEB122Texture PacksRed Glint gives all enchanted Minecraft items a bold red shimmer for a unique crimson look122November 21, 2026Texture Packs+2ViewDownloadWite Hearts (PE)ByLit_MUNEEB120Texture PacksTurn your hearts crisp white — a clean, minimal HUD upgrade for your eyes120November 15, 2026Texture Packs+3ViewDownloadDark Mode (PE)ByLit_MUNEEB1.3KTexture Packs🌙 Dark Mode Resource Pack for Minecraft: Bedrock/PE1.3KNovember 13, 2026Texture Packs+1ViewDownloadAurora Sky (PE)ByLit_MUNEEB2.6KTexture PacksA beautiful night sky filled with glowing auroras, bringing magic to Minecraft2.6KNovember 25, 2026Texture Packs+1ViewDownloadRed Glint (PE)ByLit_MUNEEB122Texture PacksRed Glint gives all enchanted Minecraft items a bold red shimmer for a unique crimson look122November 21, 2026Texture Packs+2ViewDownloadWite Hearts (PE)ByLit_MUNEEB120Texture PacksTurn your hearts crisp white — a clean, minimal HUD upgrade for your eyes120November 15, 2026Texture Packs+3ViewDownloadDark Mode (PE)ByLit_MUNEEB1.3KTexture Packs🌙 Dark Mode Resource Pack for Minecraft: Bedrock/PE1.3KNovember 13, 2026Texture Packs+1ViewDownload",
+    "detailsFiltered": false,
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T12:58:24.354Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-28"
   }
 ]
