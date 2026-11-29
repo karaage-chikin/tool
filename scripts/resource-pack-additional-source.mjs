@@ -123,7 +123,7 @@ async function addExternal(provider,href,title,card$,card,base){
  const tk=titleKey(title);if(!tk||knownTitles.has(tk)||isRestricted(title,canonical)){st.duplicates++;liveLog("candidate_skipped",provider,{title,reason:!tk?"タイトル不正":knownTitles.has(tk)?"タイトル重複":"登録対象外"});return false;}
  try{
   const html=await fetchText(canonical),$=load(html),ld=jsonLdInfo($);
-  const updated=cardDateFromCard(card$,card)||dateFromDocument($)||parseDate(ld.updatedAt)||parseDate(ld.publishedAt);
+  const updated=cardDateFromCard(card$,card)||dateFromDocument($)||parseDate(ld.updatedAt)||parseDate(ld.publishedAt)||dateFromText($("body").text());
   if(!updated){st.noDate++;liveLog("candidate_skipped",provider,{title,reason:"公開日・更新日を確認できない"});return false;}
   if(updated<cutoff){st.tooOld++;liveLog("candidate_skipped",provider,{title,reason:"1年以上前"});return false;}
   const description=pageDescription($,card,title)||clean(ld.description).slice(0,1200);
