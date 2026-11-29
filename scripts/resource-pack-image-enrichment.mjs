@@ -57,6 +57,6 @@ async function fetchOne(pack){
  }
  fs.writeFileSync(path,JSON.stringify(packs,null,2)+"\n");
  const summary={worker:"画像取得",scanned:targets.length,updated,totalImages,withoutImages:failed,errors:failed,durationMs:Date.now()-runStarted,concurrency:CONCURRENCY};
- fs.writeFileSync("resource-pack-image-stats.json",JSON.stringify(summary,null,2)+"\\n");
+ fs.writeFileSync("resource-pack-image-stats.json",JSON.stringify(summary,null,2)+"\n");
  console.log(JSON.stringify(summary,null,2));
 })().catch(error=>{console.error(error);process.exit(1);});
