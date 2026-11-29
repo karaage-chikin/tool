@@ -151142,7 +151142,14 @@
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "ZN Pack Lite V6 — A lighter, performance-focused version of ZN Pack V6 with heavy custom UIs, custom sounds, and extra subpacks removed.",
+    "detailsFiltered": false,
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T13:08:30.750Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-zn-pack-v6-fe981b2d7bd9",
@@ -151157,6 +151164,13 @@
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "ZN Pack V6 overhauls your Minecraft Bedrock experience with 3D sun and moon, redesigned armors with customizable enchantment glints, immersive container UIs,…",
+    "detailsFiltered": false,
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T13:08:30.674Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   }
 ]
