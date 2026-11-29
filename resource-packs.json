@@ -151347,5 +151347,20 @@
     "imagesAttemptedAt": "2026-11-29T14:39:54.876Z",
     "imagesAttemptedSourceUpdatedAt": "2026-11-28",
     "imagesFetchedAt": "2026-11-29"
+  },
+  {
+    "id": "mcpedl-pokemon-hud-overlay-by-moon-ac76e595799d",
+    "title": "Pokémon hud overlay [by moon]✓",
+    "author": "",
+    "category": "UI・テーマ",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/pokemon-hud-overlay-by-moon/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-11-29",
+    "sourceUpdatedAt": "2026-11-29",
+    "thumbnailUrl": "",
+    "galleryImages": []
   }
 ]
