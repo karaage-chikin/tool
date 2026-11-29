@@ -1,5 +1,20 @@
 (()=>{'use strict';
-const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const $=(s,r=document)=>r.querySelector(s),$=(s,r=document)=>[...r.querySelectorAll(s)];
+/* Keep navigation responsive even if a later editor feature fails to initialize. */
+document.addEventListener('click',e=>{
+ const tab=e.target.closest('[data-page]');
+ if(!tab)return;
+ const key=tab.dataset.page;
+ document.querySelectorAll('#mainTabs [data-page]').forEach(b=>{
+  const selected=b===tab;
+  b.classList.toggle('active',selected);
+  b.setAttribute('aria-selected',selected?'true':'false');
+ });
+ document.querySelectorAll('[data-page-content]').forEach(panel=>{
+  panel.classList.toggle('active',panel.dataset.pageContent===key);
+ });
+});
+
 const canvas=$('#artCanvas'),ctx=canvas.getContext('2d',{willReadFrequently:true}),board=$('#panelBoard');
 const makeLayer=(name,w=32,h=32)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return{id:crypto.randomUUID?.()||String(Date.now()+Math.random()),name,canvas:c,visible:true,opacity:1}};
 let layers=[makeLayer('レイヤー 1')],active=0,tool='pen',drawing=false,last=null,history=[],future=[],dragPanel=null,rotation=0;
