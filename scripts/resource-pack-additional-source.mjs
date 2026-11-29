@@ -169,22 +169,40 @@ async function processListingCandidates(provider,candidates,base){
  liveLog("candidate_filter",provider,{listed:candidates.length,eligible:eligible.length,skipped:candidates.length-eligible.length});
  if(provider==="ModBay"){
   const st=stats[provider];
-  for(const candidate of eligible){
-   if(added>=maxNew)break;
+  async function inspectModBay(candidate){
    st.scanned++;
-   const canonical=normalizeSourceUrl(candidate.href),date=cardDateFromCard(candidate.$,candidate.card);
-   if(!date){st.noDate++;continue;}
-   if(!bedrockEvidence(provider,canonical,candidate.$,"")){st.notBedrock++;continue;}
-   const description=clean(candidate.card.find("p,[class*='description'],[class*='summary']").first().text()).slice(0,1200);
-   if(isRestricted(candidate.title,canonical,description)){st.duplicates++;continue;}
+   const canonical=normalizeSourceUrl(candidate.href);
+   let detail$=candidate.$,date=cardDateFromCard(candidate.$,candidate.card);
+   let description=clean(candidate.card.find("p,[class*='description'],[class*='summary']").first().text()).slice(0,1200);
    const imageEl=candidate.card.find("img").first();
-   const image=safeImage(imageEl.attr("data-src")||imageEl.attr("data-lazy-src")||imageEl.attr("src"),canonical);
-   const record=makeRecord(provider,canonical,candidate.title,"",description,date,image);
+   let image=safeImage(imageEl.attr("data-src")||imageEl.attr("data-lazy-src")||imageEl.attr("src"),canonical);
+   if(!date||!description||!image){
+    try{
+     const html=await fetchText(canonical),page$=load(html);
+     detail$=page$;
+     date=dateFromDocument(page$)||date||dateFromText(page$("body").text());
+     description=pageDescription(page$,candidate.card,candidate.title)||description;
+     image=imageFrom(page$,canonical)||image;
+    }catch(error){
+     liveLog("candidate_skipped",provider,{title:candidate.title,sourceUrl:canonical,reason:"詳細ページから日付・画像情報を取得できない",detail:String(error?.message||error).slice(0,140)});
+    }
+   }
+   if(!date){st.noDate++;liveLog("candidate_skipped",provider,{title:candidate.title,sourceUrl:canonical,reason:"公開日・更新日を確認できない"});return false;}
+   if(date<cutoff){st.tooOld++;return false;}
+   if(!bedrockEvidence(provider,canonical,detail$,description)){st.notBedrock++;return false;}
+   if(isRestricted(candidate.title,canonical,description)){st.duplicates++;return false;}
+   const record=makeRecord(provider,canonical,candidate.title,pageAuthor(detail$,candidate.card),description,date,image);
    const key=titleKey(record.title);
-   if(knownUrls.has(canonical)||knownTitles.has(key)||knownIds.has(record.id)){st.duplicates++;continue;}
+   if(knownUrls.has(canonical)||knownTitles.has(key)||knownIds.has(record.id)){st.duplicates++;return false;}
    packs.push(record);knownUrls.add(canonical);knownTitles.add(key);knownIds.add(record.id);
    st.added++;added++;
-   liveLog("candidate_added",provider,{title:record.title,sourceUrl:canonical,hasImage:Boolean(image),updatedAt:date.toISOString().slice(0,10),metadataSource:"listing-card"});
+   liveLog("candidate_added",provider,{title:record.title,sourceUrl:canonical,hasImage:Boolean(image),updatedAt:date.toISOString().slice(0,10),metadataSource:"detail-page"});
+   return true;
+  }
+  for(let i=0;i<eligible.length&&added<maxNew;i+=5){
+   const results=await Promise.all(eligible.slice(i,i+5).map(inspectModBay));
+   added+=results.filter(Boolean).length;
+   await wait(350);
   }
   return added;
  }
