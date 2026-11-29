@@ -133757,8 +133757,8 @@
     "fullDescription": "Resource package that adds a prettier, more minimalist style to the user interface, with extra features.",
     "detailsFiltered": false,
     "publishedAt": "2025-08-21",
-    "updatedAt": "2026-11-25",
-    "detailsFetchedAt": "2026-11-28",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
     "imagesFetchedAt": "2026-11-28"
   },
   {
@@ -133875,8 +133875,8 @@
     "fullDescription": "Resource pack that adds a more beautiful and lively style to the user interface, with extra features.",
     "detailsFiltered": false,
     "publishedAt": "2025-08-07",
-    "updatedAt": "2026-11-23",
-    "detailsFetchedAt": "2026-11-28",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
     "imagesFetchedAt": "2026-11-28"
   },
   {
@@ -135674,7 +135674,7 @@
   {
     "id": "modbay-5879-minatlikha-filipino-language-html-2b2e382694a1",
     "title": "Minat'Likha: Filipino Language Overhaul",
-    "author": "",
+    "author": "AdvanceCrafts / VanceHerschel13Version: Bedrock Edition (Mobile/Windows)Updated",
     "category": "言語・フォント",
     "description": "Minat'Likha fully localizes Minecraft Bedrock into formal Filipino, translating UI, items, menus, and in-game text to deep Tagalog for immersive national-language play.",
     "sourceUrl": "https://modbay.org/textures/5879-minatlikha-filipino-language.html",
@@ -135686,6 +135686,9 @@
     "thumbnailUrl": "https://modbay.org/uploads/fotos/foto_4084.webp?1764426610",
     "galleryImages": [
       "https://modbay.org/uploads/fotos/foto_4084.webp?1764426610"
-    ]
+    ],
+    "fullDescription": "",
+    "detailsFiltered": true,
+    "detailsFetchedAt": "2026-11-29"
   }
 ]
