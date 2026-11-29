@@ -35,7 +35,7 @@ function cardDate($,card){
  return null;
 }
 (async()=>{
- let added=0,updated=0,removed=0,scanned=0,reachedOld=false,stalePages=0;\n const seenListingUrls=new Set(known.keys());
+ let added=0,updated=0,removed=0,scanned=0,reachedOld=false,stalePages=0;\n const seenListingUrls=new Set();
  for(let page=1;page<=maxPages&&added<maxNew&&!reachedOld;page++){
   const html=await getPage(page),$=load(html),anchors=$("a[href]").toArray();
   let pageItems=0,pageChanges=0,validListingLinks=0;
