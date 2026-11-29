@@ -75419,7 +75419,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-10-10",
-    "sourceUpdatedAt": "2026-10-10",
+    "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2033/532/cinematic_minecraft_image_style_a_2k_2026091018425.jpeg",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2033/532/cinematic_minecraft_image_style_a_2k_2026091018425.jpeg",
@@ -75429,12 +75429,16 @@
       "https://media.forgecdn.net/attachments/2176/547/gurjars-better-leaves-2-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-11-29",
     "fullDescription": "Blaze Shader by GURJAR — Warm cinematic golden-hour visuals for Minecraft Bedrock. Soft sun glow, atmospheric fog, lush lighting & dramatic Nether. Requires…",
     "detailsFiltered": false,
     "publishedAt": "2026-09-10",
-    "updatedAt": "2026-10-10",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T19:15:38.449Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T19:15:39.309Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-herobrine-wither-987fe92b71ed",
