@@ -8324,21 +8324,23 @@
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2131/499/img_9728-jpeg.jpeg",
       "https://cdn.mcpedl.com/web/content/logo.png",
-      "https://media.forgecdn.net/attachments/1941/379/pickedmedia1-png.png",
       "https://media.forgecdn.net/attachments/1801/843/img_8995-jpeg.jpeg",
+      "https://media.forgecdn.net/attachments/1941/379/pickedmedia1-png.png",
       "https://media.forgecdn.net/attachments/1941/524/img_9136-jpeg.jpeg",
       "https://r2.mcpedl.com/users/5828615/e700b74906bf12615860a12aaf4dbf70.png",
       "https://r2.mcpedl.com/users/5647760/3b1f22ebd268c097d6a33a5f48e0fabb.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-11-29",
     "fullDescription": "Touch‑styled control buttons resource pack for Minecraft Bedrock. It brings Java‑like touch‑button visuals, optimizes on‑screen UI layout and offers cleaner…",
     "detailsFiltered": false,
     "publishedAt": "2026-08-10",
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T04:52:48.320Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T04:52:51.385Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-newb-x-solstice",
