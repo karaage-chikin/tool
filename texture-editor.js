@@ -91,9 +91,13 @@ function uiAdd(type){
 }
 function uiClamp(n){n.x=Math.max(0,Math.min(720-n.w,Math.round(+n.x||0)));n.y=Math.max(0,Math.min(480-n.h,Math.round(+n.y||0)));n.w=Math.max(1,Math.min(720,Math.round(+n.w||1)));n.h=Math.max(1,Math.min(480,Math.round(+n.h||1)));n.x=Math.min(n.x,720-n.w);n.y=Math.min(n.y,480-n.h)}
 function uiMakeJson(){
- const ns=($('#uiNamespace').value.trim()||'custom').replace(/[^a-z0-9_]/gi,'_');
- const controls=uiNodes.map((n,i)=>{const name=(n.name||('element_'+i)).replace(/[^a-z0-9_]/gi,'_');const c={type:n.type,size:[n.w,n.h],offset:[n.x,n.y],anchor_from:'top_left',anchor_to:'top_left'};if(n.type==='label'||n.type==='button')c.text=n.text||'';if(n.type==='image'&&n.texture)c.texture=n.texture;return{[name]:c}});
- return{namespace:ns,custom_layout:{type:'panel',size:['100%','100%'],controls}};
+ const target=$('#uiTarget').value,ns=(target==='hud'?'hud':($('#uiNamespace').value.trim()||'custom')).replace(/[^a-z0-9_]/gi,'_');
+ const definitions={},instances=[];
+ uiNodes.forEach((n,i)=>{const name=(n.name||('element_'+i)).replace(/[^a-z0-9_]/gi,'_');const c={type:n.type,size:[n.w,n.h],offset:[n.x,n.y],anchor_from:'top_left',anchor_to:'top_left'};if(n.type==='label'||n.type==='button')c.text=n.text||'';if(n.type==='image'&&n.texture)c.texture=n.texture;definitions[name]=c;instances.push({[name+'@'+ns+'.'+name]:{}})});
+ definitions.custom_layout={type:'panel',size:['100%','100%'],controls:instances};
+ const out={namespace:ns,...definitions};
+ if(target==='hud')out.root_panel={modifications:[{array_name:'controls',operation:'insert_front',value:[{'custom_layout@hud.custom_layout':{}}]}]};
+ return out;
 }
 function uiSyncJson(){uiEditor.value=JSON.stringify(uiMakeJson(),null,2);uiStatus.textContent='ビジュアル配置をJSONへ反映しました。保存先・画像パスを確認してください。'}
 function uiParseVisual(value){
@@ -134,6 +138,7 @@ if(uiEditor){
  const endDrag=()=>{uiDrag=null};uiStage.addEventListener('pointerup',endDrag);uiStage.addEventListener('pointercancel',endDrag);
  const bindProp=(id,key,convert)=>$('#'+id).addEventListener('input',e=>{const n=uiNodes[uiSelected];if(!n)return;n[key]=convert?convert(e.target.value):e.target.value;if(['x','y','w','h'].includes(key))uiClamp(n);uiRender()});
  bindProp('uiNodeName','name');bindProp('uiNodeType','type');bindProp('uiNodeX','x',Number);bindProp('uiNodeY','y',Number);bindProp('uiNodeW','w',Number);bindProp('uiNodeH','h',Number);bindProp('uiNodeText','text');bindProp('uiNodeTexture','texture');
+ $('#uiTarget').onchange=()=>{if($('#uiTarget').value==='hud'){$('#uiNamespace').value='hud';$('#uiJsonPath').value='ui/hud_screen.json'}else{$('#uiNamespace').value='custom';$('#uiJsonPath').value='ui/custom_screen.json'}};
  $('#uiGenerateJson').onclick=uiSyncJson;
  $('#uiLoadJsonVisual').onclick=()=>{try{uiParseVisual(JSON.parse(uiEditor.value))}catch(err){uiStatus.textContent='配置読み込み失敗：'+err.message}};
  $('#uiJsonFile').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{uiEditor.value=await f.text();$('#uiJsonPath').value='ui/'+f.name.replace(/[^a-z0-9_.-]/gi,'_');uiStatus.textContent='JSONを読み込みました。必要なら「JSONから配置を読み込む」を押してください。'}catch(err){uiStatus.textContent='読み込み失敗：'+err.message}};
@@ -145,7 +150,7 @@ if(uiEditor){
  function uiAssetBytes(data){const raw=atob(data.split(',')[1]);const bytes=new Uint8Array(raw.length);for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i);return bytes}
  function appendUiAssets(files){const seen=new Set(files.map(f=>f.name));for(const a of uiAssets){if(!/^textures\/ui\/[a-z0-9_.-]+\.png$/i.test(a.path))throw Error('UI画像の保存先が不正です：'+a.path);if(seen.has(a.path))throw Error('同じ保存先のファイルが重複しています：'+a.path);seen.add(a.path);files.push({name:a.path,data:uiAssetBytes(a.dataUrl)})}}
  window.__resourceUiAppendAssets=appendUiAssets;
- uiNodes=uiDefaultNodes();uiSelected=0;uiRender();uiFillProps();uiRenderAssets();
+ uiNodes=uiDefaultNodes();uiSelected=0;$('#uiNamespace').value='hud';uiRender();uiFillProps();uiRenderAssets();
 }
 function crc32(bytes){let c=~0;for(const b of bytes){c^=b;for(let k=0;k<8;k++)c=(c>>>1)^((c&1)?0xedb88320:0)}return(~c)>>>0}
 function zipStore(files){const enc=new TextEncoder(),locals=[],centrals=[];let offset=0;for(const f of files){const name=enc.encode(f.name),data=f.data instanceof Uint8Array?f.data:new Uint8Array(f.data),crc=crc32(data),h=new Uint8Array(30+name.length),v=new DataView(h.buffer);v.setUint32(0,0x04034b50,true);v.setUint16(4,20,true);v.setUint32(14,crc,true);v.setUint32(18,data.length,true);v.setUint32(22,data.length,true);v.setUint16(26,name.length,true);h.set(name,30);locals.push(h,data);const ch=new Uint8Array(46+name.length),d=new DataView(ch.buffer);d.setUint32(0,0x02014b50,true);d.setUint16(4,20,true);d.setUint16(6,20,true);d.setUint32(16,crc,true);d.setUint32(20,data.length,true);d.setUint32(24,data.length,true);d.setUint16(28,name.length,true);d.setUint32(42,offset,true);ch.set(name,46);centrals.push(ch);offset+=h.length+data.length}const centralSize=centrals.reduce((n,a)=>n+a.length,0),end=new Uint8Array(22),dv=new DataView(end.buffer);dv.setUint32(0,0x06054b50,true);dv.setUint16(8,files.length,true);dv.setUint16(10,files.length,true);dv.setUint32(12,centralSize,true);dv.setUint32(16,offset,true);return new Blob([...locals,...centrals,end],{type:'application/zip'})}
