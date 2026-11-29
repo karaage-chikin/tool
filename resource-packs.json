@@ -151233,14 +151233,24 @@
     "sourceType": "automatic",
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2299/561/1000006021-jpg.jpg",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2299/561/1000006021-jpg.jpg",
+      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://media.forgecdn.net/attachments/1308/602/mcpedl.png",
+      "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
+      "https://media.forgecdn.net/attachments/2161/549/screenshot_20261107_102022_minecraft-jpg.jpg",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
     "fullDescription": "This pack adds Clicking Sounds in the game.",
     "detailsFiltered": false,
     "publishedAt": "2026-11-29",
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T13:43:08.046Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T13:43:11.641Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesFetchedAt": "2026-11-29"
   }
 ]
