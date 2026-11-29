@@ -49,6 +49,7 @@ function cardDate($,card){
    const card=a.closest("article, li, .post, .entry, .card, .type-post").first();
    const title=clean(a.text()||a.attr("title")||a.find("img").attr("alt"));
    if(!title||title.length<4||title.length>160||/^\d+(?:\.\d+)?$/.test(title)||/^image$/i.test(title)||isRestricted(title,key))continue;
+   seenListingUrls.add(key);
    liveLog("candidate_found","MCPEDL",{title,sourceUrl:key});
    const modified=card.length?cardDate($,card):null;
    if(modified&&modified<cutoff){reachedOld=true;break;}
