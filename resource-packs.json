@@ -84915,24 +84915,27 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-08-19",
-    "sourceUpdatedAt": "2026-08-19",
+    "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1697/939/alisa-liso4ka-pvp-pack-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1697/939/alisa-liso4ka-pvp-pack-png.png",
       "https://cdn.mcpedl.com/web/content/logo.png",
-      "https://media.forgecdn.net/attachments/1553194/changelog/changelog_c44b5e03-3bae-40cc-8078-1bdae786dae1.png",
-      "https://media.forgecdn.net/attachments/1553194/changelog/changelog_cd1f250b-71ce-4b99-acea-9ae0fadd7716.png",
-      "https://media.forgecdn.net/attachments/2255/639/mordor-forest-png.png",
+      "https://media.forgecdn.net/attachments/1553194/changelog/changelog_7d431912-71f9-4407-aa96-b9de94081bdf.png",
       "https://media.forgecdn.net/attachments/1623/979/fantasykingdom2-png.png",
+      "https://media.forgecdn.net/attachments/2255/639/mordor-forest-png.png",
       "https://media.forgecdn.net/attachments/1528/992/infinite-cityfull-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-11-29",
     "fullDescription": "The Liso4ka Ultimate PVP Pack is a performance-tuned, visually polished texture pack built specifically for competitive Minecraft Bedrock players",
     "detailsFiltered": false,
     "publishedAt": "2026-05-25",
-    "updatedAt": "2026-08-19",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T18:28:56.163Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T18:28:57.180Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-cluckier-chickens-ea186604adaa",
@@ -151528,6 +151531,34 @@
     "detailsAttemptedSourceUpdatedAt": "2026-11-29",
     "imagesAttemptedAt": "2026-11-29T18:21:52.933Z",
     "imagesAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesFetchedAt": "2026-11-29"
+  },
+  {
+    "id": "curseforge-master-crosshair-textures-5dcda0c5b957",
+    "title": "Master Crosshair Textures",
+    "author": "MinecraftMaster75584",
+    "category": "UI・テーマ",
+    "description": "Change The Crosshair To Any Type You Choose 1 Downloads | Texture Packs",
+    "sourceUrl": "https://curseforge.com/minecraft-bedrock/texture-packs/master-crosshair-textures/",
+    "compatibility": "Bedrock Edition（対応バージョンは配布元で確認）",
+    "source": "CurseForge",
+    "sourceType": "automatic",
+    "createdAt": "2026-11-28",
+    "sourceUpdatedAt": "2026-11-28",
+    "thumbnailUrl": "https://media.forgecdn.net/navbar-image-urls/navbar-image-url_e5ae6cb6-7689-49c3-8c81-581de040070a.webp",
+    "galleryImages": [
+      "https://media.forgecdn.net/navbar-image-urls/navbar-image-url_e5ae6cb6-7689-49c3-8c81-581de040070a.webp",
+      "https://media.forgecdn.net/navbar-image-urls/navbar-image-url_7ad3f0db-115c-42cd-86c0-6ab10978b0e9.webp",
+      "https://static-beta.curseforge.com/images/cf_legacy.png",
+      "https://static-beta.curseforge.com/images/rev/authors_70.webp"
+    ],
+    "fullDescription": "Master Crosshair TexturesByMinecraftMaster75584Change The Crosshair To Any Type You ChooseDownloadDescriptionFilesGallery (1)Relations Customize Your Aim With Nine Different Crosshair Styles! This lightweight texture pack only changes your crosshair, making it completely compatible with any other texture packs, shaders, or add-ons you are using. Using the pack's built-in subpacks, you can easily switch between nine unique options in your Global Resources settings without needing to download multiple files. Included Crosshair Options (9 Total): Master – A custom precision crosshair designed for accuracy. Default – The classic vanilla Minecraft crosshair. None – Completely removes the crosshair for clean screenshots, cinematics, or a hardcore challenge. Corners – Four sleek corner brackets to keep the center of your screen clear. Square – A clean, hollow box frame for precise block placement. Circle – A smooth circular reticle for centered aiming. X – A sharp, diagonal X-shaped crosshair great for PvP. Small – A compact, minimalist version of the standard crosshair. Dot – A simple single-pixel center dot for maximum screen visibility. Features: 9 selectable crosshairs via subpacks. Only modifies the crosshair (100% compatible with other UI and texture packs). Clean, simplistic design with zero lag. How to Change Crosshairs: Activate the texture pack in your Settings > Global Resources (or in your world's Resource Packs). Click on the active pack and select the Gear Icon (Subpacks). Use the slider to pick your favorite crosshair style, then exit settings to apply! Master Crosshair Textures TeamMinecraftMaster75584Owner2Followers8Projects39.5KDownloadsMore from MinecraftMaster75584View allMaster Enchant Glint TexturesByMinecraftMaster755841Texture PacksChange The Enchant Glint To Any Color You Choose1November 29, 2026Texture Packs+2ViewZombie MobsByMinecraftMaster755841.8KSkinsEnvironment-Specific Undead Variants For Your Multiplayer Presence.1.8KOctober 13, 2026Skins+2ViewDownloadMaster Java Chat TexturesByMinecraftMaster755842.3KTexture PacksBetter Transparrent Chat, And Java Chat Features. 2.3KAugust 25, 2026Texture Packs+3ViewDownloadDeath HoundByMinecraftMaster75584168AddonsThe new monster is finally added to the game, the Death Hounds are coming, beware!168August 6, 2026Addons+3ViewDownloadMaster Enchant Glint TexturesByMinecraftMaster755841Texture PacksChange The Enchant Glint To Any Color You Choose1November 29, 2026Texture Packs+2ViewZombie MobsByMinecraftMaster755841.8KSkinsEnvironment-Specific Undead Variants For Your Multiplayer Presence.1.8KOctober 13, 2026Skins+2ViewDownloadMaster Java Chat TexturesByMinecraftMaster755842.3KTexture PacksBetter Transparrent Chat, And Java Chat Features. 2.3KAugust 25, 2026Texture Packs+3ViewDownloadDeath HoundByMinecraftMaster75584168AddonsThe new monster is finally added to the game, the Death Hounds are coming, beware!168August 6, 2026Addons+3ViewDownload",
+    "detailsFiltered": false,
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T18:28:55.733Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-28",
+    "imagesAttemptedAt": "2026-11-29T18:28:57.180Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-28",
     "imagesFetchedAt": "2026-11-29"
   }
 ]
