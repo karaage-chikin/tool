@@ -2964,13 +2964,17 @@
       "https://r2.mcpedl.com/users/3135558/9c48e44020669cdf5a445688eae0c17a.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-28",
-    "sourceUpdatedAt": "2026-11-28",
+    "imagesFetchedAt": "2026-11-29",
+    "sourceUpdatedAt": "2026-11-29",
     "fullDescription": "Infinity Visuals is a Vibrant Visuals pack for Minecraft Bedrock latest version to provide you all with a immersive visuals exprience, PBR, reflections, new…",
     "detailsFiltered": false,
     "publishedAt": "2025-09-10",
-    "updatedAt": "2026-11-28",
-    "detailsFetchedAt": "2026-11-28"
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T17:18:21.114Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T17:18:21.995Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-sepworks-rg-shader",
