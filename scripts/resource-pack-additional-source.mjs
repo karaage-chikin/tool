@@ -280,7 +280,13 @@ async function scanGithubRepos(){
    st.added++;added++;liveLog("candidate_added",provider,{title:finalTitle,sourceUrl:repoUrl,hasImage:false,manifestPath,updatedAt:updated.toISOString().slice(0,10)});
    return true;
   }catch(error){
-   st.errors++;liveLog("candidate_skipped",provider,{repository:repo.full_name,reason:"Bedrock resource manifest not found in root or scanned subfolders"});return false;
+   const reason=String(error?.message||error);
+   if(/No Bedrock resource manifest found|HTTP 404|HTTP 409|HTTP 422/.test(reason)){
+    st.notBedrock++;liveLog("candidate_skipped",provider,{repository:repo.full_name,reason:"Bedrock resource manifest not found"});
+   }else{
+    st.errors++;liveLog("discovery_error",provider,{repository:repo.full_name,reason:reason.slice(0,180)});
+   }
+   return false;
   }
  }
  for(let i=0;i<candidates.length;i+=8){
