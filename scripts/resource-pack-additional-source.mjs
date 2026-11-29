@@ -364,7 +364,7 @@ function save(){fs.writeFileSync(file,JSON.stringify(packs,null,2)+"\n");}
  const added=Object.values(results).reduce((sum,n)=>sum+n,0);
  let primary={};try{primary=JSON.parse(fs.readFileSync("resource-pack-primary-stats.json","utf8"));}catch{}
  const addedBySource={"MCPEDL category listing":Number(primary.added||0),...results};
- const sourceStats={"MCPEDL category listing":{scanned:Number(primary.scanned||0),added:Number(primary.added||0),updated:Number(primary.updated||0),removed:Number(primary.removed||0)},...stats};
+ const sourceStats={"MCPEDL category listing":{scanned:Number(primary.scanned||0),added:Number(primary.added||0),updated:Number(primary.updated||0),removed:Number(primary.removed||0),noDate:Number(primary.noDate||0),tooOld:Number(primary.tooOld||0)},...stats};
  const summary={workerStats,addedFromAdditionalSource:added,totalNewAdded:Object.values(addedBySource).reduce((sum,n)=>sum+Number(n||0),0),addedBySource,sourceStats,total:packs.length,cutoff:cutoff.toISOString().slice(0,10),maxPages,maxNew,staleLimit};
  fs.writeFileSync("resource-pack-collector-stats.json",JSON.stringify(summary,null,2)+"\n");
  await globalThis.__liveLogQueue;
