@@ -92,8 +92,20 @@ function uiAdd(type){
 function uiClamp(n){n.x=Math.max(0,Math.min(720-n.w,Math.round(+n.x||0)));n.y=Math.max(0,Math.min(480-n.h,Math.round(+n.y||0)));n.w=Math.max(1,Math.min(720,Math.round(+n.w||1)));n.h=Math.max(1,Math.min(480,Math.round(+n.h||1)));n.x=Math.min(n.x,720-n.w);n.y=Math.min(n.y,480-n.h)}
 function uiMakeJson(){
  const target=$('#uiTarget').value,ns=(target==='hud'?'hud':($('#uiNamespace').value.trim()||'custom')).replace(/[^a-z0-9_]/gi,'_');
- const definitions={},instances=[];
- uiNodes.forEach((n,i)=>{const name=(n.name||('element_'+i)).replace(/[^a-z0-9_]/gi,'_');const c={type:n.type,size:[n.w,n.h],offset:[n.x,n.y],anchor_from:'top_left',anchor_to:'top_left'};if(n.type==='label'||n.type==='button')c.text=n.text||'';if(n.type==='image'&&n.texture)c.texture=n.texture.replace(/\.png$/i,'');definitions[name]=c;instances.push({[name+'@'+ns+'.'+name]:{}})});
+ const definitions={},instances=[],used=new Set(['custom_layout','root_panel']);
+ uiNodes.forEach((n,i)=>{
+  const base=(n.name||('element_'+i)).replace(/[^a-z0-9_]/gi,'_')||('element_'+i);let name=base,k=2;while(used.has(name))name=base+'_'+k++;used.add(name);
+  const c={type:n.type,size:[n.w,n.h],offset:[n.x,n.y],anchor_from:'top_left',anchor_to:'top_left'};
+  if(n.type==='label')c.text=n.text||'';
+  if(n.type==='image'&&n.texture)c.texture=n.texture.replace(/\.png$/i,'');
+  if(n.type==='button'){
+   c.default_control=name+'_default';c.hover_control=name+'_hover';c.pressed_control=name+'_pressed';
+   definitions[name+'_default']={type:'label',text:n.text||'ボタン',size:['100%','100%'],text_alignment:'center'};
+   definitions[name+'_hover']={type:'label',text:n.text||'ボタン',size:['100%','100%'],text_alignment:'center'};
+   definitions[name+'_pressed']={type:'label',text:n.text||'ボタン',size:['100%','100%'],text_alignment:'center'};
+  }
+  definitions[name]=c;instances.push({[name+'@'+ns+'.'+name]:{}});
+ });
  definitions.custom_layout={type:'panel',size:['100%','100%'],controls:instances};
  const out={namespace:ns,...definitions};
  if(target==='hud')out.root_panel={modifications:[{array_name:'controls',operation:'insert_front',value:[{'custom_layout@hud.custom_layout':{}}]}]};
@@ -103,6 +115,7 @@ function uiSyncJson(){uiEditor.value=JSON.stringify(uiMakeJson(),null,2);uiStatu
 function uiParseVisual(value){
  if(!value||typeof value!=='object'||Array.isArray(value))throw Error('JSONの最上位はオブジェクトにしてください');
  const ns=typeof value.namespace==='string'?value.namespace:'custom';$('#uiNamespace').value=ns;
+ const isHud=!!value.root_panel?.modifications;$('#uiTarget').value=isHud?'hud':'custom';$('#uiJsonPath').value=isHud?'ui/hud_screen.json':'ui/custom_screen.json';
  let root=null;
  for(const [key,val] of Object.entries(value)){if(key==='namespace'||!val||typeof val!=='object'||Array.isArray(val))continue;if(Array.isArray(val.controls)){root=val;break}}
  if(!root)throw Error('controls配列を持つUI定義が見つかりません。高度な定義はJSON欄で編集してください。');
@@ -113,22 +126,34 @@ function uiParseVisual(value){
  const type=String(raw.type||'panel').split('@')[0];if(!['panel','label','image','button'].includes(type))continue;
  const off=Array.isArray(raw.offset)?raw.offset:[20,20],size=Array.isArray(raw.size)?raw.size:[140,44];
  const num=(v,d)=>typeof v==='number'&&Number.isFinite(v)?v:d;
- const n={name,type,x:num(off[0],20),y:num(off[1],20),w:num(size[0],140),h:num(size[1],44),text:typeof raw.text==='string'?raw.text:'',texture:typeof raw.texture==='string'?raw.texture:''};uiClamp(n);list.push(n);
+ const defaultControl=typeof raw.default_control==='string'?value[raw.default_control]:null;
+ const n={name,type,x:num(off[0],20),y:num(off[1],20),w:num(size[0],140),h:num(size[1],44),text:typeof raw.text==='string'?raw.text:(typeof defaultControl?.text==='string'?defaultControl.text:''),texture:typeof raw.texture==='string'?raw.texture:''};uiClamp(n);list.push(n);
  }
  if(!list.length)throw Error('ビジュアル編集に変換できる panel・label・image・button がありません。元のJSONはJSON欄に残ります。');
- uiNodes=list;uiSelected=0;uiRender();uiFillProps();uiStatus.textContent=list.length+'個の基本パーツを読み込みました。高度なbindings等はビジュアル変換時に保持されないため、元JSONを別途保存してください。';
+ uiNodes=list;uiSelected=0;uiRender();uiFillProps();uiStatus.textContent=list.length+'個の基本パーツを読み込みました。bindings・animations・Molangなどの高度な設定はJSON欄に残りますが、配置JSONを再生成すると省略されるため、元JSONを別途保存してください。';
 }
 function uiValidate(){
  try{
  const value=JSON.parse(uiEditor.value);if(!value||typeof value!=='object'||Array.isArray(value))throw Error('最上位はオブジェクトにしてください');
  const warnings=[];if(typeof value.namespace!=='string'||!value.namespace.trim())warnings.push('namespaceがありません');
- let controlCount=0;
- for(const [key,val] of Object.entries(value)){if(key==='namespace')continue;if(!val||typeof val!=='object'||Array.isArray(val)){warnings.push(key+' はオブジェクトではありません');continue}
- if(val.controls!==undefined){if(!Array.isArray(val.controls))warnings.push(key+'.controls は配列ではありません');else{controlCount+=val.controls.length;val.controls.forEach((item,i)=>{if(!item||typeof item!=='object'||Array.isArray(item))warnings.push(key+'.controls['+i+'] はオブジェクトではありません')})}}
- if(val.type!==undefined&&!['panel','stack_panel','collection_panel','grid','label','image','input_panel','button','toggle','dropdown','slider','slider_box','edit_box','scroll_view','scrollbar_track','scrollbar_box','factory','screen','custom','selection_wheel'].includes(val.type))warnings.push(key+' のtype「'+val.type+'」は既知の基本型リスト外です');
+ const types=['panel','stack_panel','collection_panel','grid','label','image','input_panel','button','toggle','dropdown','slider','slider_box','edit_box','scroll_view','scrollbar_track','scrollbar_box','factory','screen','custom','selection_wheel'];
+ const anchors=['top_left','top_middle','top_right','left_middle','center','right_middle','bottom_left','bottom_middle','bottom_right'];
+ let definitionCount=0,controlCount=0;
+ for(const [key,val] of Object.entries(value)){
+  if(key==='namespace')continue;definitionCount++;
+  if(!val||typeof val!=='object'||Array.isArray(val)){warnings.push(key+' はオブジェクトではありません');continue}
+  if(val.type!==undefined&&!types.includes(val.type))warnings.push(key+' のtype「'+val.type+'」は既知の型ではありません');
+  for(const prop of ['size','offset'])if(val[prop]!==undefined&&(!Array.isArray(val[prop])||val[prop].length!==2))warnings.push(key+'.'+prop+' は2要素の配列にしてください');
+  for(const prop of ['anchor_from','anchor_to'])if(val[prop]!==undefined&&!anchors.includes(val[prop]))warnings.push(key+'.'+prop+' の値が不正です');
+  if(val.controls!==undefined){if(!Array.isArray(val.controls))warnings.push(key+'.controls は配列ではありません');else{controlCount+=val.controls.length;val.controls.forEach((item,i)=>{if(!item||typeof item!=='object'||Array.isArray(item)||Object.keys(item).length!==1)warnings.push(key+'.controls['+i+'] は1つの名前付きコントロールを持つオブジェクトにしてください')})}}
+  if(val.type==='image'&&typeof val.texture!=='string'&&!val.bindings)warnings.push(key+'：imageにtextureまたはbindingsがありません');
+  if(val.type==='image'&&typeof val.texture==='string'&&/\.png$/i.test(val.texture))warnings.push(key+'：textureの参照名は通常 .png 拡張子を付けません');
+  if(val.modifications!==undefined){if(!Array.isArray(val.modifications))warnings.push(key+'.modifications は配列ではありません');else val.modifications.forEach((m,i)=>{if(!m||typeof m!=='object'){warnings.push(key+'.modifications['+i+'] が不正です');return}if(typeof m.array_name!=='string')warnings.push(key+'.modifications['+i+'] にarray_nameがありません');if(!['insert_front','insert_back','insert_after','insert_before','replace','remove','move_front','move_back','move_after','move_before','swap'].includes(m.operation))warnings.push(key+'.modifications['+i+'] のoperationが不明です');if(!['remove','move_front','move_back'].includes(m.operation)&&m.value===undefined&&!m.where)warnings.push(key+'.modifications['+i+'] にvalueまたはwhereがありません')})}
  }
  const p=$('#uiJsonPath').value.trim();if(!/^ui\/[a-z0-9_/-]+\.json$/i.test(p))warnings.push('保存先は ui/ 以下の .json パスにしてください');
- uiStatus.textContent='JSON構文OK。トップレベル定義 '+Math.max(0,Object.keys(value).length-1)+'件／直下controls '+controlCount+'件。'+(warnings.length?'確認事項：'+warnings.join(' / '):'基本構造チェックOK。')+' 実機互換性はMinecraftでの確認が必要です。';
+ const assetNames=new Set(uiAssets.map(a=>a.path.replace(/\.png$/i,'')));
+ for(const [key,val] of Object.entries(value)){if(val&&val.type==='image'&&typeof val.texture==='string'&&val.texture.startsWith('textures/ui/')&&!assetNames.has(val.texture)&&!val.texture.includes('$')){/* vanilla or externally supplied texture; no failure */}}
+ uiStatus.textContent='JSON構文OK。定義 '+definitionCount+'件／controls '+controlCount+'件。'+(warnings.length?'確認事項：'+warnings.join(' / '):'基本構造チェックOK。')+' これは静的チェックで、ゲーム内互換性の保証ではありません。';
  return warnings.length===0;
  }catch(err){uiStatus.textContent='検証エラー：'+err.message;return false}
 }
