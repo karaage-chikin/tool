@@ -327,7 +327,7 @@ async function scanHtmlSource(provider){
  for(let pageNo=1;pageNo<=maxPages&&added<maxNew;pageNo++){
   let url,base,selector;
   if(provider==="ModBay"){base="https://modbay.org";url=pageNo===1?base+"/textures/":base+"/textures/page/"+pageNo+"/";selector='a[href*="/textures/"]';}
-  else if(provider==="Planet Minecraft"){base="https://www.planetminecraft.com";url=base+"/texture-packs/?platform=2&p="+(pageNo-1);selector='a[href*="/texture-pack/"]';}
+  else if(provider==="Planet Minecraft"){base="https://www.planetminecraft.com";url=pageNo===1?base+"/texture-packs/":base+"/texture-packs/?p="+(pageNo-1);selector='a[href*="/texture-pack/"]';}
   else{base="https://www.curseforge.com";url=base+"/minecraft-bedrock/search?class=texture-packs&page="+pageNo+"&pageSize=50&sortBy=latest+update";selector='a[href*="/minecraft-bedrock/texture-packs/"]';}
   liveLog("listing_scan",provider,{page:pageNo,url});
   const html=await fetchText(url),$=load(html),anchors=$(selector).toArray(),candidates=[],seen=new Set();
