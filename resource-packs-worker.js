@@ -6,6 +6,7 @@ const encoder = new TextEncoder();
 function cors(origin) {
   const headers={
     "Access-Control-Allow-Methods": "GET, POST, PUT, DELETE, OPTIONS",
+    "Access-Control-Allow-Credentials": "true",
     "Access-Control-Allow-Headers": "Content-Type, Authorization, If-None-Match",
     "Access-Control-Max-Age": "86400",
     "Vary": "Origin",
@@ -41,9 +42,11 @@ async function makeToken(secret) {
 }
 async function isAdmin(request, secret, env) {
   const auth = request.headers.get("Authorization") || "";
-  const match = auth.match(/^Bearer ([A-Za-z0-9_.-]+)$/);
-  if (!match) return false;
-  const parts = match[1].split(".");
+  const bearer = auth.match(/^Bearer ([A-Za-z0-9_.-]+)$/)?.[1] || "";
+  const cookie = (request.headers.get("Cookie") || "").split(";").map(x=>x.trim()).find(x=>x.startsWith("rp_admin="))?.slice(9) || "";
+  const sessionToken = bearer || cookie;
+  if (!sessionToken || !/^[A-Za-z0-9_.-]{20,2048}$/.test(sessionToken)) return false;
+  const parts = sessionToken.split(".");
   if (parts.length !== 2) return false;
   try {
     const expected = await hmac(secret, parts[0]);
@@ -55,7 +58,7 @@ async function isAdmin(request, secret, env) {
     const payload = JSON.parse(new TextDecoder().decode(unb64url(parts[0])));
     if(payload.role!=="admin"||Number(payload.exp)<=Date.now())return false;
     await ensureAdminLogTables(env);
-    const tokenHash=b64url(new Uint8Array(await crypto.subtle.digest("SHA-256",encoder.encode(match[1]))));
+    const tokenHash=b64url(new Uint8Array(await crypto.subtle.digest("SHA-256",encoder.encode(sessionToken))));
     const revoked=await env.DB.prepare("SELECT 1 AS revoked FROM resource_pack_revoked_sessions WHERE token_hash=? AND expires_at>?").bind(tokenHash,Date.now()).first();
     return !revoked;
   } catch { return false; }
@@ -532,7 +535,7 @@ export default {
       await env.DB.prepare("INSERT INTO resource_pack_live_scan_logs (at,provider,event_type,title,url,detail) VALUES (?,?,?,?,?,?)")
         .bind(String(body.at||new Date().toISOString()).slice(0,40),provider,type,String(body.title||"").slice(0,200),String(body.url||body.sourceUrl||"").slice(0,1000),JSON.stringify(body).slice(0,3000)).run();
       await env.DB.prepare("DELETE FROM resource_pack_live_scan_logs WHERE id NOT IN (SELECT id FROM resource_pack_live_scan_logs ORDER BY id DESC LIMIT 1200)").run();
-      return reply({ok:true},200,origin);
+      return reply({ok:true},200,origin,{"Set-Cookie":"rp_admin=; HttpOnly; Secure; SameSite=None; Path=/; Max-Age=0"});
     }
 
     if(request.method==="POST"&&url.pathname==="/api/admin/logout"){
@@ -559,7 +562,8 @@ export default {
         if (diff !== 0) { await auditEvent(env,request,"access","login_failed","パスワード不一致"); return reply({ error: "パスワードが違います。" }, 401, origin); }
         await resetLoginAttempts(env, request);
         await auditEvent(env,request,"access","login_success","管理者ログイン成功");
-        return reply({ token: await makeToken(env.SESSION_SECRET), expiresIn: SESSION_MS }, 200, origin);
+        const token=await makeToken(env.SESSION_SECRET);
+         return reply({ ok:true, expiresIn:SESSION_MS },200,origin,{"Set-Cookie":"rp_admin="+token+"; HttpOnly; Secure; SameSite=None; Path=/; Max-Age="+Math.floor(SESSION_MS/1000)});
       } catch (error) {
         return reply({ error: error.message || "ログインできませんでした。" }, 400, origin);
       }
