@@ -127,6 +127,10 @@ function filtered(){
  const q=normalized($("search").value),terms=expandSearch(q),fav=favorites();
  let list=packs.filter(p=>(activeCategory==="すべて"||p.category===activeCategory)&&(!favoritesOnly||fav.has(p.id))&&(!q||terms.some(term=>searchableText(p).includes(term))));
  const sort=$("sort").value;
+ if(sort==="new"){
+  const stamp=value=>{const n=Number(value);return Number.isFinite(n)&&n>0?n:(Date.parse(value)||0);};
+  list=[...list].sort((a,b)=>stamp(b.createdAt||b.updatedAt)-stamp(a.createdAt||a.updatedAt)||String(a.id).localeCompare(String(b.id)));
+ }
  if(sort==="az")list=[...list].sort((a,b)=>a.title.localeCompare(b.title,"ja"));
  if(sort==="fav")list=[...list].sort((a,b)=>(Number(fav.has(b.id))-Number(fav.has(a.id)))||a.title.localeCompare(b.title,"ja"));
  if(sort==="updated")list=[...list].sort((a,b)=>String(b.sourceUpdatedAt||b.updatedAt||b.createdAt||"").localeCompare(String(a.sourceUpdatedAt||a.updatedAt||a.createdAt||"")));
