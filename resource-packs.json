@@ -149520,5 +149520,35 @@
     "imagesAttemptedAt": "2026-11-29T12:30:43.373Z",
     "imagesAttemptedSourceUpdatedAt": "2026-11-29",
     "imagesFetchedAt": "2026-11-29"
+  },
+  {
+    "id": "mcpedl-aetherglow-shaders-visuals-vibrant-visuals-c24f28413699",
+    "title": "AetherGlow Shaders & Visuals (Vibrant Visuals + Non-Patch RenderDragon)",
+    "author": "",
+    "category": "シェーダー",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/aetherglow-shaders-visuals-vibrant-visuals-non/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-11-29",
+    "sourceUpdatedAt": "2026-11-29",
+    "thumbnailUrl": "",
+    "galleryImages": []
+  },
+  {
+    "id": "mcpedl-white-pink-ui-22fa6d253616",
+    "title": "White - Pink - UI",
+    "author": "",
+    "category": "UI・テーマ",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/white-pink-ui/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-11-29",
+    "sourceUpdatedAt": "2026-11-29",
+    "thumbnailUrl": "",
+    "galleryImages": []
   }
 ]
