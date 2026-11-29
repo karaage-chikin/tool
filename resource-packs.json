@@ -20313,9 +20313,11 @@
     "imagesFetchedAt": "2026-11-27",
     "fullDescription": "Hides the on-screen touch control circles on mobile for a cleaner, less cluttered view while playing.",
     "detailsFiltered": false,
-    "publishedAt": "2026-11-01 10:56:19Z",
-    "updatedAt": "2026-11-06 17:23:48Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-11-01",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T08:51:14.545Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-sepworks-night-vision",
