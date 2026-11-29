@@ -16060,14 +16060,16 @@
       "https://media.forgecdn.net/attachments/2222/310/whatsapp-image-2026-11-17-at-2-45-01-pm-jpg.jpg",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-11-29",
     "fullDescription": "Makes every ore in Minecraft glow in its own color. Spot diamonds, gold, redstone and more from across the cave.",
     "detailsFiltered": false,
     "publishedAt": "2026-10-07",
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T11:02:59.668Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T11:03:03.070Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-genshin-shader-zephyr",
