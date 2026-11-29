@@ -63,81 +63,23 @@ jobs:
           node --check scripts/resource-pack-progress.mjs
           node --test scripts/resource-pack-utils.test.mjs
       - name: Start progress measurement
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for attempt in 1 2 3; do
-            node scripts/resource-pack-progress.mjs start
-            git add resource-packs.json resource-pack-progress.json resource-pack-primary-stats.json resource-pack-collector-stats.json
-            git commit -m "Record resource pack expansion start"
-            git fetch origin main
-            if git rebase origin/main; then
-              if git push; then exit 0; fi
-            else
-              echo "Progress file changed during startup; restarting from latest main."
-              git rebase --abort || true
-              git reset --hard origin/main
-            fi
-            sleep $((attempt * 2))
-          done
-          echo "Could not push progress after rebasing onto latest main."
-          exit 1
+        run: node scripts/resource-pack-progress.mjs start
       - name: Collect recent Bedrock packs
         run: |
           node scripts/resource-pack-sync.mjs
           node scripts/resource-pack-progress.mjs stage "MCPEDL収集完了・追加サイト収集中"
-          git add resource-packs.json resource-pack-progress.json resource-pack-primary-stats.json
-          git commit -m "Update resource pack expansion progress"
-          for attempt in 1 2 3; do
-            git fetch origin main
-            git rebase origin/main
-            if git push; then exit 0; fi
-            sleep $((attempt * 2))
-          done
-          echo "Could not push progress after rebasing onto latest main."
-          exit 1
       - name: Collect from additional sources
         run: |
           node scripts/resource-pack-additional-source.mjs
           node scripts/resource-pack-progress.mjs stage "追加サイト収集完了・説明情報取得中"
-          git add resource-packs.json resource-pack-progress.json resource-pack-primary-stats.json resource-pack-collector-stats.json
-          git commit -m "Update resource pack expansion progress"
-          for attempt in 1 2 3; do
-            git fetch origin main
-            git rebase origin/main
-            if git push; then exit 0; fi
-            sleep $((attempt * 2))
-          done
-          echo "Could not push progress after rebasing onto latest main."
-          exit 1
       - name: Fetch descriptions and metadata
         run: |
           node scripts/resource-pack-detail-enrichment.mjs
           node scripts/resource-pack-progress.mjs stage "説明・メタデータ取得完了・画像情報取得中"
-          git add resource-packs.json resource-pack-progress.json resource-pack-detail-stats.json
-          git commit -m "Update resource pack expansion progress"
-          for attempt in 1 2 3; do
-            git fetch origin main
-            git rebase origin/main
-            if git push; then exit 0; fi
-            sleep $((attempt * 2))
-          done
-          echo "Could not push progress after rebasing onto latest main."
-          exit 1
       - name: Fetch pack gallery images
         run: |
           node scripts/resource-pack-image-enrichment.mjs
           node scripts/resource-pack-progress.mjs stage "画像情報取得完了・図鑑更新中"
-          git add resource-packs.json resource-pack-progress.json resource-pack-image-stats.json
-          git commit -m "Update resource pack expansion progress"
-          for attempt in 1 2 3; do
-            git fetch origin main
-            git rebase origin/main
-            if git push; then exit 0; fi
-            sleep $((attempt * 2))
-          done
-          echo "Could not push progress after rebasing onto latest main."
-          exit 1
       - name: Commit catalogue updates
         run: |
           git config user.name "github-actions[bot]"
@@ -151,14 +93,13 @@ jobs:
             for attempt in 1 2 3; do
               git fetch origin main
               git rebase origin/main
-              if git push; then
-                exit 0
-              fi
+              if git push; then exit 0; fi
               sleep $((attempt * 2))
             done
             echo "Could not push catalogue after rebasing onto the latest main branch."
             exit 1
           fi
+
       - name: Record failed expansion cycle
         if: failure()
         run: |
