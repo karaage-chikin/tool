@@ -55,7 +55,8 @@ function authorFrom($,ld){
 function validDate(value){if(!value)return "";const d=new Date(value);return Number.isNaN(d.getTime())?"":d.toISOString().slice(0,10);}
 async function one(pack){
  if(!/^https:\/\//i.test(pack.sourceUrl||""))return false;
- if((pack.fullDescription||pack.detailsFiltered)&&pack.detailsFetchedAt>=(pack.sourceUpdatedAt||""))return false;\n const attemptedAt=pack.detailsAttemptedAt||"";\n if(attemptedAt&&pack.detailsAttemptedSourceUpdatedAt===(pack.sourceUpdatedAt||"")&&Date.now()-Date.parse(attemptedAt)<7*24*60*60*1000)return false;
+ if((pack.fullDescription||pack.detailsFiltered)&&pack.detailsFetchedAt>=(pack.sourceUpdatedAt||""))return false;
+ const attemptedAt=pack.detailsAttemptedAt||"";\n if(attemptedAt&&pack.detailsAttemptedSourceUpdatedAt===(pack.sourceUpdatedAt||"")&&Date.now()-Date.parse(attemptedAt)<7*24*60*60*1000)return false;
  try{
   const response=await fetch(pack.sourceUrl,{headers,signal:AbortSignal.timeout(15000)});
   if(response.status===429)throw new Error("HTTP 429 (rate limited)");
@@ -71,7 +72,8 @@ async function one(pack){
   const updated=validDate(ld.dateModified||meta($,"article:modified_time"));
   if(published)pack.publishedAt=published;
   if(updated)pack.updatedAt=updated;
-  pack.detailsFetchedAt=new Date().toISOString().slice(0,10);\n  pack.detailsAttemptedAt=new Date().toISOString();pack.detailsAttemptedSourceUpdatedAt=pack.sourceUpdatedAt||"";
+  pack.detailsFetchedAt=new Date().toISOString().slice(0,10);
+  pack.detailsAttemptedAt=new Date().toISOString();pack.detailsAttemptedSourceUpdatedAt=pack.sourceUpdatedAt||"";
   return true;
  }catch(error){pack.detailsAttemptedAt=new Date().toISOString();pack.detailsAttemptedSourceUpdatedAt=pack.sourceUpdatedAt||"";console.log("Details unavailable:",pack.title,error.message);return false;}
 }
