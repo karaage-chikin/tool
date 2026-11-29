@@ -214,14 +214,27 @@ async function processListingCandidates(provider,candidates,base){
  }
  return added;
 }
+async function fetchMcpedlRest(path){
+ const primary="https://mcpedl.com/wp-json/wp/v2/"+path;
+ try{return await fetchText(primary,"application/json");}
+ catch(error){
+  if(!/HTTP 404/.test(String(error?.message||error)))throw error;
+  const [route,query=""]=path.split("?");
+  const fallback=new URL("https://mcpedl.com/");
+  fallback.searchParams.set("rest_route","/wp/v2/"+route);
+  for(const [key,value] of new URLSearchParams(query))fallback.searchParams.append(key,value);
+  liveLog("rest_fallback","MCPEDL REST API",{primary,fallback:fallback.href,reason:"wp-json route returned 404"});
+  return await fetchText(fallback.href,"application/json");
+ }
+}
 async function scanMcpedlRest(){
  const st=stats["MCPEDL REST API"];let added=0;
- const catText=await fetchText("https://mcpedl.com/wp-json/wp/v2/categories?slug=texture-packs","application/json");
+ const catText=await fetchMcpedlRest("categories?slug=texture-packs");
  const cats=JSON.parse(catText);const categoryId=Array.isArray(cats)?Number(cats[0]?.id):0;
  if(!categoryId)throw new Error("MCPEDL Texture Packs category unavailable");
  for(let pageNo=1;pageNo<=Math.min(20,maxPages)&&added<maxNew;pageNo++){
   const url="https://mcpedl.com/wp-json/wp/v2/posts?categories="+categoryId+"&per_page=100&page="+pageNo+"&orderby=date&order=desc&_embed=author,wp:featuredmedia";
-  let posts;try{posts=JSON.parse(await fetchText(url,"application/json"));}catch(error){if(String(error).includes("HTTP 400"))break;throw error;}
+  let posts;try{posts=JSON.parse(await fetchMcpedlRest("posts?categories="+categoryId+"&per_page=100&page="+pageNo+"&orderby=date&order=desc&_embed=author,wp:featuredmedia"));}catch(error){if(String(error).includes("HTTP 400"))break;throw error;}
   if(!Array.isArray(posts)||!posts.length)break;
   let pageAdded=0;
   for(const post of posts){
