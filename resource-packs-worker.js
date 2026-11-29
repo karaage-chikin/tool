@@ -565,7 +565,7 @@ export default {
         await resetLoginAttempts(env, request);
         await auditEvent(env,request,"access","login_success","管理者ログイン成功");
         const token=await makeToken(env.SESSION_SECRET);
-         return reply({ ok:true, expiresIn:SESSION_MS },200,origin,{"Set-Cookie":"rp_admin="+token+"; HttpOnly; Secure; SameSite=None; Path=/; Max-Age="+Math.floor(SESSION_MS/1000)});
+         return reply({ ok:true, token, expiresIn:SESSION_MS },200,origin,{"Set-Cookie":"rp_admin="+token+"; HttpOnly; Secure; SameSite=None; Path=/; Max-Age="+Math.floor(SESSION_MS/1000)});
       } catch (error) {
         return reply({ error: error.message || "ログインできませんでした。" }, 400, origin);
       }
