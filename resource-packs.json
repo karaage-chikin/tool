@@ -151451,5 +151451,37 @@
     "imagesAttemptedAt": "2026-11-29T15:10:05.082Z",
     "imagesAttemptedSourceUpdatedAt": "2026-10-29",
     "imagesFetchedAt": "2026-11-29"
+  },
+  {
+    "id": "mcpedl-trades-unlocked-2c0ceb47d924",
+    "title": "Trades Unlocked",
+    "author": "",
+    "category": "その他",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/trades-unlocked/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-11-29",
+    "sourceUpdatedAt": "2026-11-29",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2276/544/90195-jpg.jpg",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2276/544/90195-jpg.jpg",
+      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://media.forgecdn.net/attachments/2270/523/89333-webp.webp",
+      "https://media.forgecdn.net/attachments/1308/602/mcpedl.png",
+      "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "Trade Unlocked allows you to access villager trades without having to level up their professions. Unlock trades right from the start and get the items you wa…",
+    "detailsFiltered": false,
+    "publishedAt": "2026-11-26",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T17:11:53.008Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T17:11:53.762Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesFetchedAt": "2026-11-29"
   }
 ]
