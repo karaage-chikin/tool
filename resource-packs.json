@@ -151205,12 +151205,20 @@
     "sourceType": "automatic",
     "createdAt": "2026-11-28",
     "sourceUpdatedAt": "2026-11-28",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://media.forgecdn.net/navbar-image-urls/navbar-image-url_e5ae6cb6-7689-49c3-8c81-581de040070a.webp",
+    "galleryImages": [
+      "https://media.forgecdn.net/navbar-image-urls/navbar-image-url_e5ae6cb6-7689-49c3-8c81-581de040070a.webp",
+      "https://media.forgecdn.net/navbar-image-urls/navbar-image-url_7ad3f0db-115c-42cd-86c0-6ab10978b0e9.webp",
+      "https://static-beta.curseforge.com/images/cf_legacy.png",
+      "https://static-beta.curseforge.com/images/rev/authors_70.webp"
+    ],
     "fullDescription": "Click SoundsByStryerXThis pack adds Clicking Sounds in the game. DownloadDescriptionCommentsFilesGalleryRelationsThere are multiple subpacks to select from, creamy, mechanical, drag, pop, satisfying and mouse click. This pack is best for PvPers who time click or do Java PvP. Bugs: There is a bug in which if we click high cps the sounds don't come but it's just a minor bug. What you're ALLOWED to do with my pack: 1. You're allowed to use my pack 2. You're allowed to make a review video on it, but you have to credit the creator in either the description of the title What you're NOT allowed to to: 1.Make other money links advertising it and gaining money yourself. Thanks for using my pack :) Click Sounds TeamStryerXOwner1ProjectsYoutuber and a really small pack developer",
     "detailsFiltered": false,
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T13:18:32.947Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-28"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-28",
+    "imagesAttemptedAt": "2026-11-29T13:18:36.484Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-28",
+    "imagesFetchedAt": "2026-11-29"
   }
 ]
