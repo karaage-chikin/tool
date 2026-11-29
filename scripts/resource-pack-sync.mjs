@@ -13,8 +13,22 @@ const maxPages=Math.max(1,Math.min(5000,Number(process.env.MAX_MCPEDL_PAGES)||10
 const maxNew=Math.max(0,Math.min(20000,Number(process.env.MAX_NEW_PACKS)||3000));
 const staleLimit=Math.max(2,Math.min(20,Number(process.env.STALE_PAGE_LIMIT)||12));
 const clean=s=>String(s||"").replace(/\s+/g," ").trim();
-let oidcToken=process.env.ACTIONS_ID_TOKEN||"",liveQueue=Promise.resolve();
-function liveLog(type,provider,detail={}){const event={at:new Date().toISOString(),type,provider,...detail};console.log("[LIVE_SCAN] "+JSON.stringify(event));liveQueue=liveQueue.then(async()=>{if(!oidcToken||!process.env.RESOURCE_PACK_LIVE_LOG_URL)return;try{await fetch(process.env.RESOURCE_PACK_LIVE_LOG_URL,{method:"POST",headers:{"Authorization":"Bearer "+oidcToken,"Content-Type":"application/json"},body:JSON.stringify(event),signal:AbortSignal.timeout(8000)});}catch(error){console.warn("Live log delivery failed:",error?.message||error);}});}
+let oidcToken=process.env.ACTIONS_ID_TOKEN||"",liveEvents=[];
+function liveLog(type,provider,detail={}){
+ const event={at:new Date().toISOString(),type,provider,...detail};console.log("[LIVE_SCAN] "+JSON.stringify(event));
+ if(type==="listing_result"&&liveEvents.length<250)liveEvents.push(event);
+}
+async function flushLiveLogs(){
+ const endpoint=process.env.RESOURCE_PACK_LIVE_LOG_URL;
+ if(!oidcToken||!endpoint||!liveEvents.length)return;
+ const events=liveEvents.splice(0,250);
+ for(let i=0;i<events.length;i+=12){
+  const batch=events.slice(i,i+12);
+  const results=await Promise.allSettled(batch.map(event=>fetch(endpoint,{method:"POST",headers:{"Authorization":"Bearer "+oidcToken,"Content-Type":"application/json"},body:JSON.stringify(event),signal:AbortSignal.timeout(4000)})));
+  const failed=results.filter(x=>x.status==="rejected").length;
+  if(failed)console.warn("Live log batch delivery failed:",failed,"/",batch.length);
+ }
+}
 
 async function getPage(page){
  const url=page===1?"https://mcpedl.com/category/texture-packs/":"https://mcpedl.com/category/texture-packs/page/"+page+"/";
@@ -107,6 +121,6 @@ function listingCard($,anchor){
  fs.writeFileSync(path,JSON.stringify(retained,null,2)+"\n");
  const summary={total:retained.length,added,updated,removed,scanned,cutoff:cutoff.toISOString().slice(0,10),maxPages,maxNew,staleLimit,directDownloadable:retained.filter(p=>p.directDownloadAllowed&&p.directDownloadUrl).length};
  fs.writeFileSync("resource-pack-primary-stats.json",JSON.stringify(summary,null,2)+"\n");
- await liveQueue;
+ await flushLiveLogs();
  console.log(JSON.stringify(summary,null,2));
 })().catch(error=>{console.error(error);process.exit(1);});
