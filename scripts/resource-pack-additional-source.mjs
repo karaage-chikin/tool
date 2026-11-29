@@ -323,16 +323,26 @@ async function scanHtmlSource(provider){
 }
 function save(){fs.writeFileSync(file,JSON.stringify(packs,null,2)+"\n");}
 (async()=>{
- const results={};
- for(const [name,scan] of [["MCPEDL REST API",scanMcpedlRest],["GitHub",scanGithubRepos],["CurseForge",()=>scanHtmlSource("CurseForge")],["ModBay",()=>scanHtmlSource("ModBay")],["Planet Minecraft",()=>scanHtmlSource("Planet Minecraft")]]){
-  try{results[name]=await scan();save();}
-  catch(error){console.warn(name+" scan failed; keeping already collected records:",error?.message||error);stats[name].errors++;results[name]=0;save();}
+ const results={},workerStats={};
+ async function runWorker(workerName,tasks){
+  const started=Date.now();
+  for(const [name,scan] of tasks){
+   try{results[name]=await scan();save();}
+   catch(error){console.warn(name+" scan failed; keeping already collected records:",error?.message||error);stats[name].errors++;results[name]=0;save();}
+  }
+  const entries=tasks.map(([name])=>stats[name]);
+  workerStats[workerName]={scanned:entries.reduce((n,x)=>n+Number(x.scanned||0),0),added:entries.reduce((n,x)=>n+Number(x.added||0),0),errors:entries.reduce((n,x)=>n+Number(x.errors||0),0),durationMs:Date.now()-started,sources:tasks.map(([name])=>name)};
  }
+ await Promise.all([
+  runWorker("Worker 1",[["MCPEDL REST API",scanMcpedlRest]]),
+  runWorker("Worker 2",[["GitHub",scanGithubRepos]]),
+  runWorker("Worker 3",[["CurseForge",()=>scanHtmlSource("CurseForge")],["ModBay",()=>scanHtmlSource("ModBay")],["Planet Minecraft",()=>scanHtmlSource("Planet Minecraft")]])
+ ]);
  const added=Object.values(results).reduce((sum,n)=>sum+n,0);
  let primary={};try{primary=JSON.parse(fs.readFileSync("resource-pack-primary-stats.json","utf8"));}catch{}
  const addedBySource={"MCPEDL category listing":Number(primary.added||0),...results};
  const sourceStats={"MCPEDL category listing":{scanned:Number(primary.scanned||0),added:Number(primary.added||0),updated:Number(primary.updated||0),removed:Number(primary.removed||0)},...stats};
- const summary={addedFromAdditionalSource:added,totalNewAdded:Object.values(addedBySource).reduce((sum,n)=>sum+Number(n||0),0),addedBySource,sourceStats,total:packs.length,cutoff:cutoff.toISOString().slice(0,10),maxPages,maxNew,staleLimit};
+ const summary={workerStats,addedFromAdditionalSource:added,totalNewAdded:Object.values(addedBySource).reduce((sum,n)=>sum+Number(n||0),0),addedBySource,sourceStats,total:packs.length,cutoff:cutoff.toISOString().slice(0,10),maxPages,maxNew,staleLimit};
  fs.writeFileSync("resource-pack-collector-stats.json",JSON.stringify(summary,null,2)+"\n");
  await globalThis.__liveLogQueue;
  console.log(JSON.stringify(summary,null,2));
