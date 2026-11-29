@@ -11,7 +11,7 @@ const ids=new Set(packs.map(p=>p.id));
 const headers={"User-Agent":"Mozilla/5.0 (compatible; KaraageChikinBedrockPackDirectory/3.1)","Accept":"text/html,application/xhtml+xml"};
 const maxPages=Math.max(1,Math.min(5000,Number(process.env.MAX_MCPEDL_PAGES)||1000));
 const maxNew=Math.max(0,Math.min(20000,Number(process.env.MAX_NEW_PACKS)||3000));
-const staleLimit=Math.max(3,Math.min(5000,Number(process.env.STALE_PAGE_LIMIT)||1000));
+const staleLimit=Math.max(2,Math.min(20,Number(process.env.STALE_PAGE_LIMIT)||3));
 const clean=s=>String(s||"").replace(/\s+/g," ").trim();
 let oidcToken=process.env.ACTIONS_ID_TOKEN||"",liveQueue=Promise.resolve();
 function liveLog(type,provider,detail={}){const event={at:new Date().toISOString(),type,provider,...detail};console.log("[LIVE_SCAN] "+JSON.stringify(event));liveQueue=liveQueue.then(async()=>{if(!oidcToken||!process.env.RESOURCE_PACK_LIVE_LOG_URL)return;try{await fetch(process.env.RESOURCE_PACK_LIVE_LOG_URL,{method:"POST",headers:{"Authorization":"Bearer "+oidcToken,"Content-Type":"application/json"},body:JSON.stringify(event),signal:AbortSignal.timeout(8000)});}catch(error){console.warn("Live log delivery failed:",error?.message||error);}});}
@@ -35,7 +35,7 @@ function cardDate($,card){
  return null;
 }
 (async()=>{
- let added=0,updated=0,removed=0,scanned=0,reachedOld=false,stalePages=0;
+ let added=0,updated=0,removed=0,scanned=0,reachedOld=false,stalePages=0;\n const seenListingUrls=new Set(known.keys());
  for(let page=1;page<=maxPages&&added<maxNew&&!reachedOld;page++){
   const html=await getPage(page),$=load(html),anchors=$("a[href]").toArray();
   let pageItems=0,pageChanges=0,validListingLinks=0;
@@ -44,7 +44,7 @@ function cardDate($,card){
    const parts=url.pathname.split("/").filter(Boolean);
    if(url.hostname!=="mcpedl.com"||parts.length!==1||/^(category|tag|author|page|wp-json|login|register|search)$/i.test(parts[0]))continue;
    validListingLinks++;
-   const key=normalizeSourceUrl(url.href);if(!key)continue;
+   const key=normalizeSourceUrl(url.href);if(!key||seenListingUrls.has(key))continue;\n   seenListingUrls.add(key);
    const card=a.closest("article, li, .post, .entry, .card, .type-post").first();
    const title=clean(a.text()||a.attr("title")||a.find("img").attr("alt"));
    if(!title||title.length<4||title.length>160||/^\d+(?:\.\d+)?$/.test(title)||/^image$/i.test(title)||isRestricted(title,key))continue;
