@@ -2571,11 +2571,13 @@
     ],
     "imagesFetchedAt": "2026-11-27",
     "sourceUpdatedAt": "2026-11-29",
-    "fullDescription": "ZenXveda Shaders v2.0.5 Major Bug Fixes & Minecraft v26.60+ Compatibility Update Highlights & Improvements: All Previous Bugs Fixed: Resolved all previously reported UI glitches, base class inheritance errors, and screen-redirection issues for a completely smooth and stable experience. Full Compatibility with Minecraft v26.60+: Fully updated, optimized, and tested to run perfectly with the latest Minecraft Bedrock version v26.60+ (including Render Dragon Deferred Technical Preview updates). Dedicated In-Game Shaders Hub: Seamless JSON UI screen hijacking across how_to_play_screen.json , encyclopedia_screen.json , and how_to_play_common.json ensures the custom ★ ZenXveda Shaders Hub ★ opens reliably every time without falling back to vanilla movement guides. Instant Pause Menu Access: Access the Shaders Hub directly from the pause screen (right beneath Settings) for quick calibration during live gameplay on mobile, console, and PC. Vibrant Visuals Setup Guide: In-game step-by-step instructions on toggling Graphics Mode to Vibrant Visuals (Deferred) and enabling the required Render Dragon Features experimental toggle when playing without third-party loaders or patches. Subpack Profiles (Pack Gear Icon): Real Ray Tracing (PBR): Full PBR materials, glossy water reflections, glowing ores, and atmospheric volumetric fog. Fake Ray Tracing (Low GPU): Vibrant color grading and lighting depth without heavy PBR overhead for maximum FPS. Mobile Optimized: Ultra-performance preset tuned specifically for phones and budget devices. Cross-Platform Archive Standards: Verified clean UTF-8 (zero-BOM) files and standard POSIX forward-slash paths for seamless, error-free .mcpack installation across Windows, Android, and iOS.",
+    "fullDescription": "Its A Bedrock shadder Compatible with Both Windows and Android",
     "detailsFiltered": false,
-    "publishedAt": "2026-06-17 10:20:48Z",
-    "updatedAt": "2026-11-22 14:02:46Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-06-17",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T14:47:05.193Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "seed-101",
