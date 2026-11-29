@@ -22,6 +22,6 @@ function pngHeader(width=128,height=128) {
 test("accepts a complete bounded RGBA PNG",()=>{assert.equal(validPng(pngHeader()),true);});
 test("rejects a wrong PNG signature",()=>{const bytes=pngHeader();bytes[0]=0;assert.equal(validPng(bytes),false);});
 test("rejects invalid and excessive dimensions",()=>{assert.equal(validPng(pngHeader(0,128)),false);assert.equal(validPng(pngHeader(8193,1)),false);assert.equal(validPng(pngHeader(8192,8192)),false);});
-test("rejects non-RGBA and undersized data",()=>{const bytes=pngHeader();bytes[29]=2;const ihdrCrcOffset=8+8+13;new DataView(bytes.buffer).setUint32(ihdrCrcOffset,crc32(bytes.subarray(12,ihdrCrcOffset)),false);assert.equal(validPng(bytes),false);assert.equal(validPng(new Uint8Array(8)),false);});
+test("rejects non-RGBA and undersized data",()=>{const bytes=pngHeader();bytes[25]=2;const ihdrCrcOffset=8+8+13;new DataView(bytes.buffer).setUint32(ihdrCrcOffset,crc32(bytes.subarray(12,ihdrCrcOffset)),false);assert.equal(validPng(bytes),false);assert.equal(validPng(new Uint8Array(8)),false);});
 test("rejects corrupted chunk CRC and missing IEND",()=>{const corrupt=pngHeader();corrupt[30]^=1;assert.equal(validPng(corrupt),false);assert.equal(validPng(pngHeader().slice(0,-12)),false);});
 test("CORS only advertises the GitHub Pages origin",()=>{const headers=corsHeaders("https://karaage-chikin.github.io");assert.equal(headers["Access-Control-Allow-Origin"],"https://karaage-chikin.github.io");assert.equal(headers["X-Content-Type-Options"],"nosniff");});
