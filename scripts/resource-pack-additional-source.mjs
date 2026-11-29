@@ -13,7 +13,7 @@ const attemptedUrls=new Set(),attemptedTitles=new Set();
 const headers={"User-Agent":"Mozilla/5.0 (compatible; KaraageChikinBedrockPackDirectory/4.1; +https://karaage-chikin.github.io/tool/)","Accept":"text/html,application/xhtml+xml,application/json"};
 const maxNew=Math.max(0,Math.min(20000,Number(process.env.MAX_NEW_PACKS)||3000));
 const maxPages=Math.max(1,Math.min(1000,Number(process.env.MAX_ADDITIONAL_PAGES)||1000));
-const staleLimit=Math.max(10,Math.min(200,Number(process.env.ADDITIONAL_STALE_PAGE_LIMIT)||60));
+const staleLimit=Math.max(2,Math.min(20,Number(process.env.ADDITIONAL_STALE_PAGE_LIMIT)||3));
 const clean=s=>String(s||"").replace(/\s+/g," ").trim();
 function liveLog(type,provider,detail={}){const event={at:new Date().toISOString(),type,provider,...detail};console.log("[LIVE_SCAN] "+JSON.stringify(event));globalThis.__liveLogQueue=(globalThis.__liveLogQueue||Promise.resolve()).then(async()=>{const endpoint=process.env.RESOURCE_PACK_LIVE_LOG_URL,token=process.env.ACTIONS_ID_TOKEN;if(!endpoint||!token)return;try{await fetch(endpoint,{method:"POST",headers:{"Authorization":"Bearer "+token,"Content-Type":"application/json"},body:JSON.stringify(event),signal:AbortSignal.timeout(8000)});}catch(error){console.warn("Live log delivery failed:",error?.message||error);}});}
 const stats={"MCPEDL REST API":{scanned:0,added:0,duplicates:0,tooOld:0,noDate:0,notBedrock:0,errors:0},GitHub:{scanned:0,added:0,duplicates:0,tooOld:0,noDate:0,notBedrock:0,errors:0},ModBay:{scanned:0,added:0,duplicates:0,tooOld:0,noDate:0,notBedrock:0,errors:0},"Planet Minecraft":{scanned:0,added:0,duplicates:0,tooOld:0,noDate:0,notBedrock:0,errors:0},CurseForge:{scanned:0,added:0,duplicates:0,tooOld:0,noDate:0,notBedrock:0,errors:0}};
