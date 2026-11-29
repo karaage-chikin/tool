@@ -83,6 +83,7 @@ function validatePack(input) {
   if(!description||description.length>1200)return "説明を1〜1200文字で入力してください。";
   const isHttps=value=>{try{const u=new URL(value);return u.protocol==="https:"&&!!u.hostname.includes(".");}catch{return false;}};
   if(!isHttps(url))return "配布元URLはhttps://から始まるURLにしてください。";
+  if(url.length>2000)return "配布元URLは2,000文字以内で入力してください。";
   if(String(input.author||"").length>120||String(input.category||"").length>60||String(input.compatibility||"").length>120)return "入力が長すぎます。";
   if(!PACK_CATEGORIES.includes(String(input.category||"その他").trim()))return "ジャンルを一覧から選択してください。";
   if(!isSafePublicDownloadUrl(url))return "配布元URLのホスト名が安全ではありません。";
@@ -118,6 +119,8 @@ async function readJson(request) {
   try{return JSON.parse(new TextDecoder("utf-8",{fatal:true}).decode(bytes));}
   catch{throw new Error("JSON形式が正しくありません。");}
 }
+const LOGIN_WINDOW_SECONDS=900;
+const LOGIN_MAX_ATTEMPTS=5;
 async function loginAllowed(env, request) {
   const ip = request.headers.get("CF-Connecting-IP") || "unknown";
   const digest = await hmac(env.SESSION_SECRET || "missing-session-secret", "resource-pack-login-ip:" + ip);
@@ -129,8 +132,8 @@ async function loginAllowed(env, request) {
     "attempts = CASE WHEN window_started < ? THEN 1 ELSE attempts + 1 END, " +
     "window_started = CASE WHEN window_started < ? THEN ? ELSE window_started END " +
     "RETURNING attempts"
-  ).bind(key,now,now-900,now-900,now).first();
-  return Number(row?.attempts || 0) <= 5;
+  ).bind(key,now,now-LOGIN_WINDOW_SECONDS,now-LOGIN_WINDOW_SECONDS,now).first();
+  return Number(row?.attempts || 0) <= LOGIN_MAX_ATTEMPTS;
 }
 async function resetLoginAttempts(env, request) {
   const ip = request.headers.get("CF-Connecting-IP") || "unknown";
@@ -251,7 +254,9 @@ async function discoverMcpedl(env, posts=null) {
 }
 function normalizeCandidate(r){return {id:r.id,title:r.title,author:r.author,description:r.description,sourceUrl:r.source_url,provider:r.provider,discoveredAt:r.discovered_at,thumbnailUrl:r.thumbnail_url||"",galleryImages:galleryFromJson(r.gallery_json)};}
 
-let adminLogTablesPromise=null;
+let adminLogTablesPromise=null,lastAdminLogCleanupAt=0;
+const ADMIN_LOG_RETENTION_MS=180*24*60*60*1000;
+const ADMIN_LOG_MAX_ROWS=50000;
 async function ensureAdminLogTables(env) {
   if(!adminLogTablesPromise){
     adminLogTablesPromise=(async()=>{
@@ -267,6 +272,11 @@ async function ensureAdminLogTables(env) {
 async function auditEvent(env, request, type, action, detail="") {
   try {
     await ensureAdminLogTables(env);
+    const cleanupNow=Date.now();
+    if(cleanupNow-lastAdminLogCleanupAt>6*60*60*1000){
+      lastAdminLogCleanupAt=cleanupNow;
+      await env.DB.prepare("DELETE FROM resource_pack_admin_logs WHERE created_at < ? OR id NOT IN (SELECT id FROM resource_pack_admin_logs ORDER BY id DESC LIMIT ?)").bind(cleanupNow-ADMIN_LOG_RETENTION_MS,ADMIN_LOG_MAX_ROWS).run();
+    }
     const actor=request.headers.get("X-Worker-Actor")||"";
     const ip=request.headers.get("CF-Connecting-IP")||"unknown";
     const digest=await crypto.subtle.digest("SHA-256",encoder.encode(ip+":admin-audit-v1"));
@@ -519,7 +529,7 @@ export default {
         if(length>104857600)return reply({error:"ファイルが大きすぎます（上限100MB）。"},413,origin);
         let filename="resource-pack.mcpack";
         try{filename=decodeURIComponent(target.pathname.split("/").pop()||filename);}catch{}
-        filename=filename.split('"').join("_").split("\\").join("_").split(String.fromCharCode(10)).join("_").slice(0,120)||"resource-pack.mcpack";
+        filename=filename.replace(/[\x00-\x1f\x7f]/g,"_").replace(/["\\/]/g,"_").slice(0,120)||"resource-pack.mcpack";
         let downloaded=0;const stream=upstream.body.pipeThrough(new TransformStream({transform(chunk,controller){downloaded+=chunk.byteLength;if(downloaded>104857600)throw new Error("download exceeds 100MB");controller.enqueue(chunk);}}));
         return new Response(stream,{status:200,headers:{"Content-Type":"application/octet-stream","Content-Disposition":"attachment; filename*=UTF-8''"+encodeURIComponent(filename),"Cache-Control":"no-store",...cors(origin)}});
       }catch(error){console.error("Pack download failed",error);return reply({error:"ダウンロードに失敗しました。配布元ページから取得してください。"},502,origin);}
