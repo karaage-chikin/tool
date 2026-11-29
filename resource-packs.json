@@ -6441,11 +6441,13 @@
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
     "imagesFetchedAt": "2026-11-27",
-    "fullDescription": "Villager trades without leveling up. Added quick trading system. Improved interface. General improvements and bug fixes.",
+    "fullDescription": "Trade Unlocked allows you to access villager trades without having to level up their professions. Unlock trades right from the start and get the items you wa…",
     "detailsFiltered": false,
-    "publishedAt": "2026-11-26 10:55:50Z",
-    "updatedAt": "2026-11-26 10:57:52Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-11-26",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T15:54:14.897Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-custom-skins-for-console",
