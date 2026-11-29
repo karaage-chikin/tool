@@ -44,6 +44,7 @@ async function fetchOne(pack){
  for(let i=0;i<targets.length;i+=10){
   const batch=await Promise.all(targets.slice(i,i+10).map(fetchOne));
   for(const item of batch){
+   if(item.attempted){item.pack.imagesAttemptedAt=new Date().toISOString();item.pack.imagesAttemptedSourceUpdatedAt=item.pack.sourceUpdatedAt||item.pack.createdAt||"";}
    if(!item.images.length){failed++;continue;}
    item.pack.thumbnailUrl=item.images[0];
    item.pack.galleryImages=item.images;
