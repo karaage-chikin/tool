@@ -32,6 +32,8 @@ jobs:
       MAX_ADDITIONAL_PAGES: "1000"
       STALE_PAGE_LIMIT: "3"
       ADDITIONAL_STALE_PAGE_LIMIT: "3"
+      DETAIL_CONCURRENCY: "12"
+      IMAGE_CONCURRENCY: "15"
       RESOURCE_PACK_LIVE_LOG_URL: "https://resource-packs-api.karaage-chikin-029.workers.dev/api/collector/live-log"
       GITHUB_TOKEN: "${{ github.token }}"
     steps:
@@ -112,7 +114,7 @@ jobs:
         run: |
           node scripts/resource-pack-detail-enrichment.mjs
           node scripts/resource-pack-progress.mjs stage "説明・メタデータ取得完了・画像情報取得中"
-          git add resource-packs.json resource-pack-progress.json
+          git add resource-packs.json resource-pack-progress.json resource-pack-detail-stats.json
           git commit -m "Update resource pack expansion progress"
           for attempt in 1 2 3; do
             git fetch origin main
@@ -126,7 +128,7 @@ jobs:
         run: |
           node scripts/resource-pack-image-enrichment.mjs
           node scripts/resource-pack-progress.mjs stage "画像情報取得完了・図鑑更新中"
-          git add resource-packs.json resource-pack-progress.json
+          git add resource-packs.json resource-pack-progress.json resource-pack-image-stats.json
           git commit -m "Update resource pack expansion progress"
           for attempt in 1 2 3; do
             git fetch origin main
@@ -141,7 +143,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           node scripts/resource-pack-progress.mjs finish
-          git add resource-pack-progress.json resource-packs.json resource-pack-primary-stats.json resource-pack-collector-stats.json
+          git add resource-pack-progress.json resource-packs.json resource-pack-primary-stats.json resource-pack-collector-stats.json resource-pack-detail-stats.json resource-pack-image-stats.json
           if git diff --cached --quiet; then
             echo "No catalogue changes."
           else
