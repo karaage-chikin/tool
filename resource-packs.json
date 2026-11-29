@@ -23034,7 +23034,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-18",
-    "sourceUpdatedAt": "2026-11-02",
+    "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1978/170/hello-kitty-hotbar-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1978/170/hello-kitty-hotbar-png.png",
@@ -23044,12 +23044,16 @@
       "https://media.forgecdn.net/attachments/1988/801/talking-villager-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-11-29",
     "fullDescription": "Make your Minecraft interface extra adorable with the Cute Hello Kitty Hotbar! 🎀💗 Enjoy a sweet pink-themed hotbar with a cute Hello Kitty-inspired style t…",
     "detailsFiltered": false,
-    "publishedAt": "2026-09-28 10:57:00Z",
-    "updatedAt": "2026-11-02 13:31:35Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-09-28",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T22:18:33.293Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T22:18:34.171Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-nether-haul",
