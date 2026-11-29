@@ -87108,7 +87108,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-08-13",
-    "sourceUpdatedAt": "2026-08-13",
+    "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1501/176/1000347702-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1501/176/1000347702-png.png",
@@ -87132,12 +87132,16 @@
       "https://r2.mcpedl.com/users/4907998/96ededfaa12ee613b1853214b8c9c859.png",
       "https://r2.mcpedl.com/users/4923099/1803a11e1b745d01a30800aecea056c8.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-11-29",
     "fullDescription": "One of the MOST Powerful Pack for Managing Items in Minecraft Bedrock. Light and Customizable!",
     "detailsFiltered": false,
     "publishedAt": "2026-01-29",
-    "updatedAt": "2026-08-13",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T18:11:43.382Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T18:11:44.179Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-classic-axolotl-totem-ca49672d8f8c",
