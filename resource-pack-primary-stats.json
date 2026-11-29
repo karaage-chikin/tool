@@ -1,12 +1,1 @@
-{
-  "total": 5127,
-  "added": 2,
-  "updated": 0,
-  "removed": 0,
-  "scanned": 204,
-  "cutoff": "2025-11-29",
-  "maxPages": 1000,
-  "maxNew": 3000,
-  "staleLimit": 12,
-  "directDownloadable": 0
-}
+{}
