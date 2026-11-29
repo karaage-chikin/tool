@@ -13,7 +13,7 @@ const maxPages=Math.max(1,Math.min(5000,Number(process.env.MAX_MCPEDL_PAGES)||10
 const maxNew=Math.max(0,Math.min(20000,Number(process.env.MAX_NEW_PACKS)||3000));
 const staleLimit=Math.max(3,Math.min(5000,Number(process.env.STALE_PAGE_LIMIT)||1000));
 const clean=s=>String(s||"").replace(/\s+/g," ").trim();
-let oidcToken="",liveQueue=Promise.resolve();
+let oidcToken=process.env.ACTIONS_ID_TOKEN||"",liveQueue=Promise.resolve();
 function liveLog(type,provider,detail={}){const event={at:new Date().toISOString(),type,provider,...detail};console.log("[LIVE_SCAN] "+JSON.stringify(event));liveQueue=liveQueue.then(async()=>{if(!oidcToken||!process.env.RESOURCE_PACK_LIVE_LOG_URL)return;try{await fetch(process.env.RESOURCE_PACK_LIVE_LOG_URL,{method:"POST",headers:{"Authorization":"Bearer "+oidcToken,"Content-Type":"application/json"},body:JSON.stringify(event),signal:AbortSignal.timeout(8000)});}catch(error){console.warn("Live log delivery failed:",error?.message||error);}});}
 
 async function getPage(page){
