@@ -149928,7 +149928,14 @@
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "Custom Title Screen & Panorama: Replaces the default background with an animated scene of a red-and-black suited hero swinging on webs through a dark city sk…",
+    "detailsFiltered": false,
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T12:49:53.315Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-xp-3d-orbs-7f87a2e932ff",
@@ -149943,7 +149950,14 @@
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "Replaces Minecraft's flat XP orbs with glowing 3D cube orbs. They spin, bob and shed sparks and trails in green and yellow. Bedrock Edition.",
+    "detailsFiltered": false,
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T12:49:53.363Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-gogeta-blue-ui-panorama-31019dd1ba17",
@@ -149958,6 +149972,13 @@
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "Transform your Minecraft main menu with Gogeta Blue! This anime-themed UI panorama brings the power and iconic appearance of the fusion warrior from Dragon B…",
+    "detailsFiltered": false,
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T12:49:53.391Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   }
 ]
