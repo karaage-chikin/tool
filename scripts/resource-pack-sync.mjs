@@ -20,11 +20,25 @@ function liveLog(type,provider,detail={}){
 }
 async function flushLiveLogs(){
  const endpoint=process.env.RESOURCE_PACK_LIVE_LOG_URL;
- if(!oidcToken||!endpoint||!liveEvents.length)return;
+ if(!endpoint||!liveEvents.length)return;
+ let token=oidcToken;
+ try{
+  const requestUrl=process.env.ACTIONS_ID_TOKEN_REQUEST_URL,requestToken=process.env.ACTIONS_ID_TOKEN_REQUEST_TOKEN;
+  if(requestUrl&&requestToken){
+   const tokenUrl=new URL(requestUrl);tokenUrl.searchParams.set("audience","resource-pack-live-monitor");
+   const refreshed=await fetch(tokenUrl,{headers:{Authorization:"bearer "+requestToken},signal:AbortSignal.timeout(5000)});
+   if(refreshed.ok){const payload=await refreshed.json();if(payload.value)token=payload.value;}
+   else console.warn("Could not refresh live-log OIDC token: HTTP",refreshed.status);
+  }
+ }catch(error){console.warn("Live-log OIDC refresh failed:",error?.message||error);}
+ if(!token)return;
  const events=liveEvents.splice(0,250);
  for(let i=0;i<events.length;i+=12){
   const batch=events.slice(i,i+12);
-  const results=await Promise.allSettled(batch.map(event=>fetch(endpoint,{method:"POST",headers:{"Authorization":"Bearer "+oidcToken,"Content-Type":"application/json"},body:JSON.stringify(event),signal:AbortSignal.timeout(4000)})));
+  const results=await Promise.allSettled(batch.map(async event=>{
+   const response=await fetch(endpoint,{method:"POST",headers:{"Authorization":"Bearer "+token,"Content-Type":"application/json"},body:JSON.stringify(event),signal:AbortSignal.timeout(4000)});
+   if(!response.ok)throw new Error("HTTP "+response.status);
+  }));
   const failed=results.filter(x=>x.status==="rejected").length;
   if(failed)console.warn("Live log batch delivery failed:",failed,"/",batch.length);
  }
