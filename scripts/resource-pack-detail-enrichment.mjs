@@ -92,7 +92,7 @@ async function run(){
  const retained=packs.filter(p=>!isRestricted(p.title,p.sourceUrl,p.description,p.fullDescription,Array.isArray(p.tags)?p.tags.join(" "):p.tags,p.category));
  fs.writeFileSync(file,JSON.stringify(retained,null,2)+"\n");
  const summary={worker:"説明・メタデータ",targets:targets.length,scanned:targets.length,updated,failed,errors:failed,durationMs:Date.now()-runStarted,concurrency:CONCURRENCY,filteredRestricted:before-retained.length,total:retained.length};
- fs.writeFileSync("resource-pack-detail-stats.json",JSON.stringify(summary,null,2)+"\\n");
+ fs.writeFileSync("resource-pack-detail-stats.json",JSON.stringify(summary,null,2)+"\n");
  console.log(JSON.stringify(summary,null,2));
 }
 run().catch(error=>{console.error(error);process.exit(1);});
