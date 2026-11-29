@@ -151265,14 +151265,31 @@
     "sourceType": "automatic",
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2299/706/thumbnail-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2299/706/thumbnail-png.png",
+      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://media.forgecdn.net/attachments/2259/744/thumbnail-png.png",
+      "https://media.forgecdn.net/attachments/2259/79/thumbnail-png.png",
+      "https://media.forgecdn.net/attachments/2294/266/thumbnail-png.png",
+      "https://r2.mcpedl.com/users/598965/7184947954ed2b1c460f9c03eaef6eb4.png",
+      "https://r2.mcpedl.com/users/4325784/1c16007fee0d9e6a88ab57bb827b77a5.png",
+      "https://r2.mcpedl.com/users/903671/44f54e80f2728b550bc1fd3416ee1a3c.png",
+      "https://r2.mcpedl.com/users/905924/f43dc920fde823b1f4dd07b1378a5e56.png",
+      "https://r2.mcpedl.com/users/268359/66acd9e3b1fbda0646e86beb216bf1e8.png",
+      "https://r2.mcpedl.com/users/404506/955f0471d4f5400b532e0c65e264b71b.png",
+      "https://r2.mcpedl.com/users/191632/ad587f3d306861f53432ac9bbdc55bab.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
     "fullDescription": "Resource pack that adds a more colorful and lively style to the user interface, with extra features.",
     "detailsFiltered": false,
     "publishedAt": "2025-07-31",
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T13:48:51.003Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T13:48:54.157Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesFetchedAt": "2026-11-29"
   }
 ]
