@@ -660,9 +660,11 @@
     "sourceUpdatedAt": "2026-11-29",
     "fullDescription": "Experience breathtaking visuals with Origin Vibrant Visuals. Featuring stunning water reflections and enhanced lighting effects, this pack creates a vibrant,…",
     "detailsFiltered": false,
-    "publishedAt": "2026-07-27 12:09:17Z",
-    "updatedAt": "2026-11-27 07:58:45Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-07-27",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T03:18:33.222Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "seed-026",
@@ -1365,9 +1367,11 @@
     "sourceUpdatedAt": "2026-11-29",
     "fullDescription": "Hyper Visuals is a bold and realistic resource pack designed to make your Minecraft world pop with energy. Featuring enhanced lighting, realistic colors, and…",
     "detailsFiltered": false,
-    "publishedAt": "2025-09-20 12:57:48Z",
-    "updatedAt": "2026-11-27 08:00:46Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2025-09-20",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T03:18:33.298Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "seed-055",
@@ -17818,11 +17822,13 @@
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
     "imagesFetchedAt": "2026-11-27",
-    "fullDescription": "Add Entities PBR support: - Hoglin, Zoglin variants. - Illager: Evoker, Ravenger. - Piglin families. - Pillager. - Skeleton families: Bogged, Horse Skeleton, Horse Skeleton Baby, Parched, Stray, Wither. - Vex. - Vindicator. - Witch. Refine Chest Boat family MER map. Refine Cold Taiga, Global, Mesa, Pale garden, Savanna atmosphere horizon_blend_stops.",
+    "fullDescription": "Vibrant Legacy Rewrite is a reboot of my old project, Vibrant Legacy!",
     "detailsFiltered": false,
-    "publishedAt": "2025-09-16 07:25:04Z",
-    "updatedAt": "2026-11-10 11:35:24Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2025-09-16",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T03:18:33.566Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-animated-herta-ui",
@@ -136082,7 +136088,12 @@
     "createdAt": "2026-11-23",
     "sourceUpdatedAt": "2026-11-23",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "BranchesTagsOpen more actions menuLatest commit History82 Commits82 CommitsFolders and filesNameNameLast commit messageLast commit date.claude.claude .github.github elytra_in_lavaelytra_in_lava no_bat_spawnno_bat_spawn quiet_ravagerquiet_ravager scriptsscripts silk_touch_dropsilk_touch_drop .gitignore.gitignore .oxfmtrc.json.oxfmtrc.json .oxlintrc.json.oxlintrc.json .pre-commit-config.yaml.pre-commit-config.yaml AGENTS.mdAGENTS.md Build-McAddon.ps1Build-McAddon.ps1 CLAUDE.mdCLAUDE.md PLAN.mdPLAN.md README.mdREADME.md cliff.tomlcliff.toml package.jsonpackage.json renovate.jsonrenovate.json Repository files navigationmcpe Three independent Minecraft Bedrock Edition packs. Each has its own folder, manifest, and UUIDs; any of them can be applied to a world without the others, and all can be enabled together. silk_touch_drop (behavior pack) — always drop exactly 1 of a block when broken, Silk Touch or not no_bat_spawn (behavior pack) — stop bats spawning naturally quiet_ravager (resource pack) — lower vanilla Ravager sounds to 20% volume Silk Touch Drops Behavior pack that changes vanilla break-drop behavior for a set of blocks: breaking any of them with any tool, including bare hand, always drops exactly 1 of the block itself. Silk Touch makes no difference. No other block, item, recipe, or vanilla behavior is changed. Covered blocks: All vanilla leaves (oak, spruce, birch, jungle, acacia, dark oak, mangrove, cherry, azalea, flowering azalea), vines, weeping vines, twisting vines Sculk family: sculk, sculk vein, sculk catalyst, sculk shrieker, sculk sensor, calibrated sculk sensor. The four non-sculk-block members normally drop nothing (experience only) without Silk Touch. Ice, packed ice, blue ice. Plain ice normally leaves water behind and drops nothing; this pack drops the ice block and leaves air, matching Silk Touch behavior. Turtle egg. A turtle egg block holds 1-4 eggs; this pack drops exactly 1 regardless of how many the block held, consistent with the one-drop rule applied everywhere else. Glass: plain glass, tinted glass, all 16 stained glass colors, plain glass pane, and all 16 stained glass pane colors. Normally these shatter without Silk Touch; this pack always drops exactly 1 of the block broken. Ender Chest: normally drops 8 obsidian without Silk Touch, or the chest itself with Silk Touch; this pack always drops exactly 1 minecraft:ender_chest regardless. Ender Chest interaction and per-player stored contents are untouched — the pack only affects the block-break moment. Supported Bedrock version 1.26.40.05 and newer (min_engine_version [1, 26, 40]). Uses the stable @minecraft/server 2.9.0 script module - no experimental toggles or Beta APIs required. Installation Copy the silk_touch_drop folder into your Bedrock development_behavior_packs directory (or import it as a .mcpack): %LOCALAPPDATA%\\Packages\\Microsoft.MinecraftUWP_8wekyb3d8bbwe\\LocalState\\games\\com.mojang\\development_behavior_packs\\silk_touch_drop Enabling in a world Create or open a world's settings. Under Behavior Packs, find Silk Touch Drops in the available list and activate it. No resource pack or experimental toggles are required. Works in existing survival worlds; no world conversion needed. Testing In a world with the pack active, break each covered block and confirm exactly 1 of itself drops each time: Bare hand Wooden pickaxe / shears (whichever is the vanilla tool for that block) Diamond tool with Silk Touch Diamond tool without Silk Touch Creative mode: block breaks instantly, drops nothing (matches vanilla creative behavior) Ender Chest specifically: place a few items in it, break it, place a new one, confirm the same items are still there (contents are stored per-player, not on the block, and are unaffected) Deliberately not covered Bee nests and beehives. A bee nest already drops itself with Silk Touch, and crucially it drops with the bees still inside. Because this pack works by cancelling the break and spawning a fresh item, it can only ever produce an empty nest — covering it would make the Silk Touch case strictly worse than vanilla. Any block whose value lives in its block entity data belongs in this category. Known limitations Breaking is implemented by cancelling the vanilla break and re-creating it in script, so the tool used takes no durability damage from breaking a covered block. Only covers player breaks. Explosions, pistons, and /setblock ... destroy do not fire the event this pack hooks, so they still use vanilla drop behavior. Ender Chests have very high blast resistance, so normal explosions (TNT, creepers) cannot break them regardless. No Bat Spawn Behavior pack that stops bats spawning naturally, via a data-driven spawn_rules/bat.json override with an empty conditions array — no script, no @minecraft/server dependency. Bat spawn eggs, /summon minecraft:bat, and monster spawners are unaffected; already-spawned bats are not removed. See no_bat_spawn/README.md for the full scope, installation, and testing steps. AboutMinecraft bedrock behavior packs/texture packsTopicsbedrock-addonmcpemcpe-addonminecraftminecraft-bedrock-moddingResourcesReadmeActivityStarsWatchersForks1 forkReport repositoryReleasesUsed byContributorsLanguages",
+    "detailsFiltered": false,
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T03:18:33.520Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-23"
   },
   {
     "id": "github-mc_be_lothlorien-bffa64d8011e",
@@ -136097,7 +136108,12 @@
     "createdAt": "2026-11-28",
     "sourceUpdatedAt": "2026-11-28",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "",
+    "detailsFiltered": true,
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T03:18:33.454Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-28"
   },
   {
     "id": "github-xray-plus-44b157e3ff04",
@@ -136112,7 +136128,12 @@
     "createdAt": "2026-07-12",
     "sourceUpdatedAt": "2026-07-12",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "BranchesTagsOpen more actions menuLatest commit History3 Commits3 CommitsFolders and filesNameNameLast commit messageLast commit datexrayxray CHANGELOG.mdCHANGELOG.md README.mdREADME.md Repository files navigationX-ray plus+ by Aizhu This resource pack makes underground ores easy to find by turning most underground blocks transparent while keeping all ores clearly visible with outlines. Without night vision (Smooth Lighting OFF + Brightness 100%) With night vision With block outlines Features Transparent stone, deepslate, and underground blocks All ores remain visible and easy to identify with outlines Supports overworld and underground mining Optimized for mobile devices Safe to use with achievements enabled Performance Optimized for MCPE and low-end devices. No heavy shaders or scripts, ensuring smooth gameplay without significant FPS drops. Notes Resource pack only (no behavior pack required) Best used for mining and exploration Use responsibly on multiplayer servers Supported Versions Minecraft Bedrock Edition (MCPE/BE) Official/patch Version 1.21+ Support me YouTube: @siaizhu TikTok: @siiaizhu Donate: Sociabuzz Ko-fi Discord Community: Coming Soon More addons and texture packs: https://legacy.curseforge.com/members/aizhu/projects If you enjoy this addon, consider following me on CurseForge so you don't miss future updates and new projects. AboutClean outline X-Ray texture pack for Minecraft Bedrock. Easier mining while staying survival-friendlywww.curseforge.com/minecraft-bedrock/texture-packs/x-ray-plus-plusTopicsmcbemcpeminecraftminecraft-pommresources-packtexture-packxrayResourcesReadmeActivityStarsWatchersForks0 forksReport repositoryReleasesPackagesContributors",
+    "detailsFiltered": false,
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T03:18:33.430Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-07-12"
   },
   {
     "id": "github-Hovac-Texture-Pack-09ce25c7767a",
@@ -136127,7 +136148,12 @@
     "createdAt": "2026-05-28",
     "sourceUpdatedAt": "2026-05-28",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "BranchesTagsOpen more actions menuLatest commit History9 Commits9 CommitsFolders and filesNameNameLast commit messageLast commit datesrcsrc .gitattributes.gitattributes LICENSELICENSE README.mdREADME.md Texture pack installer.batTexture pack installer.bat Repository files navigationHovac-Texture-Pack A custom Minecraft Bedrock Edition (MCBE) texture pack designed for a unique gameplay experience. 📁 Repository Structure src/: Contains the core pack files (manifest, icon, and textures). particles/: Custom particle effects. 🚀 Installation Use the Texture pack installer.bat Activate the pack in Settings > Global Resources. ✨ Features High-fidelity textures Custom UI elements Optimized for performance 🛠️ Development If you want to contribute or modify the pack: Clone the repo: git clone https://github.com/P4pawan/Hovac-Texture-Pack.git Make your changes in the /src folder. Test in-game using the \"Development Resource Packs\" folder. Created with ❤️ by [SweatyHovac] AboutHovac's texture pack for MCBE + MCPE with custom UI, sfx and font.ResourcesReadmeMIT licenseActivityStarsWatchersForks0 forksReport repositoryReleasesPackagesContributorsLanguages",
+    "detailsFiltered": false,
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T03:18:33.408Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-05-28"
   },
   {
     "id": "github-Tessera-a229edf2e992",
@@ -136142,7 +136168,12 @@
     "createdAt": "2026-11-25",
     "sourceUpdatedAt": "2026-11-25",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "BranchesTagsOpen more actions menuLatest commit History2 Commits2 CommitsFolders and filesNameNameLast commit messageLast commit date.github/workflows.github/workflows docsdocs include/Tesserainclude/Tessera packspacks srcsrc third_party/chunkerthird_party/chunker toolstools .gitignore.gitignore CHANGELOG.mdCHANGELOG.md COPYINGCOPYING LICENSELICENSE README.mdREADME.md THIRD_PARTY_NOTICES.mdTHIRD_PARTY_NOTICES.md lip.tomllip.toml manifest.jsonmanifest.json xmake.luaxmake.lua Repository files navigationTessera LeviLamina client mod for Minecraft Bedrock (1.26.60, Windows): resource packs can use the Java Edition resource pack format for blocks and items — block states, 3D models, OptiFine connected textures and CIT, 1.21.4 item definitions, labPBR — on top of everything they already do as Bedrock packs. Guide (what it can do, how it works, making packs, tool, API): English · 简体中文 · 繁體中文 More: API reference · roadmap · research notes Build export PATH=\"/path/to/LLVM-22/bin:$PATH\" # clang-cl from LLVM 22 xmake f -a x64 -m release -p windows -y xmake build Tessera # the mod -> bin/Tessera/ xmake build tessera_tool # the pack tool -> build/windows/x64/release/tessera-tool.exe Low-level rules (state_textures.json) Besides Java-format assets, a pack can also give Tessera rules directly in state_textures.json at its root (Bedrock state names, texture names from terrain_texture.json): { \"format_version\": 1, \"rules\": [ { \"block\": \"redstone_wire\", \"when\": { \"redstone_signal\": \"1..15\" }, \"on\": [\"north\", \"south\", \"east\", \"west\"], \"replace\": { \"redstone_dust_line\": \"my_dust_climb_p{redstone_signal}\" }, \"tint\": \"none\" } ] } Field Meaning block Block name or list (minecraft: optional) when State conditions: number, true/false, string, range \"a..b\", or a list of these; computed states (tessera:…) and other mods' keys too on Where the quad sits in the block cell: bottom, top, north, south, east, west, side, center replace Source texture → target texture (name#1 picks an array entry, {state} is replaced by the value); \"*\" / \"*:<face>\" replace by face position rotation { \"x\": 90, \"y\": 180 }: Java-style rotation for \"*:<face>\" keys tint keep (default), none, or #RRGGBB The first matching rule wins for each quad. Details: docs/api.md. AboutJava resource pack features for Minecraft Bedrock: block states, 3D models, connected textures (OptiFine CTM), CIT, 1.21.4 item definitions and labPBR, read straight from Java-format files in Bedrock packs. LeviLamina library mod.ResourcesReadmeActivityStarsWatchersForks0 forksReport repositoryReleasesPackagesContributorsLanguages",
+    "detailsFiltered": false,
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T03:18:33.494Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-25"
   },
   {
     "id": "github-Vantage-8c6788818e4d",
@@ -136157,7 +136188,12 @@
     "createdAt": "2026-11-25",
     "sourceUpdatedAt": "2026-11-25",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "",
+    "detailsFiltered": true,
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T03:18:33.387Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-25"
   },
   {
     "id": "github-yasuflatland-ride-minecraft-194b442f223a",
@@ -136172,6 +136208,11 @@
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "",
+    "detailsFiltered": true,
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T03:18:33.557Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   }
 ]
