@@ -82,11 +82,11 @@ function uiFillProps(){
  const n=uiNodes[uiSelected],ids=['uiNodeName','uiNodeType','uiNodeX','uiNodeY','uiNodeW','uiNodeH','uiNodeText','uiNodeTexture'];
  ids.forEach(id=>{const el=$('#'+id);if(el)el.disabled=!n});
  if(!n){$('#uiNodeStatus').textContent='パーツを選択してください。';return}
- $('#uiNodeName').value=n.name;$('#uiNodeType').value=n.type;$('#uiNodeX').value=n.x;$('#uiNodeY').value=n.y;$('#uiNodeW').value=n.w;$('#uiNodeH').value=n.h;$('#uiNodeText').value=n.text||'';$('#uiNodeTexture').value=n.texture||'';
+ $('#uiNodeName').value=n.name;$('#uiNodeType').value=n.type;$('#uiNodeX').value=n.x;$('#uiNodeY').value=n.y;$('#uiNodeW').value=n.w;$('#uiNodeH').value=n.h;$('#uiNodeText').value=n.text||'';$('#uiNodeTexture').value=n.texture||'';$('#uiNodeExtra').value=n.extra||'';
  $('#uiNodeStatus').textContent='選択中：'+n.name+'（'+n.type+'）';
 }
 function uiAdd(type){
- const n={name:type+'_'+(uiNodes.length+1),type,x:250+uiNodes.length*12,y:130+uiNodes.length*12,w:type==='panel'?240:160,h:type==='label'?36:52,text:type==='label'?'テキスト':type==='button'?'ボタン':'',texture:''};
+ const n={name:type+'_'+(uiNodes.length+1),type,x:250+uiNodes.length*12,y:130+uiNodes.length*12,w:type==='panel'?240:160,h:type==='label'?36:52,text:type==='label'?'テキスト':type==='button'?'ボタン':'',texture:'',extra:''};
  uiNodes.push(n);uiSelect(uiNodes.length-1);
 }
 function uiClamp(n){n.x=Math.max(0,Math.min(720-n.w,Math.round(+n.x||0)));n.y=Math.max(0,Math.min(480-n.h,Math.round(+n.y||0)));n.w=Math.max(1,Math.min(720,Math.round(+n.w||1)));n.h=Math.max(1,Math.min(480,Math.round(+n.h||1)));n.x=Math.min(n.x,720-n.w);n.y=Math.min(n.y,480-n.h)}
@@ -104,6 +104,12 @@ function uiMakeJson(){
    definitions[name+'_hover']={type:'label',text:n.text||'ボタン',size:['100%','100%'],text_alignment:'center'};
    definitions[name+'_pressed']={type:'label',text:n.text||'ボタン',size:['100%','100%'],text_alignment:'center'};
   }
+  if(n.type==='toggle'){
+   c.toggle_name=name;c.toggle_default_state=false;c.checked_control=name+'_checked';c.unchecked_control=name+'_unchecked';
+   definitions[name+'_checked']={type:'label',text:n.text||'ON',size:['100%','100%'],text_alignment:'center'};
+   definitions[name+'_unchecked']={type:'label',text:n.text||'OFF',size:['100%','100%'],text_alignment:'center'};
+  }
+  if(n.extra&&n.extra.trim()){const extra=JSON.parse(n.extra);if(!extra||typeof extra!=='object'||Array.isArray(extra))throw Error(name+' の追加プロパティはJSONオブジェクトにしてください');Object.assign(c,extra)}
   definitions[name]=c;instances.push({[name+'@'+ns+'.'+name]:{}});
  });
  definitions.custom_layout={type:'panel',size:['100%','100%'],controls:instances};
@@ -111,7 +117,7 @@ function uiMakeJson(){
  if(target==='hud')out.root_panel={modifications:[{array_name:'controls',operation:'insert_front',value:[{'custom_layout@hud.custom_layout':{}}]}]};
  return out;
 }
-function uiSyncJson(){uiEditor.value=JSON.stringify(uiMakeJson(),null,2);uiStatus.textContent='ビジュアル配置をJSONへ反映しました。保存先・画像パスを確認してください。'}
+function uiSyncJson(){try{uiEditor.value=JSON.stringify(uiMakeJson(),null,2);uiStatus.textContent='ビジュアル配置をJSONへ反映しました。保存先・画像パスを確認してください。'}catch(err){uiStatus.textContent='JSON生成エラー：'+err.message}}
 function uiParseVisual(value){
  if(!value||typeof value!=='object'||Array.isArray(value))throw Error('JSONの最上位はオブジェクトにしてください');
  const ns=typeof value.namespace==='string'?value.namespace:'custom';$('#uiNamespace').value=ns;
@@ -127,7 +133,7 @@ function uiParseVisual(value){
  const off=Array.isArray(raw.offset)?raw.offset:[20,20],size=Array.isArray(raw.size)?raw.size:[140,44];
  const num=(v,d)=>typeof v==='number'&&Number.isFinite(v)?v:d;
  const defaultControl=typeof raw.default_control==='string'?value[raw.default_control]:null;
- const n={name,type,x:num(off[0],20),y:num(off[1],20),w:num(size[0],140),h:num(size[1],44),text:typeof raw.text==='string'?raw.text:(typeof defaultControl?.text==='string'?defaultControl.text:''),texture:typeof raw.texture==='string'?raw.texture:''};uiClamp(n);list.push(n);
+ const known=['type','size','offset','anchor_from','anchor_to','text','texture','default_control','hover_control','pressed_control'];const extra=Object.fromEntries(Object.entries(raw).filter(([k])=>!known.includes(k)));const n={name,type,x:num(off[0],20),y:num(off[1],20),w:num(size[0],140),h:num(size[1],44),text:typeof raw.text==='string'?raw.text:(typeof defaultControl?.text==='string'?defaultControl.text:''),texture:typeof raw.texture==='string'?raw.texture:'',extra:Object.keys(extra).length?JSON.stringify(extra,null,2):''};uiClamp(n);list.push(n);
  }
  if(!list.length)throw Error('ビジュアル編集に変換できる panel・label・image・button がありません。元のJSONはJSON欄に残ります。');
  uiNodes=list;uiSelected=0;uiRender();uiFillProps();uiStatus.textContent=list.length+'個の基本パーツを読み込みました。bindings・animations・Molangなどの高度な設定はJSON欄に残りますが、配置JSONを再生成すると省略されるため、元JSONを別途保存してください。';
@@ -164,7 +170,7 @@ if(uiEditor){
  uiStage.addEventListener('pointermove',e=>{if(!uiDrag)return;const n=uiNodes[uiDrag.i];n.x=uiDrag.x+(e.clientX-uiDrag.startX)*uiDrag.scaleX;n.y=uiDrag.y+(e.clientY-uiDrag.startY)*uiDrag.scaleY;uiClamp(n);uiRender();uiFillProps()});
  const endDrag=()=>{uiDrag=null};uiStage.addEventListener('pointerup',endDrag);uiStage.addEventListener('pointercancel',endDrag);
  const bindProp=(id,key,convert)=>$('#'+id).addEventListener('input',e=>{const n=uiNodes[uiSelected];if(!n)return;n[key]=convert?convert(e.target.value):e.target.value;if(['x','y','w','h'].includes(key))uiClamp(n);uiRender()});
- bindProp('uiNodeName','name');bindProp('uiNodeType','type');bindProp('uiNodeX','x',Number);bindProp('uiNodeY','y',Number);bindProp('uiNodeW','w',Number);bindProp('uiNodeH','h',Number);bindProp('uiNodeText','text');bindProp('uiNodeTexture','texture');
+ bindProp('uiNodeName','name');bindProp('uiNodeType','type');bindProp('uiNodeX','x',Number);bindProp('uiNodeY','y',Number);bindProp('uiNodeW','w',Number);bindProp('uiNodeH','h',Number);bindProp('uiNodeText','text');bindProp('uiNodeTexture','texture');bindProp('uiNodeExtra','extra');
  $('#uiTarget').onchange=()=>{if($('#uiTarget').value==='hud'){$('#uiNamespace').value='hud';$('#uiJsonPath').value='ui/hud_screen.json'}else{$('#uiNamespace').value='custom';$('#uiJsonPath').value='ui/custom_screen.json'}};
  $('#uiGenerateJson').onclick=uiSyncJson;
  $('#uiLoadJsonVisual').onclick=()=>{try{uiParseVisual(JSON.parse(uiEditor.value))}catch(err){uiStatus.textContent='配置読み込み失敗：'+err.message}};
