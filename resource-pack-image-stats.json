@@ -1,10 +1,10 @@
 {
   "worker": "画像取得",
-  "scanned": 3,
-  "updated": 3,
-  "totalImages": 17,
+  "scanned": 6,
+  "updated": 6,
+  "totalImages": 42,
   "withoutImages": 0,
-  "missingBefore": 3,
+  "missingBefore": 6,
   "missingAfter": 0,
   "eligibleSources": [
     "mcpedl.com",
