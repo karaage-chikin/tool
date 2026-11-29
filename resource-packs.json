@@ -150856,15 +150856,24 @@
     "sourceType": "automatic",
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2299/170/image_acfea5c5-jpg.jpg",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2299/170/image_acfea5c5-jpg.jpg",
+      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://media.forgecdn.net/attachments/2093/457/mcpe_essentials_plus_curseforge_media-jpg.jpg",
+      "https://media.forgecdn.net/attachments/1999/536/img_20260930_091659-jpg.jpg",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
     "fullDescription": "Java-style hitboxes for players, mobs, and projectiles in Minecraft Bedrock Edition. Perfect for PvP and combat!",
     "detailsFiltered": false,
     "publishedAt": "2026-11-29",
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T13:03:40.493Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T13:03:44.181Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesFetchedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-classic-fps-boost-8e5cb6b4ec92",
@@ -150878,15 +150887,25 @@
     "sourceType": "automatic",
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2298/103/30803-jpg.jpg",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2298/103/30803-jpg.jpg",
+      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://media.forgecdn.net/attachments/2053/166/file_000000007e70821198a71bdfbbf4f07a-png.png",
+      "https://media.forgecdn.net/attachments/2138/121/9364-png.png",
+      "https://media.forgecdn.net/attachments/2208/196/14612-png.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
     "fullDescription": "",
     "detailsFiltered": true,
     "publishedAt": "2026-11-29",
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T13:03:40.521Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T13:03:44.181Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesFetchedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-animated-solar-system-ui-3fc0ebcce2d0",
@@ -150900,14 +150919,24 @@
     "sourceType": "automatic",
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2297/939/ezgif-457ef64519cbfc48-gif.gif",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2297/939/ezgif-457ef64519cbfc48-gif.gif",
+      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://media.forgecdn.net/attachments/1948/560/chatgpt-image-sep-15-2026-01_50_02-pm-1-png.png",
+      "https://media.forgecdn.net/attachments/1308/602/mcpedl.png",
+      "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
     "fullDescription": "Turn your Minecraft menus into deep space! A fully animated HD solar system background with a clean, stylish custom UI, for Bedrock & Pocket Edition 1.21.80+.",
     "detailsFiltered": false,
     "publishedAt": "2026-11-29",
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T13:03:40.863Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T13:03:44.181Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesFetchedAt": "2026-11-29"
   }
 ]
