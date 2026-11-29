@@ -1,16 +1,21 @@
 {
   "schema": 2,
-  "updatedAt": "2026-11-29T13:10:46.763Z",
+  "updatedAt": "2026-11-29T13:10:54.972Z",
   "status": "running",
   "runStartedAt": "2026-11-29T13:10:46.763Z",
   "runFinishedAt": null,
   "baselineCount": 5133,
   "currentCount": 5133,
-  "stage": "収集ジョブを開始",
+  "stage": "MCPEDL収集完了・追加サイト収集中",
   "stageHistory": [
     {
       "at": "2026-11-29T13:10:46.763Z",
       "stage": "収集ジョブを開始",
+      "count": 5133
+    },
+    {
+      "at": "2026-11-29T13:10:54.972Z",
+      "stage": "MCPEDL収集完了・追加サイト収集中",
       "count": 5133
     }
   ],
