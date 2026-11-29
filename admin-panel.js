@@ -216,6 +216,8 @@ async function loadStorage(seq){
  else html+='<p class="notice">Cloudflare D1の実使用量を取得できませんでした。</p>';
  if(sb.available){
   html+=storageMeter("Supabase Storage（画像＋パック合計）",sb.usedBytes,1024*1024*1024,"Free枠1GiB・両バケット共有");
+  html+='<h3>バケット別の容量内訳（共通1GiB枠）</h3>';
+  for(const b of (sb.buckets||[]))html+=storageMeter(b.id,b.usedBytes,1024*1024*1024,number(b.count)+'ファイル · 1ファイル上限 '+formatBytes(b.maxFileBytes));
   html+='<div class="storage-subgrid">'+(sb.buckets||[]).map(b=>'<div class="storage-subcard"><strong>'+esc(b.id)+'</strong><div>'+formatBytes(b.usedBytes)+' · '+number(b.count)+'ファイル</div><small>1ファイル上限 '+formatBytes(b.maxFileBytes)+'</small></div>').join("")+'</div>';
  }else html+='<p class="notice">Supabase Storageの実使用量：'+esc(sb.error||"取得不可")+'。実際の容量はSupabase管理画面でも確認できます。</p>';
  if(gh.available)html+=storageMeter("GitHubリポジトリ（tool）",gh.sizeBytes,null,"GitHub APIの現在のリポジトリサイズ。契約上限はAPIで確認できないため割合は表示しません。",true);
