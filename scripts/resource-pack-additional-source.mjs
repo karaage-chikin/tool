@@ -271,7 +271,7 @@ async function scanGithubRepos(){
     const treeUrl="https://api.github.com/repos/"+repo.full_name+"/git/trees/"+encodeURIComponent(branch)+"?recursive=1";
     const tree=JSON.parse(await fetchText(treeUrl,"application/vnd.github+json"));
     for(const item of (Array.isArray(tree.tree)?tree.tree:[])){
-     if(item.type==="blob"&&/(?:^|\\/)manifest\\.json$/i.test(item.path)&&item.path!=="manifest.json")candidatePaths.push(item.path);
+     if(item.type==="blob"&&String(item.path||"").toLowerCase().endsWith("/manifest.json"))candidatePaths.push(item.path);
     }
    }catch(treeError){
     liveLog("manifest_tree_unavailable",provider,{repository:repo.full_name,reason:String(treeError?.message||treeError).slice(0,160)});
