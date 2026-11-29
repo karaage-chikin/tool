@@ -20480,19 +20480,21 @@
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1542/358/mcpedl-png.png",
       "https://cdn.mcpedl.com/web/content/logo.png",
-      "https://media.forgecdn.net/attachments/1673/613/mcpedl-png.png",
       "https://media.forgecdn.net/attachments/1745/635/mcpedl-png.png",
-      "https://media.forgecdn.net/attachments/2043/339/mcpedl-png.png",
+      "https://media.forgecdn.net/attachments/1673/613/mcpedl-png.png",
+      "https://media.forgecdn.net/attachments/1670/501/mcpedl-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-11-29",
     "fullDescription": "Creepypasta Shader (Zephyr) makes your world look dark, epic, horror-like, and dynamic, inspired by Silent Hill Shader.",
     "detailsFiltered": false,
     "publishedAt": "2026-02-19",
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T02:20:19.949Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T02:20:41.747Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-astralis-visual-zephyr",
