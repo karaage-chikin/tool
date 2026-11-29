@@ -1,26 +1,16 @@
 {
   "schema": 2,
-  "updatedAt": "2026-11-29T03:15:55.366Z",
-  "status": "failed",
-  "runStartedAt": "2026-11-29T03:15:34.203Z",
-  "runFinishedAt": "2026-11-29T03:15:55.366Z",
+  "updatedAt": "2026-11-29T03:17:56.156Z",
+  "status": "running",
+  "runStartedAt": "2026-11-29T03:17:56.156Z",
+  "runFinishedAt": null,
   "baselineCount": 4651,
   "currentCount": 4651,
-  "stage": "今回の巡回サイクルでエラー",
+  "stage": "収集ジョブを開始",
   "stageHistory": [
     {
-      "at": "2026-11-29T03:15:34.203Z",
+      "at": "2026-11-29T03:17:56.156Z",
       "stage": "収集ジョブを開始",
-      "count": 4651
-    },
-    {
-      "at": "2026-11-29T03:15:52.292Z",
-      "stage": "MCPEDL収集完了・追加サイト収集中",
-      "count": 4651
-    },
-    {
-      "at": "2026-11-29T03:15:55.366Z",
-      "stage": "今回の巡回サイクルでエラー",
       "count": 4651
     }
   ],
@@ -971,33 +961,5 @@
         }
       ]
     }
-  ],
-  "lastRun": {
-    "startedAt": "2026-11-29T03:15:34.203Z",
-    "finishedAt": "2026-11-29T03:15:55.366Z",
-    "durationMs": 21213,
-    "baselineCount": 4651,
-    "finalCount": 4651,
-    "added": 0,
-    "failed": true,
-    "addedBySource": {},
-    "sourceStats": {},
-    "stageHistory": [
-      {
-        "at": "2026-11-29T03:15:34.203Z",
-        "stage": "収集ジョブを開始",
-        "count": 4651
-      },
-      {
-        "at": "2026-11-29T03:15:52.292Z",
-        "stage": "MCPEDL収集完了・追加サイト収集中",
-        "count": 4651
-      },
-      {
-        "at": "2026-11-29T03:15:55.366Z",
-        "stage": "今回の巡回サイクルでエラー",
-        "count": 4651
-      }
-    ]
-  }
+  ]
 }
