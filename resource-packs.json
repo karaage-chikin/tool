@@ -149914,5 +149914,50 @@
     "imagesAttemptedAt": "2026-11-29T12:43:16.741Z",
     "imagesAttemptedSourceUpdatedAt": "2026-10-17",
     "imagesFetchedAt": "2026-11-29"
+  },
+  {
+    "id": "mcpedl-spiderman-miles-morales-ui-animated-0887dac9a78d",
+    "title": "spiderman miles morales ui (animated)",
+    "author": "",
+    "category": "UI・テーマ",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/spiderman-miles-morales-ui-animated/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-11-29",
+    "sourceUpdatedAt": "2026-11-29",
+    "thumbnailUrl": "",
+    "galleryImages": []
+  },
+  {
+    "id": "mcpedl-xp-3d-orbs-7f87a2e932ff",
+    "title": "Xp 3D Orbs",
+    "author": "",
+    "category": "その他",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/xp-3d-orbs/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-11-29",
+    "sourceUpdatedAt": "2026-11-29",
+    "thumbnailUrl": "",
+    "galleryImages": []
+  },
+  {
+    "id": "mcpedl-gogeta-blue-ui-panorama-31019dd1ba17",
+    "title": "Gogeta Blue UI Panorama",
+    "author": "",
+    "category": "UI・テーマ",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/gogeta-blue-ui-panorama/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-11-29",
+    "sourceUpdatedAt": "2026-11-29",
+    "thumbnailUrl": "",
+    "galleryImages": []
   }
 ]
