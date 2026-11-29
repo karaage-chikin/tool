@@ -150302,5 +150302,50 @@
     "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "",
     "galleryImages": []
+  },
+  {
+    "id": "curseforge-goku-visuals-25d110c35191",
+    "title": "Goku Visuals",
+    "author": "",
+    "category": "シェーダー",
+    "description": "Bringing golden sunbeams, crystal-clear turquoise water, glowing ores, warm lanterns, and cinematic Nether & End atmospheres without hurting performance. 0 Downloads | Texture Packs",
+    "sourceUrl": "https://curseforge.com/minecraft-bedrock/texture-packs/goku-visuals/",
+    "compatibility": "Bedrock Edition（対応バージョンは配布元で確認）",
+    "source": "CurseForge",
+    "sourceType": "automatic",
+    "createdAt": "2026-11-28",
+    "sourceUpdatedAt": "2026-11-28",
+    "thumbnailUrl": "",
+    "galleryImages": []
+  },
+  {
+    "id": "curseforge-green-world-c2c81af00b11",
+    "title": "Green World",
+    "author": "",
+    "category": "その他",
+    "description": "A full green theme: 7 things changed in one download. 0 Downloads | Texture Packs",
+    "sourceUrl": "https://curseforge.com/minecraft-bedrock/texture-packs/green-world/",
+    "compatibility": "Bedrock Edition（対応バージョンは配布元で確認）",
+    "source": "CurseForge",
+    "sourceType": "automatic",
+    "createdAt": "2026-11-28",
+    "sourceUpdatedAt": "2026-11-28",
+    "thumbnailUrl": "",
+    "galleryImages": []
+  },
+  {
+    "id": "curseforge-red-everything-76b37fd8cad9",
+    "title": "Red Everything",
+    "author": "",
+    "category": "その他",
+    "description": "This pack makes your armor, tools and more red. 0 Downloads | Texture Packs",
+    "sourceUrl": "https://curseforge.com/minecraft-bedrock/texture-packs/red-everything/",
+    "compatibility": "Bedrock Edition（対応バージョンは配布元で確認）",
+    "source": "CurseForge",
+    "sourceType": "automatic",
+    "createdAt": "2026-11-28",
+    "sourceUpdatedAt": "2026-11-28",
+    "thumbnailUrl": "",
+    "galleryImages": []
   }
 ]
