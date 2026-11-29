@@ -7034,20 +7034,22 @@
       "https://media.forgecdn.net/attachments/2150/989/glowing-armors-thumbnail-png.png",
       "https://cdn.mcpedl.com/web/content/logo.png",
       "https://media.forgecdn.net/attachments/1797/395/mcpedl-png.png",
-      "https://media.forgecdn.net/attachments/2184/585/zenxveda-reimagined-shaders-png.png",
       "https://media.forgecdn.net/attachments/1777/735/mcpedl-4-jpg.jpg",
+      "https://media.forgecdn.net/attachments/2184/585/zenxveda-reimagined-shaders-png.png",
       "https://r2.mcpedl.com/users/4459898/3ae26efc5e9f8aa32e101f110158c039.png",
       "https://r2.mcpedl.com/users/5246956/d062d554fe3cbc699927a323c2e00a0c.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-11-29",
     "fullDescription": "Experience vibrant glowing armor trims with neon emissive lighting in the dark! Fully optimized for Minecraft Bedrock latest with zero lag.",
     "detailsFiltered": false,
     "publishedAt": "2026-11-05",
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T14:50:40.603Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T14:50:43.826Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-new-style-buttons",
@@ -151394,14 +151396,24 @@
     "sourceType": "automatic",
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2300/215/626341-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2300/215/626341-png.png",
+      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://media.forgecdn.net/attachments/1308/602/mcpedl.png",
+      "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
+      "https://media.forgecdn.net/attachments/2161/549/screenshot_20261107_102022_minecraft-jpg.jpg",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
     "fullDescription": "Transform Minecraft's menus into a more immersive and visually engaging experience.",
     "detailsFiltered": false,
     "publishedAt": "2026-11-29",
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T14:50:40.558Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T14:50:43.826Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesFetchedAt": "2026-11-29"
   }
 ]
