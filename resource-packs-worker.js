@@ -315,8 +315,13 @@ async function fetchPublicDownload(startUrl) {
 }
 
 
+let deletedTablePromise=null;
 async function ensureDeletedTable(env){
- await env.DB.prepare("CREATE TABLE IF NOT EXISTS resource_pack_deleted (id TEXT PRIMARY KEY,title TEXT NOT NULL,snapshot_json TEXT NOT NULL,deleted_at INTEGER NOT NULL,restored_at INTEGER)").run();
+ if(!deletedTablePromise){
+  deletedTablePromise=env.DB.prepare("CREATE TABLE IF NOT EXISTS resource_pack_deleted (id TEXT PRIMARY KEY,title TEXT NOT NULL,snapshot_json TEXT NOT NULL,deleted_at INTEGER NOT NULL,restored_at INTEGER)").run()
+   .catch(error=>{deletedTablePromise=null;throw error;});
+ }
+ return deletedTablePromise;
 }
 async function processPackImages(env,limit=10,offset=0){
  await env.DB.prepare("CREATE TABLE IF NOT EXISTS resource_pack_image_assets (id TEXT PRIMARY KEY,source_url TEXT NOT NULL UNIQUE,storage_path TEXT NOT NULL DEFAULT '',storage_url TEXT NOT NULL DEFAULT '',status TEXT NOT NULL DEFAULT 'pending',http_status INTEGER NOT NULL DEFAULT 0,checked_at INTEGER NOT NULL DEFAULT 0,permission_url TEXT NOT NULL DEFAULT '',error TEXT NOT NULL DEFAULT '')").run();
