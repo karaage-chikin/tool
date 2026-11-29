@@ -39,12 +39,15 @@ function syncSearchUrl(){
  const next=location.pathname+(p.toString()?"?"+p.toString():"")+location.hash;
  history.replaceState(null,"",next);
 }
+let favoritesCache=null;
 function favorites(){
- try{const v=JSON.parse(localStorage.getItem(favKey)||"[]");return new Set(Array.isArray(v)?v.filter(x=>typeof x==="string"):[]);}
- catch{favoriteStorageAvailable=false;return new Set(volatileFavorites);}
+ if(favoritesCache)return favoritesCache;
+ try{const v=JSON.parse(localStorage.getItem(favKey)||"[]");favoritesCache=new Set(Array.isArray(v)?v.filter(x=>typeof x==="string"):[]);}
+ catch{favoriteStorageAvailable=false;favoritesCache=new Set(volatileFavorites);}
+ return favoritesCache;
 }
 function setFavorites(set){
- volatileFavorites.clear();for(const id of set)volatileFavorites.add(id);
+ volatileFavorites.clear();for(const id of set)volatileFavorites.add(id);favoritesCache=new Set(set);
  try{localStorage.setItem(favKey,JSON.stringify([...set]));favoriteStorageAvailable=true;}
  catch{favoriteStorageAvailable=false;}
 }
