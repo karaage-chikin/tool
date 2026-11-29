@@ -6,16 +6,8 @@ function clearSavedAdminToken(){
  try{localStorage.removeItem(TOKEN_KEY);localStorage.removeItem(TOKEN_EXPIRY_KEY);}catch{}
  try{sessionStorage.removeItem(TOKEN_KEY);sessionStorage.removeItem(TOKEN_EXPIRY_KEY);}catch{}
 }
-function getSavedAdminToken(){
- try{
-  const value=sessionStorage.getItem(TOKEN_KEY)||"";
-  const expiry=Number(sessionStorage.getItem(TOKEN_EXPIRY_KEY)||0);
-  if(!/^[A-Za-z0-9_.-]{20,2048}$/.test(value)||(expiry&&expiry<=Date.now())){clearSavedAdminToken();return "";}
-  if(!expiry||expiry<=Date.now()){clearSavedAdminToken();return "";}
-  return value;
- }catch{return sessionStorage.getItem(TOKEN_KEY)||"";}
-}
-const token=getSavedAdminToken();
+function getSavedAdminToken(){clearSavedAdminToken();return "";}
+const token="";
 const $=id=>document.getElementById(id);
 const PAGE_SIZE=50,MAX_DATE=8640000000000000;
 const ESC_MAP={"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"};
