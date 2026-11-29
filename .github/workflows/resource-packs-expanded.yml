@@ -41,6 +41,16 @@ jobs:
           node-version: 20
       - name: Install HTML parser
         run: npm install --no-save --package-lock=false cheerio@1.0.0
+      - name: Authenticate live collection monitor
+        shell: bash
+        run: |
+          token="$(curl -fsS -H "Authorization: bearer ${ACTIONS_ID_TOKEN_REQUEST_TOKEN}" "${ACTIONS_ID_TOKEN_REQUEST_URL}&audience=resource-pack-live-monitor" | jq -r '.value')"
+          if [ -z "$token" ] || [ "$token" = "null" ]; then
+            echo "Could not obtain GitHub OIDC token for live monitor."
+            exit 1
+          fi
+          echo "ACTIONS_ID_TOKEN=$token" >> "$GITHUB_ENV"
+          unset token
       - name: Validate collectors and helpers
         run: |
           node --check scripts/resource-pack-sync.mjs
