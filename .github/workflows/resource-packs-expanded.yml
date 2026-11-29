@@ -162,6 +162,8 @@ jobs:
       - name: Record failed expansion cycle
         if: failure()
         run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           node scripts/resource-pack-progress.mjs fail
           git add -A
           if git diff --cached --quiet; then
