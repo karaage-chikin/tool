@@ -74957,7 +74957,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-09-12",
-    "sourceUpdatedAt": "2026-09-12",
+    "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1939/329/screenshot_20260911211750-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1939/329/screenshot_20260911211750-png.png",
@@ -74967,12 +74967,16 @@
       "https://media.forgecdn.net/attachments/2176/547/gurjars-better-leaves-2-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-11-29",
     "fullDescription": "Cinematic Vibrant Visuals shader by GURJAR. Warm golden sunsets, vivid daytime, dramatic purple nights & End atmosphere. Soft shadows, reflective water & bea…",
     "detailsFiltered": false,
     "publishedAt": "2026-09-12",
-    "updatedAt": "2026-09-12",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T19:10:28.012Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T19:10:28.900Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-cherry-cinematic-shader-8e441a3b2d46",
