@@ -40,8 +40,8 @@ export function titleKey(value){
 
 export function parseRelativeUpdatedDate(value, now=new Date(), allowBareToday=false){
  const text=String(value??"").normalize("NFKC");
- const labelled=text.match(/\\b(?:last\\s+updated|last\\s+update|updated|modified)\\s*(?:on\\s*)?[:：]?\\s*(today|yesterday|\\d+\\s+(?:hours?|days?|weeks?|months?|years?)\\s+ago)\\b/i);
- const bare=allowBareToday?text.match(/(?:^|[\\n,])\\s*(today|yesterday)(?=$|[\\s,])/i):null;
+ const labelled=text.match(/\b(?:last\s+updated|last\s+update|updated|modified)\s*(?:on\s*)?[:：]?\s*(today|yesterday|\d+\s+(?:hours?|days?|weeks?|months?|years?)\s+ago)\b/i);
+ const bare=allowBareToday?text.match(/(?:^|[\n,])\s*(today|yesterday)(?=$|[\s,])/i):null;
  const label=labelled?.[1]||bare?.[1];
  if(!label)return null;
  const date=new Date(now);
@@ -49,7 +49,7 @@ export function parseRelativeUpdatedDate(value, now=new Date(), allowBareToday=f
  const token=label.toLowerCase();
  if(token==="today")return date;
  if(token==="yesterday"){date.setUTCDate(date.getUTCDate()-1);return date;}
- const match=token.match(/^(\\d+)\\s+(hours?|days?|weeks?|months?|years?)\\s+ago$/);
+ const match=token.match(/^(\d+)\s+(hours?|days?|weeks?|months?|years?)\s+ago$/);
  if(!match)return null;
  const amount=Number(match[1]),unit=match[2].replace(/s$/,"");
  if(!Number.isFinite(amount))return null;
@@ -70,8 +70,8 @@ export function parseRelativeUpdatedDate(value, now=new Date(), allowBareToday=f
 export function isModBayTextureDetailPath(value){
  try{
   const url=new URL(String(value||""),"https://modbay.org");
-  if(url.protocol!=="https:"||url.hostname.toLowerCase().replace(/^www\\./,"")!=="modbay.org")return false;
+  if(url.protocol!=="https:"||url.hostname.toLowerCase().replace(/^www\./,"")!=="modbay.org")return false;
   const parts=url.pathname.split("/").filter(Boolean);
-  return parts.length===2&&parts[0]==="textures"&&/\\.html$/i.test(parts[1]);
+  return parts.length===2&&parts[0]==="textures"&&/\.html$/i.test(parts[1]);
  }catch{return false;}
 }
