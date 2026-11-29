@@ -133748,7 +133748,7 @@
       "https://cdn.mcpedl.com/web/content/logo.png",
       "https://media.forgecdn.net/attachments/2259/744/thumbnail-png.png",
       "https://media.forgecdn.net/attachments/2259/79/thumbnail-png.png",
-      "https://media.forgecdn.net/attachments/2215/8/thumbnail-png.png",
+      "https://media.forgecdn.net/attachments/2294/266/thumbnail-png.png",
       "https://r2.mcpedl.com/users/4412846/440c7b6ccba9826d10e90af4af3abbe2.png",
       "https://r2.mcpedl.com/users/879176/72df154cf5fa75450bac506e73746952.png",
       "https://r2.mcpedl.com/users/598965/7184947954ed2b1c460f9c03eaef6eb4.png",
@@ -133759,7 +133759,7 @@
     "publishedAt": "2025-08-21",
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
-    "imagesFetchedAt": "2026-11-28"
+    "imagesFetchedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-voxelbro-pro-pvp-utility-pack-66d959653527",
@@ -133862,7 +133862,7 @@
       "https://media.forgecdn.net/attachments/2259/79/thumbnail-png.png",
       "https://cdn.mcpedl.com/web/content/logo.png",
       "https://media.forgecdn.net/attachments/2259/744/thumbnail-png.png",
-      "https://media.forgecdn.net/attachments/2215/8/thumbnail-png.png",
+      "https://media.forgecdn.net/attachments/2294/266/thumbnail-png.png",
       "https://r2.mcpedl.com/users/4412846/440c7b6ccba9826d10e90af4af3abbe2.png",
       "https://cdn.mcpedl.com/web/content/vip_label.gif",
       "https://r2.mcpedl.com/users/598965/7184947954ed2b1c460f9c03eaef6eb4.png",
@@ -133877,7 +133877,7 @@
     "publishedAt": "2025-08-07",
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
-    "imagesFetchedAt": "2026-11-28"
+    "imagesFetchedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-max-fps-boost-optimizer-7c90555d6b33",
@@ -135683,12 +135683,23 @@
     "sourceType": "automatic",
     "createdAt": "2025-11-29",
     "sourceUpdatedAt": "2025-11-29",
-    "thumbnailUrl": "https://modbay.org/uploads/fotos/foto_4084.webp?1764426610",
+    "thumbnailUrl": "https://modbay.org/uploads/posts/2025-12/3e18ce63a4_minatlikha-filipino-language-cover.webp",
     "galleryImages": [
-      "https://modbay.org/uploads/fotos/foto_4084.webp?1764426610"
+      "https://modbay.org/uploads/posts/2025-12/3e18ce63a4_minatlikha-filipino-language-cover.webp",
+      "https://modbay.org/templates/Modbay2/images/logo_s.png",
+      "https://modbay.org/uploads/posts/2025-11/medium/59ad6f5b29dff_minatlikha-filipino-language-screenshot.webp",
+      "https://modbay.org/uploads/posts/2025-12/medium/c5523b891b_minatlikha-filipino-language.webp",
+      "https://modbay.org/uploads/posts/2025-11/medium/f1772a44885c8_minatlikha-filipino-language-screenshot.webp",
+      "https://modbay.org/uploads/posts/2025-11/medium/33010491d023f_minatlikha-filipino-language-screenshot.webp",
+      "https://modbay.org/uploads/posts/2026-06/fde28f68d7_classic-textures-fix-cover.webp",
+      "https://modbay.org/uploads/posts/2025-05/73a66f0d36_vanilla-rtx-texture-pack-cover.webp",
+      "https://modbay.org/uploads/posts/2024-04/overgrown-a-nature-overhaul-main-cover.webp",
+      "https://modbay.org/uploads/posts/2024-12/vanilla-pbr-v2-10-cover.webp",
+      "https://modbay.org/uploads/posts/2025-01/gui-overhaul-main-cover.webp"
     ],
     "fullDescription": "",
     "detailsFiltered": true,
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "imagesFetchedAt": "2026-11-29"
   }
 ]
