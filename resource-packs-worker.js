@@ -582,7 +582,7 @@ export default {
         const packs=await env.DB.prepare("SELECT COUNT(*) AS count, COALESCE(SUM(COALESCE(LENGTH(title),0)+COALESCE(LENGTH(author),0)+COALESCE(LENGTH(description),0)+COALESCE(LENGTH(source_url),0)+COALESCE(LENGTH(thumbnail_url),0)+COALESCE(LENGTH(gallery_json),0)),0) AS approx_bytes FROM resource_packs").first();
         const candidates=await env.DB.prepare("SELECT COUNT(*) AS count FROM resource_pack_candidates").first();
         const logs=await env.DB.prepare("SELECT COUNT(*) AS count FROM resource_pack_admin_logs").first();
-        const access=await env.DB.prepare("SELECT COALESCE(SUM(count),0) AS count FROM resource_pack_daily_access").first();
+        const access=await env.DB.prepare("SELECT COALESCE(SUM(count),0) AS count FROM resource_pack_daily_access_v2").first();
         const imageJob=await env.DB.prepare("SELECT status,started_at,finished_at,result_json FROM resource_pack_image_jobs WHERE id=1").first();
         const dbMeta=await env.DB.prepare("SELECT COUNT(*) AS tables FROM sqlite_master WHERE type='table'").first();
         return reply({packs,candidates,logs,access,imageJob,dbMeta,checkedAt:Date.now()},200,origin);
@@ -668,7 +668,7 @@ export default {
           expansionProgress = { available:false, error:String(error?.message || error).slice(0,180) };
         }
         return reply({
-          d1:{available:dbUsedBytes>0,usedBytes:dbUsedBytes,databaseLimitBytes:500*1024*1024,accountFreeLimitBytes:5*1024*1024*1024,tables:Number(dbProbe?.results?.[0]?.tables||0)},
+          d1:{available:Number.isFinite(Number(dbProbe?.meta?.size_after)),usedBytes:dbUsedBytes,databaseLimitBytes:500*1024*1024,accountFreeLimitBytes:5*1024*1024*1024,tables:Number(dbProbe?.results?.[0]?.tables||0)},
           supabase,
           packUploadGuard:{usedBytes:Number(uploadUsage?.used_bytes||0),limitBytes:PACK_STORAGE_LIMIT,files:Number(packFiles?.count||0),trackedFileBytes:Number(packFiles?.used_bytes||0),updatedAt:Number(uploadUsage?.updated_at||0)},
           github,
@@ -705,7 +705,7 @@ export default {
         await ensureAdminLogTables(env);
         const limit=Math.min(100,Math.max(1,Number.parseInt(url.searchParams.get("limit")||"50",10)||50));
         const offset=Math.min(1000000,Math.max(0,Number.parseInt(url.searchParams.get("offset")||"0",10)||0));
-        const days=await env.DB.prepare("SELECT day,route,count FROM resource_pack_daily_access_v2 ORDER BY day DESC,route ASC LIMIT 180").all();
+        const days=await env.DB.prepare("SELECT day,route,count FROM resource_pack_daily_access_v2 WHERE day>=date('now','-90 days') ORDER BY day DESC,route ASC LIMIT 1000").all();
         const count=await env.DB.prepare("SELECT COUNT(*) AS total FROM resource_pack_admin_logs WHERE type='access'").first();
         const admins=await env.DB.prepare("SELECT id,created_at,action,detail,ip_hash,user_agent FROM resource_pack_admin_logs WHERE type='access' ORDER BY id DESC LIMIT ? OFFSET ?").bind(limit,offset).all();
         return reply({daily:days.results||[],admin:admins.results||[],adminTotal:Number(count?.total||0),limit,offset,hasMore:offset+((admins.results||[]).length)<Number(count?.total||0)},200,origin);
