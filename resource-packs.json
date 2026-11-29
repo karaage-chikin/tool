@@ -2562,14 +2562,14 @@
       "https://cdn.mcpedl.com/web/content/logo.png",
       "https://media.forgecdn.net/attachments/1797/395/mcpedl-png.png",
       "https://media.forgecdn.net/attachments/2184/585/zenxveda-reimagined-shaders-png.png",
-      "https://media.forgecdn.net/attachments/2150/989/glowing-armors-thumbnail-png.png",
+      "https://media.forgecdn.net/attachments/1939/123/vanilla-png.png",
       "https://r2.mcpedl.com/users/5183970/5d5f493d0a3b0c2990485e8c3db2f76a.png",
       "https://r2.mcpedl.com/users/5246956/d062d554fe3cbc699927a323c2e00a0c.png",
       "https://r2.mcpedl.com/users/5596515/1e2c23ddf9a3e1e089900baa7b539743.png",
       "https://r2.mcpedl.com/users/5001554/7ecb5dddd264520b79fcfd9f4fc02d5e.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
     "fullDescription": "Its A Bedrock shadder Compatible with Both Windows and Android",
     "detailsFiltered": false,
@@ -2577,7 +2577,9 @@
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T14:47:05.193Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T14:47:08.258Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "seed-101",
