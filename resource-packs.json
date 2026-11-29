@@ -149534,7 +149534,14 @@
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "Two optimized Bedrock shader editions in one project: Vibrant Visuals PBR (godrays, caustics, shadow-synced nature) + Universal RenderDragon (skybox, 8-phase…",
+    "detailsFiltered": false,
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T12:33:28.597Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-white-pink-ui-22fa6d253616",
@@ -149549,6 +149556,13 @@
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "A soft and visually pleasing texture in white and pink colors",
+    "detailsFiltered": false,
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T12:33:28.994Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   }
 ]
