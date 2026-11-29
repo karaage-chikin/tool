@@ -93,7 +93,7 @@ function uiClamp(n){n.x=Math.max(0,Math.min(720-n.w,Math.round(+n.x||0)));n.y=Ma
 function uiMakeJson(){
  const target=$('#uiTarget').value,ns=(target==='hud'?'hud':($('#uiNamespace').value.trim()||'custom')).replace(/[^a-z0-9_]/gi,'_');
  const definitions={},instances=[];
- uiNodes.forEach((n,i)=>{const name=(n.name||('element_'+i)).replace(/[^a-z0-9_]/gi,'_');const c={type:n.type,size:[n.w,n.h],offset:[n.x,n.y],anchor_from:'top_left',anchor_to:'top_left'};if(n.type==='label'||n.type==='button')c.text=n.text||'';if(n.type==='image'&&n.texture)c.texture=n.texture;definitions[name]=c;instances.push({[name+'@'+ns+'.'+name]:{}})});
+ uiNodes.forEach((n,i)=>{const name=(n.name||('element_'+i)).replace(/[^a-z0-9_]/gi,'_');const c={type:n.type,size:[n.w,n.h],offset:[n.x,n.y],anchor_from:'top_left',anchor_to:'top_left'};if(n.type==='label'||n.type==='button')c.text=n.text||'';if(n.type==='image'&&n.texture)c.texture=n.texture.replace(/\.png$/i,'');definitions[name]=c;instances.push({[name+'@'+ns+'.'+name]:{}})});
  definitions.custom_layout={type:'panel',size:['100%','100%'],controls:instances};
  const out={namespace:ns,...definitions};
  if(target==='hud')out.root_panel={modifications:[{array_name:'controls',operation:'insert_front',value:[{'custom_layout@hud.custom_layout':{}}]}]};
@@ -107,7 +107,9 @@ function uiParseVisual(value){
  for(const [key,val] of Object.entries(value)){if(key==='namespace'||!val||typeof val!=='object'||Array.isArray(val))continue;if(Array.isArray(val.controls)){root=val;break}}
  if(!root)throw Error('controls配列を持つUI定義が見つかりません。高度な定義はJSON欄で編集してください。');
  const list=[];
- for(const item of root.controls){if(!item||typeof item!=='object'||Array.isArray(item))continue;const entry=Object.entries(item)[0];if(!entry)continue;const [name,raw]=entry;if(!raw||typeof raw!=='object'||Array.isArray(raw))continue;
+ for(const item of root.controls){if(!item||typeof item!=='object'||Array.isArray(item))continue;const entry=Object.entries(item)[0];if(!entry)continue;const [displayName,instance]=entry;if(!instance||typeof instance!=='object'||Array.isArray(instance))continue;
+ const ref=displayName.includes('@')?displayName.split('@').pop().split('.').pop():null;
+ const name=displayName.split('@')[0],raw=ref&&value[ref]&&typeof value[ref]==='object'?value[ref]:instance;
  const type=String(raw.type||'panel').split('@')[0];if(!['panel','label','image','button'].includes(type))continue;
  const off=Array.isArray(raw.offset)?raw.offset:[20,20],size=Array.isArray(raw.size)?raw.size:[140,44];
  const num=(v,d)=>typeof v==='number'&&Number.isFinite(v)?v:d;
@@ -145,7 +147,7 @@ if(uiEditor){
  $('#validateUiJson').onclick=uiValidate;
  $('#downloadUiJson').onclick=()=>{if(!uiValidate())return;const p=$('#uiJsonPath').value.trim();downloadBlob(new Blob([uiEditor.value],{type:'application/json'}),p.split('/').pop())};
  $('#clearUiJson').onclick=()=>{uiEditor.value='';uiStatus.textContent='UI JSONをクリアしました。'};
- $('#uiAssetFiles').onchange=async e=>{for(const file of [...e.target.files]){if(file.type!=='image/png')continue;const dataUrl=await new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=no;r.readAsDataURL(file)});const safe=file.name.replace(/[^a-z0-9_.-]/gi,'_');uiAssets.push({name:safe,path:'textures/ui/'+safe,dataUrl})}uiRenderAssets();e.target.value=''};
+ $('#uiAssetFiles').onchange=async e=>{for(const file of [...e.target.files]){if(file.type!=='image/png')continue;const dataUrl=await new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=no;r.readAsDataURL(file)});const safe=file.name.replace(/[^a-z0-9_.-]/gi,'_');uiAssets.push({name:safe,path:'textures/ui/'+safe,dataUrl});if(uiNodes[uiSelected]?.type==='image'&&!uiNodes[uiSelected].texture)uiNodes[uiSelected].texture='textures/ui/'+safe.replace(/\.png$/i,'')}uiRenderAssets();uiRender();uiFillProps();e.target.value=''};
  function uiRenderAssets(){const root=$('#uiAssetList');root.innerHTML='';uiAssets.forEach((a,i)=>{const row=document.createElement('div');row.className='ui-asset-row';const label=document.createElement('span');label.textContent=a.path;const del=document.createElement('button');del.className='secondary';del.textContent='削除';del.onclick=()=>{uiAssets.splice(i,1);uiRenderAssets()};row.append(label,del);root.append(row)})}
  function uiAssetBytes(data){const raw=atob(data.split(',')[1]);const bytes=new Uint8Array(raw.length);for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i);return bytes}
  function appendUiAssets(files){const seen=new Set(files.map(f=>f.name));for(const a of uiAssets){if(!/^textures\/ui\/[a-z0-9_.-]+\.png$/i.test(a.path))throw Error('UI画像の保存先が不正です：'+a.path);if(seen.has(a.path))throw Error('同じ保存先のファイルが重複しています：'+a.path);seen.add(a.path);files.push({name:a.path,data:uiAssetBytes(a.dataUrl)})}}
