@@ -2104,7 +2104,7 @@
       for (let i = 0; i < lastGrid.length; i++) {
         const p = i * 4, block = lastGrid[i];
         const target = rgbToLab(lastSourcePixels[p], lastSourcePixels[p+1], lastSourcePixels[p+2]);
-        const mapped = rgbToLab(block.mapRgb[0], block.mapRgb[1], block.mapRgb[2]);
+        const mapped = block.lab || rgbToLab(block.mapRgb[0], block.mapRgb[1], block.mapRgb[2]);
         const dl = target[0]-mapped[0], da = target[1]-mapped[1], db = target[2]-mapped[2];
         const delta = Math.sqrt(dl*dl + da*da + db*db);
         total += delta; max = Math.max(max, delta); if (delta >= 20) severe++;
@@ -2146,15 +2146,14 @@
       }
       const detectEdges = values => {
         const edges = new Uint8Array(size * size);
-        for (let y = 1; y < size - 1; y++) {
-          for (let x = 1; x < size - 1; x++) {
-            const i = y * size + x;
-            const a = values[i - size - 1], b = values[i - size], c = values[i - size + 1];
-            const d = values[i - 1], f = values[i + 1];
-            const g = values[i + size - 1], h = values[i + size], j = values[i + size + 1];
-            const gx = -a + c - 2 * d + 2 * f - g + j;
-            const gy = -a - 2 * b - c + g + 2 * h + j;
-            if (Math.hypot(gx, gy) >= threshold) edges[i] = 1;
+        for (let y = 0; y < size; y++) {
+          for (let x = 0; x < size; x++) {
+            const i = y * size + x, xm=Math.max(0,x-1),xp=Math.min(size-1,x+1),ym=Math.max(0,y-1),yp=Math.min(size-1,y+1);
+            const a=values[ym*size+xm],b=values[ym*size+x],c=values[ym*size+xp];
+            const d=values[y*size+xm],f=values[y*size+xp];
+            const g=values[yp*size+xm],h=values[yp*size+x],j=values[yp*size+xp];
+            const gx=-a+c-2*d+2*f-g+j,gy=-a-2*b-c+g+2*h+j;
+            if (gx*gx+gy*gy >= threshold*threshold) edges[i]=1;
           }
         }
         return edges;
