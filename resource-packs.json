@@ -149597,15 +149597,25 @@
     "sourceType": "automatic",
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2280/541/1000063613-gif.gif",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2280/541/1000063613-gif.gif",
+      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://media.forgecdn.net/attachments/2272/974/1000063505-jpg.jpg",
+      "https://media.forgecdn.net/attachments/2248/310/1000063118-png.png",
+      "https://media.forgecdn.net/attachments/2234/735/1000062133-png.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
     "fullDescription": "Animated Gojo main menu for Minecraft Bedrock with glowing violet buttons.",
     "detailsFiltered": false,
     "publishedAt": "2026-11-29",
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T12:37:54.580Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T12:37:57.830Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesFetchedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-faisals-evoker-legacy-totem-6b3df8edbda9",
@@ -149619,14 +149629,24 @@
     "sourceType": "automatic",
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2280/438/65008-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2280/438/65008-png.png",
+      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://media.forgecdn.net/attachments/2266/439/62965-png.png",
+      "https://media.forgecdn.net/attachments/2215/737/36743-png.png",
+      "https://media.forgecdn.net/attachments/2210/689/36757-png.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
     "fullDescription": "An Evoker-inspired Totem of Undying texture that brings a fresh, vanilla-friendly look to Minecraft. Clean pixel art with custom inventory and first-person t…",
     "detailsFiltered": false,
     "publishedAt": "2026-11-29",
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T12:37:54.563Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T12:37:57.830Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesFetchedAt": "2026-11-29"
   }
 ]
