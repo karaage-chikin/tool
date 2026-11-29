@@ -149584,5 +149584,35 @@
     "imagesAttemptedAt": "2026-11-29T12:33:32.480Z",
     "imagesAttemptedSourceUpdatedAt": "2026-11-29",
     "imagesFetchedAt": "2026-11-29"
+  },
+  {
+    "id": "mcpedl-animated-gojo-ui-jjk-edition-01effe9d9fbb",
+    "title": "Animated Gojo UI | JJK Edition",
+    "author": "",
+    "category": "UI・テーマ",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/animated-gojo-ui-jjk-edition/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-11-29",
+    "sourceUpdatedAt": "2026-11-29",
+    "thumbnailUrl": "",
+    "galleryImages": []
+  },
+  {
+    "id": "mcpedl-faisals-evoker-legacy-totem-6b3df8edbda9",
+    "title": "Faisal's Evoker Legacy Totem",
+    "author": "",
+    "category": "その他",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/faisals-evoker-legacy-totem/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-11-29",
+    "sourceUpdatedAt": "2026-11-29",
+    "thumbnailUrl": "",
+    "galleryImages": []
   }
 ]
