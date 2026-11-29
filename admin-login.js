@@ -6,13 +6,10 @@ form.addEventListener("submit",async event=>{
  event.preventDefault();button.disabled=true;status.className="login-status";status.textContent="認証中…";
  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),12000);
  try{
-  const response=await fetch(API+"/api/admin/login",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({password:document.getElementById("homeAdminPassword").value}),signal:controller.signal,cache:"no-store"});
+  const response=await fetch(API+"/api/admin/login",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({password:document.getElementById("homeAdminPassword").value}),signal:controller.signal,cache:"no-store",credentials:"include"});
   let data;try{data=await response.json();}catch{throw new Error("サーバーから正しい応答がありません。");}
   if(!response.ok)throw new Error(data.error||"ログインできませんでした。");
-  if(typeof data.token!=="string"||!/^[A-Za-z0-9_.-]{20,2048}$/.test(data.token))throw new Error("認証応答が不正です。");
-  const expiresAt=Date.now()+Math.max(60000,Number(data.expiresIn)||30*24*60*60*1000);
-  try{sessionStorage.setItem("resourcePackAdminToken",data.token);sessionStorage.setItem("resourcePackAdminTokenExpiresAt",String(expiresAt));localStorage.removeItem("resourcePackAdminToken");localStorage.removeItem("resourcePackAdminTokenExpiresAt");}
-  catch{throw new Error("このブラウザでは安全なセッション保存を利用できません。");}
+  if(data.ok!==true)throw new Error("認証応答が不正です。");
   location.href="admin.html";
  }catch(error){status.className="login-status error";status.textContent=error.name==="AbortError"?"通信がタイムアウトしました。":"ログインできませんでした："+error.message;const hint=document.getElementById("homeAdminSetupHint");if(hint&&/設定されていません|シークレット/.test(error.message))hint.hidden=false;}
  finally{clearTimeout(timer);button.disabled=false;}
