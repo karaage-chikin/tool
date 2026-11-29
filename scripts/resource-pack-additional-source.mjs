@@ -111,7 +111,7 @@ function makeRecord(provider,canonical,title,author,description,date,image){
  const slug=new URL(canonical).pathname.split("/").filter(Boolean).at(-1)||"pack";
  const hash=createHash("sha256").update(canonical).digest("hex").slice(0,12);
  const id=provider.toLowerCase().replace(/[^a-z0-9]+/g,"-")+"-"+slug.replace(/[^a-z0-9_-]/gi,"-").slice(0,38)+"-"+hash;
- const parsedUrl=new URL(canonical),sourceUrl=parsedUrl.pathname.endsWith("/")||/\\.[a-z0-9]+$/i.test(parsedUrl.pathname)?canonical:canonical+"/";
+ const parsedUrl=new URL(canonical),sourceUrl=parsedUrl.pathname.endsWith("/")||/\.[a-z0-9]+$/i.test(parsedUrl.pathname)?canonical:canonical+"/";
  return {id,title,author,category:category(title),description:description||"Bedrock Edition向けリソースパックです。詳細・対応バージョンは配布元ページで確認してください。",sourceUrl,compatibility:"Bedrock Edition（対応バージョンは配布元で確認）",source:provider,sourceType:"automatic",createdAt:date.toISOString().slice(0,10),sourceUpdatedAt:date.toISOString().slice(0,10),thumbnailUrl:image,galleryImages:image?[image]:[]};
 }
 async function addExternal(provider,href,title,card$,card,base){
