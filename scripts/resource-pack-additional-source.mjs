@@ -101,6 +101,7 @@ async function fetchText(url,accept="text/html,application/xhtml+xml"){
 }
 function bedrockEvidence(provider,url,$,description){
  if(provider==="MCPEDL")return true;
+ if(provider==="ModBay"&&new URL(url).pathname.startsWith("/textures/"))return true;
  if(provider==="CurseForge"&&new URL(url).pathname.startsWith("/minecraft-bedrock/"))return true;
  const text=(description+" "+$("title").text()+" "+$("body").text().slice(0,18000)).toLowerCase();
  if(/java edition only|only for java edition|java-only|fabric mod|forge mod/.test(text))return false;
@@ -164,6 +165,27 @@ async function processListingCandidates(provider,candidates,base){
   eligible.push(candidate);
  }
  liveLog("candidate_filter",provider,{listed:candidates.length,eligible:eligible.length,skipped:candidates.length-eligible.length});
+ if(provider==="ModBay"){
+  const st=stats[provider];
+  for(const candidate of eligible){
+   if(added>=maxNew)break;
+   st.scanned++;
+   const canonical=normalizeSourceUrl(candidate.href),date=cardDateFromCard(candidate.$,candidate.card);
+   if(!date){st.noDate++;continue;}
+   if(!bedrockEvidence(provider,canonical,candidate.$,"")){st.notBedrock++;continue;}
+   const description=clean(candidate.card.find("p,[class*='description'],[class*='summary']").first().text()).slice(0,1200);
+   if(isRestricted(candidate.title,canonical,description)){st.duplicates++;continue;}
+   const imageEl=candidate.card.find("img").first();
+   const image=safeImage(imageEl.attr("data-src")||imageEl.attr("data-lazy-src")||imageEl.attr("src"),canonical);
+   const record=makeRecord(provider,canonical,candidate.title,"",description,date,image);
+   const key=titleKey(record.title);
+   if(knownUrls.has(canonical)||knownTitles.has(key)||knownIds.has(record.id)){st.duplicates++;continue;}
+   packs.push(record);knownUrls.add(canonical);knownTitles.add(key);knownIds.add(record.id);
+   st.added++;added++;
+   liveLog("candidate_added",provider,{title:record.title,sourceUrl:canonical,hasImage:Boolean(image),updatedAt:date.toISOString().slice(0,10),metadataSource:"listing-card"});
+  }
+  return added;
+ }
  for(let i=0;i<eligible.length&&added<maxNew;i+=5){
   const batch=eligible.slice(i,i+5);
   const results=await Promise.all(batch.map(c=>addExternal(provider,c.href,c.title,c.$,c.card,base)));
