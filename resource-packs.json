@@ -151415,5 +151415,20 @@
     "imagesAttemptedAt": "2026-11-29T14:50:43.826Z",
     "imagesAttemptedSourceUpdatedAt": "2026-11-29",
     "imagesFetchedAt": "2026-11-29"
+  },
+  {
+    "id": "curseforge-whimsy-font-b446bf86705f",
+    "title": "Whimsy Font",
+    "author": "",
+    "category": "言語・フォント",
+    "description": "A playful, cartoon-inspired font replacement that brings a fresh and distinctive personality to Minecraft. 2 Downloads | Texture Packs",
+    "sourceUrl": "https://curseforge.com/minecraft-bedrock/texture-packs/whimsy-font/",
+    "compatibility": "Bedrock Edition（対応バージョンは配布元で確認）",
+    "source": "CurseForge",
+    "sourceType": "automatic",
+    "createdAt": "2026-10-29",
+    "sourceUpdatedAt": "2026-10-29",
+    "thumbnailUrl": "",
+    "galleryImages": []
   }
 ]
