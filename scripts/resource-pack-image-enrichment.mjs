@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import { load } from "cheerio";
 const path="resource-packs.json",packs=JSON.parse(fs.readFileSync(path,"utf8"));
+const runStarted=Date.now(),CONCURRENCY=Math.max(3,Math.min(30,Number(process.env.IMAGE_CONCURRENCY)||15));
 const headers={"User-Agent":"Mozilla/5.0 (compatible; ResourcePackGalleryIndexer/1.1)","Accept":"text/html,application/xhtml+xml"};
 const PROMO=/advert|advertisement|sponsor|promot|banner|revenue|sale|newsletter|subscribe|affiliate|tracking|pixel|doubleclick|googlesyndication|adservice|adsystem|adslot|ad-unit|sponsored|native-ad|sidebar-ad|avatar|gravatar|profile|author-photo|user-photo|site-logo|brand-logo|social-icon|share-button|become-an-author|explore-modding|coupon|discount-code|popunder|interstitial/i;
 function canonicalImage(raw,base){
@@ -39,10 +40,10 @@ async function fetchOne(pack){
 }
 (async()=>{
  let updated=0,totalImages=0,failed=0;
- const targets=packs.filter(p=>/^https:\/\/(?:mcpedl\.com|www\.curseforge\.com|www\.planetminecraft\.com|modbay\.org)\//i.test(p.sourceUrl||"")&&(!p.imagesFetchedAt||p.imagesFetchedAt<(p.sourceUpdatedAt||p.createdAt||""))&&(!(p.imagesAttemptedAt&&p.imagesAttemptedSourceUpdatedAt===(p.sourceUpdatedAt||p.createdAt||""))||Date.now()-Date.parse(p.imagesAttemptedAt)>=7*24*60*60*1000));
+ const targets=packs.filter(p=>/^https:\/\/(?:mcpedl\.com|www\.curseforge\.com|www\.planetminecraft\.com|modbay\.org)\//i.test(p.sourceUrl||"")&&(!p.imagesFetchedAt||p.imagesFetchedAt<(p.sourceUpdatedAt||p.createdAt||""))&&(!(p.imagesAttemptedAt&&p.imagesAttemptedSourceUpdatedAt===(p.sourceUpdatedAt||p.createdAt||""))||Date.now()-Date.parse(p.imagesAttemptedAt)>=30*24*60*60*1000));
  console.log("Eligible packs for image enrichment:",targets.length,"of",packs.length);
- for(let i=0;i<targets.length;i+=10){
-  const batch=await Promise.all(targets.slice(i,i+10).map(fetchOne));
+ for(let i=0;i<targets.length;i+=CONCURRENCY){
+  const batch=await Promise.all(targets.slice(i,i+CONCURRENCY).map(fetchOne));
   for(const item of batch){
    if(item.attempted){item.pack.imagesAttemptedAt=new Date().toISOString();item.pack.imagesAttemptedSourceUpdatedAt=item.pack.sourceUpdatedAt||item.pack.createdAt||"";}
    if(!item.images.length){failed++;continue;}
@@ -51,9 +52,11 @@ async function fetchOne(pack){
    item.pack.imagesFetchedAt=new Date().toISOString().slice(0,10);
    updated++;totalImages+=item.images.length;
   }
-  console.log("Image enrichment",Math.min(i+10,targets.length),"/",targets.length,"updated",updated,"without images",failed);
-  await new Promise(resolve=>setTimeout(resolve,250));
+  console.log("Image enrichment",Math.min(i+CONCURRENCY,targets.length),"/",targets.length,"updated",updated,"without images",failed);
+  await new Promise(resolve=>setTimeout(resolve,100));
  }
  fs.writeFileSync(path,JSON.stringify(packs,null,2)+"\n");
- console.log(JSON.stringify({scanned:targets.length,updated,totalImages,withoutImages:failed},null,2));
+ const summary={worker:"画像取得",scanned:targets.length,updated,totalImages,withoutImages:failed,errors:failed,durationMs:Date.now()-runStarted,concurrency:CONCURRENCY};
+ fs.writeFileSync("resource-pack-image-stats.json",JSON.stringify(summary,null,2)+"\\n");
+ console.log(JSON.stringify(summary,null,2));
 })().catch(error=>{console.error(error);process.exit(1);});
