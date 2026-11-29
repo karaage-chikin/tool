@@ -1,12 +1,12 @@
 {
   "schema": 2,
-  "updatedAt": "2026-11-29T13:07:41.080Z",
+  "updatedAt": "2026-11-29T13:08:27.749Z",
   "status": "running",
   "runStartedAt": "2026-11-29T13:07:13.990Z",
   "runFinishedAt": null,
   "baselineCount": 5131,
   "currentCount": 5133,
-  "stage": "MCPEDL収集完了・追加サイト収集中",
+  "stage": "追加サイト収集完了・説明情報取得中",
   "stageHistory": [
     {
       "at": "2026-11-29T13:07:13.990Z",
@@ -16,6 +16,11 @@
     {
       "at": "2026-11-29T13:07:41.080Z",
       "stage": "MCPEDL収集完了・追加サイト収集中",
+      "count": 5133
+    },
+    {
+      "at": "2026-11-29T13:08:27.749Z",
+      "stage": "追加サイト収集完了・説明情報取得中",
       "count": 5133
     }
   ],
@@ -1270,5 +1275,80 @@
         }
       ]
     }
-  ]
+  ],
+  "sourceStats": {
+    "MCPEDL category listing": {
+      "scanned": 285,
+      "added": 2,
+      "updated": 0,
+      "removed": 0,
+      "noDate": 0,
+      "tooOld": 0
+    },
+    "MCPEDL REST API": {
+      "scanned": 0,
+      "added": 0,
+      "duplicates": 0,
+      "tooOld": 0,
+      "noDate": 0,
+      "notBedrock": 0,
+      "errors": 0,
+      "blocked": 0,
+      "unavailable": true,
+      "reason": "公開REST APIがJSONではなくHTMLを返すため停止。通常のカテゴリ一覧巡回は継続"
+    },
+    "GitHub": {
+      "scanned": 0,
+      "added": 0,
+      "duplicates": 0,
+      "tooOld": 0,
+      "noDate": 0,
+      "notBedrock": 0,
+      "errors": 0,
+      "blocked": 0,
+      "unavailable": true,
+      "reason": "収録候補がほぼないため自動収集対象から除外"
+    },
+    "ModBay": {
+      "scanned": 38,
+      "added": 0,
+      "duplicates": 104,
+      "tooOld": 24,
+      "noDate": 0,
+      "notBedrock": 0,
+      "errors": 0,
+      "blocked": 0
+    },
+    "Planet Minecraft": {
+      "scanned": 0,
+      "added": 0,
+      "duplicates": 0,
+      "tooOld": 0,
+      "noDate": 0,
+      "notBedrock": 0,
+      "errors": 0,
+      "blocked": 1,
+      "lastError": "HTTP 403 at https://www.planetminecraft.com/texture-packs/"
+    },
+    "CurseForge": {
+      "scanned": 65,
+      "added": 0,
+      "duplicates": 122,
+      "tooOld": 0,
+      "noDate": 0,
+      "notBedrock": 0,
+      "errors": 0,
+      "blocked": 0
+    },
+    "Faithful Official": {
+      "scanned": 0,
+      "added": 0,
+      "duplicates": 0,
+      "tooOld": 0,
+      "noDate": 5,
+      "notBedrock": 0,
+      "errors": 0,
+      "blocked": 0
+    }
+  }
 }
