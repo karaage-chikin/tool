@@ -151428,12 +151428,20 @@
     "sourceType": "automatic",
     "createdAt": "2026-10-29",
     "sourceUpdatedAt": "2026-10-29",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://media.forgecdn.net/navbar-image-urls/navbar-image-url_e5ae6cb6-7689-49c3-8c81-581de040070a.webp",
+    "galleryImages": [
+      "https://media.forgecdn.net/navbar-image-urls/navbar-image-url_e5ae6cb6-7689-49c3-8c81-581de040070a.webp",
+      "https://media.forgecdn.net/navbar-image-urls/navbar-image-url_7ad3f0db-115c-42cd-86c0-6ab10978b0e9.webp",
+      "https://static-beta.curseforge.com/images/cf_legacy.png",
+      "https://static-beta.curseforge.com/images/rev/authors_70.webp"
+    ],
     "fullDescription": "Whimsy FontByHorizonBlu3A playful, cartoon-inspired font replacement that brings a fresh and distinctive personality to Minecraft.DownloadDescriptionCommentsFilesGallery (2)RelationsWhimsy Font A Little Playfulness in Every Letter. Give your Minecraft experience a fresh and distinctive touch with Whimsy, a custom font replacement designed to bring a playful personality to the game's familiar interface. Whimsy introduces a unique typography style inspired by cartoon aesthetics, combining distinctive letterforms, geometric details, and a playful visual character. It offers a different look from Minecraft's traditional typography while keeping the overall experience recognizable and comfortable to use. ✦ About Whimsy Whimsy is created for players who enjoy giving their Minecraft experience a little more personality. Rather than simply changing the appearance of individual letters, this font aims to establish a consistent visual identity throughout the game. Its design takes inspiration from playful and expressive typography, featuring unique shapes and carefully designed characters that make ordinary text feel a little more interesting. ✦ Features Custom Typography: Replaces Minecraft's default font with the distinctive Whimsy typeface. Cartoon-Inspired Design: A playful visual style with a unique character. Distinctive Letterforms: Carefully styled characters that give text a fresh appearance. Geometric Details: A combination of structured shapes and playful design elements. Fresh Visual Experience: Gives Minecraft a different typographic identity without changing its core gameplay. ✦ Design Philosophy Whimsy is built around a simple idea: typography should be more than just readable text. It can also become part of a game's visual identity. Every letter contributes to the overall atmosphere, making even ordinary menus, messages, and in-game text feel a little more expressive. ✦ Compatibility & Notes Whimsy is a font replacement Resource Pack for Minecraft Bedrock Edition. Some Minecraft interfaces may continue displaying their original fonts due to differences in how certain menus handle typography. Whimsy — A Little Playfulness in Every Letter. Whimsy Font TeamHorizonBlu3Owner2Followers5Projects2.6KDownloadsMore from HorizonBlu3Look Up 1.2.2 - Atmospheric [FIX]ByHorizonBlu32.0KTexture PacksLook Up At The Sky... New Amazing double Layer Cloud, New Rain, New Fog, New Sun & Moon2.0KOctober 29, 2026Texture Packs+4ViewDownloadSmooth Cartoon ToolsByHorizonBlu3588Texture PacksMake All Tools Like a Cartoon - Made By spiky cream588June 28, 2026Texture Packs+3ViewDownloadSOFT & SMOOTH IRON TOOLSByHorizonBlu321Texture PacksSOFT & SMOOTH IRON TOOLS21June 23, 2026Texture Packs+2ViewDownloadLook Up 1.2.2 - Atmospheric [FIX]ByHorizonBlu32.0KTexture PacksLook Up At The Sky... New Amazing double Layer Cloud, New Rain, New Fog, New Sun & Moon2.0KOctober 29, 2026Texture Packs+4ViewDownloadSmooth Cartoon ToolsByHorizonBlu3588Texture PacksMake All Tools Like a Cartoon - Made By spiky cream588June 28, 2026Texture Packs+3ViewDownloadSOFT & SMOOTH IRON TOOLSByHorizonBlu321Texture PacksSOFT & SMOOTH IRON TOOLS21June 23, 2026Texture Packs+2ViewDownload",
     "detailsFiltered": false,
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T15:10:01.893Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-10-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-10-29",
+    "imagesAttemptedAt": "2026-11-29T15:10:05.082Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-10-29",
+    "imagesFetchedAt": "2026-11-29"
   }
 ]
