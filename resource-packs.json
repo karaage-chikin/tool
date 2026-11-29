@@ -3814,7 +3814,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-04-23",
     "updatedAt": "2026-11-13",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:18.293Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-13"
   },
   {
     "id": "mcpedl-unleash-ui",
@@ -4544,7 +4546,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-03-27",
     "updatedAt": "2026-11-06",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:18.260Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-06"
   },
   {
     "id": "mcpedl-gengar-ui-inventory",
@@ -4571,7 +4575,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-04-11",
     "updatedAt": "2026-11-06",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:18.215Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-06"
   },
   {
     "id": "mcpedl-zigzag-pvp",
@@ -4954,7 +4960,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-05-21",
     "updatedAt": "2026-11-02",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:18.176Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-02"
   },
   {
     "id": "mcpedl-pet-furry",
@@ -5195,7 +5203,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-06-01",
     "updatedAt": "2026-10-31",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:18.441Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-31"
   },
   {
     "id": "mcpedl-ultramarine",
@@ -9882,7 +9892,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-11-21",
     "updatedAt": "2026-11-21",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:18.282Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-21"
   },
   {
     "id": "mcpedl-chara-visual-shade",
@@ -11506,7 +11518,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-11-19",
     "updatedAt": "2026-11-22",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:18.230Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-22"
   },
   {
     "id": "mcpedl-dark-mode-ui-minecraft",
@@ -13023,7 +13037,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-11-17",
     "updatedAt": "2026-11-17",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:18.384Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-17"
   },
   {
     "id": "mcpedl-sand-texture-a-new-look-for-sand",
@@ -14724,7 +14740,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-10-20",
     "updatedAt": "2026-11-14",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:19.208Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-14"
   },
   {
     "id": "mcpedl-the-sanzz-survival",
@@ -15617,7 +15635,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-11-15",
     "updatedAt": "2026-11-17",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:19.122Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-17"
   },
   {
     "id": "mcpedl-sans-visual-shade",
@@ -16559,7 +16579,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-11-12",
     "updatedAt": "2026-11-12",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:19.145Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-12"
   },
   {
     "id": "mcpedl-glowing-animated-ores",
@@ -18596,7 +18618,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-11-03",
     "updatedAt": "2026-11-08",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:19.221Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-08"
   },
   {
     "id": "mcpedl-fps-no-particles",
@@ -18970,7 +18994,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-11-09",
     "updatedAt": "2026-11-09",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:19.137Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-09"
   },
   {
     "id": "mcpedl-demon-slayer-ui-pack",
@@ -20070,7 +20096,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-04-03",
     "updatedAt": "2026-11-06",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:19.159Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-06"
   },
   {
     "id": "mcpedl-mitsuri-kanroji-ui-inventory",
@@ -20125,7 +20153,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-03-21",
     "updatedAt": "2026-11-06",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:19.185Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-06"
   },
   {
     "id": "mcpedl-animated-sukuna-fuga-ui",
@@ -20302,7 +20332,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-06-30",
     "updatedAt": "2026-11-06",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:19.195Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-06"
   },
   {
     "id": "mcpedl-tongershud",
@@ -20435,7 +20467,7 @@
   {
     "id": "mcpedl-creepypasta-shader-zephyr",
     "title": "💀 Creepypasta Shader (Zephyr)",
-    "author": "",
+    "author": "Silent Hill Shader. Description Latest Changes enhance visual",
     "category": "シェーダー",
     "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
     "sourceUrl": "https://mcpedl.com/creepypasta-shader-zephyr/",
@@ -20456,9 +20488,11 @@
     "imagesFetchedAt": "2026-11-27",
     "fullDescription": "Creepypasta Shader (Zephyr) makes your world look dark, epic, horror-like, and dynamic, inspired by Silent Hill Shader.",
     "detailsFiltered": false,
-    "publishedAt": "2026-02-19 13:36:33Z",
-    "updatedAt": "2026-11-06 07:35:48Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-02-19",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:19.949Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-astralis-visual-zephyr",
@@ -20801,7 +20835,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-09-05",
     "updatedAt": "2026-11-07",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:19.893Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-07"
   },
   {
     "id": "mcpedl-solar-shaders",
@@ -20946,7 +20982,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-11-03",
     "updatedAt": "2026-11-05",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:19.942Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-05"
   },
   {
     "id": "mcpedl-night-vision-for-minecraft",
@@ -21185,7 +21223,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-11-05",
     "updatedAt": "2026-11-05",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:20.024Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-05"
   },
   {
     "id": "mcpedl-vibrant-legacy-lite",
@@ -21410,7 +21450,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-09-20",
     "updatedAt": "2026-11-04",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:19.919Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-04"
   },
   {
     "id": "mcpedl-reimagned-intro",
@@ -21845,7 +21887,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-11-04",
     "updatedAt": "2026-11-07",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:19.906Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-07"
   },
   {
     "id": "mcpedl-particle-removed-pack",
@@ -23577,7 +23621,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-11-02",
     "updatedAt": "2026-11-02",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:19.932Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-02"
   },
   {
     "id": "mcpedl-hitboxrange",
@@ -24035,7 +24081,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-09-08",
     "updatedAt": "2026-11-01",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:20.003Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-01"
   },
   {
     "id": "mcpedl-mj-totems-michael-jackson",
@@ -24248,7 +24296,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-07-14",
     "updatedAt": "2026-10-31",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:20.776Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-31"
   },
   {
     "id": "mcpedl-remove-water-lava-fog-no-fog",
@@ -24681,7 +24731,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-11-21",
     "updatedAt": "2026-11-22",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:20.800Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-22"
   },
   {
     "id": "mcpedl-refracttion-reimagined",
@@ -26972,7 +27024,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-10-27",
     "updatedAt": "2026-10-27",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:20.719Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-27"
   },
   {
     "id": "mcpedl-onichann-in-my-bed",
@@ -27215,7 +27269,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-10-26",
     "updatedAt": "2026-10-26",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:20.810Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-26"
   },
   {
     "id": "mcpedl-curvex-shader",
@@ -27850,7 +27906,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-02-12",
     "updatedAt": "2026-10-27",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:20.765Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-27"
   },
   {
     "id": "mcpedl-kuromi-labubu-totem",
@@ -29055,7 +29113,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-03-14",
     "updatedAt": "2026-10-21",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:20.733Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-21"
   },
   {
     "id": "mcpedl-cromos-halloween-pvp",
@@ -55852,7 +55912,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2025-12-14",
     "updatedAt": "2026-11-07",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:20.752Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-07"
   },
   {
     "id": "mcpedl-frieren-ui-inventory-9a3dc61032b9",
@@ -55878,7 +55940,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-04-12",
     "updatedAt": "2026-11-06",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:20.745Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-06"
   },
   {
     "id": "mcpedl-java-hvb-java-hands-and-view-bobbing-898298b34c13",
@@ -56846,7 +56910,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-10-17",
     "updatedAt": "2026-10-17",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:21.512Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-17"
   },
   {
     "id": "mcpedl-slimemikes-gui-redraw-bedrock-edition-b0b4e83e2abd",
@@ -57072,7 +57138,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-10-16",
     "updatedAt": "2026-10-16",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:21.517Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-16"
   },
   {
     "id": "mcpedl-mintybloom-ui-pastel-nature-pack-bc60cd42ebee",
@@ -57158,7 +57226,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2025-11-06",
     "updatedAt": "2026-10-16",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:21.557Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-16"
   },
   {
     "id": "mcpedl-hamster-of-undying-a1ed632556b8",
@@ -58475,7 +58545,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-09-08",
     "updatedAt": "2026-10-13",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:21.530Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-13"
   },
   {
     "id": "mcpedl-magex-s-warden-elytra-bedrock-edition-35bf930202a3",
@@ -58703,7 +58775,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-10-13",
     "updatedAt": "2026-10-14",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:21.484Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-14"
   },
   {
     "id": "mcpedl-just-fps-boost-6cefcd46e05f",
@@ -58816,7 +58890,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-10-12",
     "updatedAt": "2026-10-12",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:21.488Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-12"
   },
   {
     "id": "mcpedl-hotbar-numbered-1cfac83160eb",
@@ -59292,7 +59368,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-10-12",
     "updatedAt": "2026-10-12",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:21.521Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-12"
   },
   {
     "id": "mcpedl-spectral-ghost-hud-b3113389e587",
@@ -59924,7 +60002,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-10-11",
     "updatedAt": "2026-10-11",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:21.632Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-11"
   },
   {
     "id": "mcpedl-better-animations-by-mizcal-e51f50613ab3",
@@ -60098,7 +60178,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2025-12-18",
     "updatedAt": "2026-10-09",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:22.442Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-09"
   },
   {
     "id": "mcpedl-dawn-vibrant-visual-c5817823ff34",
@@ -60152,7 +60234,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-10-11",
     "updatedAt": "2026-10-11",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:22.314Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-11"
   },
   {
     "id": "mcpedl-skylix-visuals-0b9f2ae6a74d",
@@ -60478,7 +60562,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-04-20",
     "updatedAt": "2026-10-08",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:22.432Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-08"
   },
   {
     "id": "mcpedl-reefys-animated-xp-bars-5edef4342625",
@@ -60564,7 +60650,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-09-11",
     "updatedAt": "2026-10-08",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:22.460Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-08"
   },
   {
     "id": "mcpedl-jei-recipe-book-layout-0acf5907d9ed",
@@ -60783,7 +60871,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-02-22",
     "updatedAt": "2026-10-07",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:22.335Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-07"
   },
   {
     "id": "mcpedl-copper-hotbar-580d5bab0da6",
@@ -61071,7 +61161,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-09-05",
     "updatedAt": "2026-10-08",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:22.366Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-08"
   },
   {
     "id": "mcpedl-yg-shader-486f6f00d107",
@@ -61996,7 +62088,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-10-09",
     "updatedAt": "2026-10-09",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:22.323Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-09"
   },
   {
     "id": "mcpedl-mikes-chroma-visuals-7275ff7abdb4",
@@ -62833,7 +62927,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-07-01",
     "updatedAt": "2026-11-27",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:22.304Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-27"
   },
   {
     "id": "mcpedl-herobrine-totem-0ca94daee1a3",
@@ -64462,7 +64558,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-05-15",
     "updatedAt": "2026-10-01",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:23.214Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-01"
   },
   {
     "id": "mcpedl-black-wool-to-bedrock-converter-9ca29395d961",
@@ -64597,7 +64695,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-03-09",
     "updatedAt": "2026-10-01",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:23.263Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-01"
   },
   {
     "id": "mcpedl-more-camels-a4808859b7dc",
@@ -64624,7 +64724,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-08-26",
     "updatedAt": "2026-10-01",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:23.220Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-01"
   },
   {
     "id": "mcpedl-visiblepowdersnow-6c9f38d39c27",
@@ -64943,7 +65045,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-10-01",
     "updatedAt": "2026-10-02",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:23.189Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-02"
   },
   {
     "id": "mcpedl-invisible-armor-achievement-friendly-386bb23409e0",
@@ -65059,7 +65163,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-09-30",
     "updatedAt": "2026-09-30",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:23.161Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-30"
   },
   {
     "id": "mcpedl-krachs-beeeetter-sheep-7123ad8d1dba",
@@ -65733,7 +65839,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-09-29",
     "updatedAt": "2026-09-29",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:23.195Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-29"
   },
   {
     "id": "mcpedl-rosebound-pvp-c90a6d7bb552",
@@ -66552,7 +66660,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-06-17",
     "updatedAt": "2026-09-28",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:23.171Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-28"
   },
   {
     "id": "mcpedl-simple-health-bar-hp-bar-9e5228101ae6",
@@ -67052,7 +67162,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-02-21",
     "updatedAt": "2026-09-26",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:23.177Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-26"
   },
   {
     "id": "mcpedl-warden-hotbar-selector-bb50cb3e06b0",
@@ -67947,7 +68059,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-09-27",
     "updatedAt": "2026-09-27",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:23.988Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-27"
   },
   {
     "id": "mcpedl-glowing-ore-vibrant-visual-b2fb79d1a8a7",
@@ -67973,7 +68087,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-09-27",
     "updatedAt": "2026-09-27",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:23.970Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-27"
   },
   {
     "id": "mcpedl-cherry-heart-doors-and-trapdoors-b52e5a2c3c3a",
@@ -68915,7 +69031,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2025-12-09",
     "updatedAt": "2026-09-22",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:23.982Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-22"
   },
   {
     "id": "mcpedl-better-zombies-150-creepermax-a92f4a796433",
@@ -69725,7 +69843,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2024-06-24",
     "updatedAt": "2026-09-20",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:24.124Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-20"
   },
   {
     "id": "mcpedl-better-clear-water-a33d4aa57095",
@@ -69992,7 +70112,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-09-23",
     "updatedAt": "2026-09-23",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:23.966Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-23"
   },
   {
     "id": "mcpedl-dygers-4b25bd7cda2a",
@@ -70018,7 +70140,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-09-08",
     "updatedAt": "2026-09-20",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:24.103Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-20"
   },
   {
     "id": "mcpedl-rtx-logical-faithful-a0c33e55499b",
@@ -70285,7 +70409,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-03-11",
     "updatedAt": "2026-09-20",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:24.090Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-20"
   },
   {
     "id": "mcpedl-half-bright-dark-ui-87199dbb15f2",
@@ -70528,7 +70654,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2025-09-29",
     "updatedAt": "2026-09-21",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:24.021Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-21"
   },
   {
     "id": "mcpedl-fox-totem-867dec4d17cc",
@@ -71863,7 +71991,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2025-09-28",
     "updatedAt": "2026-09-18",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:24.960Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-18"
   },
   {
     "id": "mcpedl-hydra-team-reforged-armors-d24429151b65",
@@ -72175,7 +72305,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-09-18",
     "updatedAt": "2026-09-18",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:24.800Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-18"
   },
   {
     "id": "mcpedl-yg-dreamy-shader-cb0ea21a171d",
@@ -72370,7 +72502,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-09-17",
     "updatedAt": "2026-09-17",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:24.966Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-17"
   },
   {
     "id": "mcpedl-fullbright-neqs-ui-4758ae470ead",
@@ -73619,7 +73753,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-09-02",
     "updatedAt": "2026-09-15",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:24.847Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-15"
   },
   {
     "id": "mcpedl-easyend-e9b3eaa40e4c",
@@ -73673,7 +73809,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2025-09-17",
     "updatedAt": "2026-09-15",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:24.832Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-15"
   },
   {
     "id": "mcpedl-nebuxv-63010a0123af",
@@ -74758,7 +74896,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-08-10",
     "updatedAt": "2026-09-11",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:24.838Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-11"
   },
   {
     "id": "mcpedl-crops-growth-marker-a77f6ad1e7cd",
@@ -74813,7 +74953,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-09-11",
     "updatedAt": "2026-09-11",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:24.861Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-11"
   },
   {
     "id": "mcpedl-aetherstrike-fc084741c885",
@@ -75213,7 +75355,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-02-24",
     "updatedAt": "2026-09-10",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:24.809Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-10"
   },
   {
     "id": "mcpedl-cloudstrike-f47b7b2a6984",
@@ -75267,7 +75411,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-09-10",
     "updatedAt": "2026-09-10",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:25.612Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-10"
   },
   {
     "id": "mcpedl-ender-girls-da1d25e90baa",
@@ -75425,7 +75571,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-09-10",
     "updatedAt": "2026-09-10",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:25.667Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-10"
   },
   {
     "id": "mcpedl-ellen-joe-dolphin-c88e0e949146",
@@ -76102,7 +76250,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-09-08",
     "updatedAt": "2026-09-08",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:25.639Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-08"
   },
   {
     "id": "mcpedl-pachyrhinager-97d6a736331d",
@@ -76184,7 +76334,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-09-08",
     "updatedAt": "2026-09-09",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:25.653Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-09"
   },
   {
     "id": "mcpedl-emissive-skin-232a468e8d81",
@@ -76755,7 +76907,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-06-28",
     "updatedAt": "2026-09-07",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:25.254Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-07"
   },
   {
     "id": "mcpedl-cloudline-16x-e99bd41aa00c",
@@ -77111,7 +77265,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-09-08",
     "updatedAt": "2026-09-08",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:25.649Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-08"
   },
   {
     "id": "mcpedl-newb-x-blissful-4ad22daf75bb",
@@ -77579,7 +77735,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-09-06",
     "updatedAt": "2026-09-06",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:25.709Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-06"
   },
   {
     "id": "mcpedl-just-fine-title-1fe36244108d",
@@ -78778,7 +78936,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-09-04",
     "updatedAt": "2026-09-05",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:25.645Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-05"
   },
   {
     "id": "mcpedl-remodeled-polarbears-17c2d0a926b6",
@@ -79176,7 +79336,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-09-03",
     "updatedAt": "2026-09-03",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:26.450Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-03"
   },
   {
     "id": "mcpedl-total-utility-pe-f1c99161b4a4",
@@ -79560,7 +79722,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-09-02",
     "updatedAt": "2026-09-02",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:26.454Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-02"
   },
   {
     "id": "mcpedl-miku-nightfall-16x-0cc53e5eedc4",
@@ -80390,7 +80554,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-08-30",
     "updatedAt": "2026-08-31",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:26.801Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-31"
   },
   {
     "id": "mcpedl-meow-society-bdcc7eb69b8d",
@@ -80635,7 +80801,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-02-22",
     "updatedAt": "2026-08-30",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:26.462Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-30"
   },
   {
     "id": "mcpedl-easy-find-ores-3c744f3482e2",
@@ -80926,7 +81094,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-08-30",
     "updatedAt": "2026-09-02",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:26.485Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-02"
   },
   {
     "id": "mcpedl-smallertotem-1546bad9b828",
@@ -81008,7 +81178,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-08-17",
     "updatedAt": "2026-08-29",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:26.475Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-29"
   },
   {
     "id": "mcpedl-tanukis-red-panda-e288dc58ceaa",
@@ -81524,7 +81696,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-08-29",
     "updatedAt": "2026-08-30",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:26.466Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-30"
   },
   {
     "id": "mcpedl-capybara-resource-pack-281d7395e982",
@@ -81553,7 +81727,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-01-17",
     "updatedAt": "2026-08-28",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:26.490Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-28"
   },
   {
     "id": "mcpedl-elmerizz-texture-pack-997c0154604a",
@@ -81856,7 +82032,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-08-27",
     "updatedAt": "2026-08-27",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:27.572Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-27"
   },
   {
     "id": "mcpedl-monochrome-void-16x-a5606e4f5aec",
@@ -81910,7 +82088,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-08-27",
     "updatedAt": "2026-08-27",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:27.581Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-27"
   },
   {
     "id": "mcpedl-naruto-animation-menu-695a01685a02",
@@ -82085,7 +82265,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-08-27",
     "updatedAt": "2026-08-29",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:27.616Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-29"
   },
   {
     "id": "mcpedl-purple-moon-32x-pvp-d183e7047b30",
@@ -82766,7 +82948,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-08-25",
     "updatedAt": "2026-08-25",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:27.477Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-25"
   },
   {
     "id": "mcpedl-endermen-with-pants-9fedf3e375f8",
@@ -84254,7 +84438,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-08-21",
     "updatedAt": "2026-08-24",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:27.504Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-24"
   },
   {
     "id": "mcpedl-nagatoro-totem-06787f556a70",
@@ -84809,7 +84995,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-08-19",
     "updatedAt": "2026-08-24",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:27.509Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-24"
   },
   {
     "id": "mcpedl-logo-in-russian-1f6740a979c9",
@@ -84835,7 +85023,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-08-20",
     "updatedAt": "2026-08-21",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:27.527Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-21"
   },
   {
     "id": "mcpedl-no-extra-particals-f07150b0c6c3",
@@ -84889,7 +85079,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-08-20",
     "updatedAt": "2026-09-01",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:27.538Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-01"
   },
   {
     "id": "mcpedl-extreme-fps-gjt-90c121fde6d8",
@@ -85857,7 +86049,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-08-16",
     "updatedAt": "2026-10-07",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:28.311Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-07"
   },
   {
     "id": "mcpedl-material-spectralpumpkin-a-s-71d7cacc263d",
@@ -86635,7 +86829,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-05-10",
     "updatedAt": "2026-08-14",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:28.354Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-14"
   },
   {
     "id": "mcpedl-optifire-fps-optimizer-57bd9f5a59c8",
@@ -86750,7 +86946,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-08-14",
     "updatedAt": "2026-08-30",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:28.324Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-30"
   },
   {
     "id": "mcpedl-steammachine-05af143fa34a",
@@ -87612,7 +87810,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-08-10",
     "updatedAt": "2026-10-17",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:28.360Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-17"
   },
   {
     "id": "mcpedl-v3r1ty-tot3m-0619188f83f4",
@@ -87839,7 +88039,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-08-10",
     "updatedAt": "2026-08-30",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:28.306Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-30"
   },
   {
     "id": "mcpedl-clear-borderless-glass-4131b1d9193f",
@@ -88007,7 +88209,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-04-25",
     "updatedAt": "2026-08-09",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:28.338Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-09"
   },
   {
     "id": "mcpedl-better-titles-plus-5bc25f647662",
@@ -88061,7 +88265,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-06-17",
     "updatedAt": "2026-09-21",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:28.332Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-21"
   },
   {
     "id": "mcpedl-catnap-4d-skin-09c81defc884",
@@ -88293,7 +88499,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-03-10",
     "updatedAt": "2026-11-14",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:28.400Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-14"
   },
   {
     "id": "mcpedl-tqq-text-6fa96104f912",
@@ -88349,7 +88557,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-08-09",
     "updatedAt": "2026-08-09",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:29.190Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-09"
   },
   {
     "id": "mcpedl-reimagined-tools-dae91439366f",
@@ -88837,7 +89047,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-03-24",
     "updatedAt": "2026-08-06",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:29.093Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-06"
   },
   {
     "id": "mcpedl-item-rarity-indicator-c1ff30c32bc1",
@@ -88976,7 +89188,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-08-05",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:29.084Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-05"
   },
   {
     "id": "mcpedl-lucario-ui-inventory-563f40a5d574",
@@ -89003,7 +89217,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-04-14",
     "updatedAt": "2026-08-05",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:29.089Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-05"
   },
   {
     "id": "mcpedl-bbspbrbp-lite-d01fa74e614c",
@@ -89262,7 +89478,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-08-16",
     "updatedAt": "2026-08-16",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:29.126Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-16"
   },
   {
     "id": "mcpedl-gpu-optimizer-46352ef8cd38",
@@ -89288,7 +89506,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-08-05",
     "updatedAt": "2026-08-05",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:29.122Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-05"
   },
   {
     "id": "mcpedl-milkyway-48337eaa715c",
@@ -89314,7 +89534,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-08-05",
     "updatedAt": "2026-08-05",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:29.134Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-05"
   },
   {
     "id": "mcpedl-crystal-glass-ultimate-25facdf7df19",
@@ -89479,7 +89701,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-08-04",
     "updatedAt": "2026-08-04",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:29.098Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-04"
   },
   {
     "id": "mcpedl-reverbed-sounds-23bdaf503cad",
@@ -89563,7 +89787,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-04-29",
     "updatedAt": "2026-08-04",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:29.984Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-04"
   },
   {
     "id": "mcpedl-fructoru-ui-2652ab9071b3",
@@ -89590,7 +89816,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-08-04",
     "updatedAt": "2026-08-04",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:29.948Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-04"
   },
   {
     "id": "mcpedl-btgi-updated-hotbar-b1a7859e9c24",
@@ -89710,7 +89938,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-08-03",
     "updatedAt": "2026-08-27",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:29.872Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-27"
   },
   {
     "id": "mcpedl-void-reaver-16x-pvp-pack-a02ddf97982e",
@@ -90189,7 +90419,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-08-02",
     "updatedAt": "2026-08-04",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:29.876Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-04"
   },
   {
     "id": "mcpedl-night-vision-universal-3fc1fead2557",
@@ -91059,7 +91291,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-07-29",
     "updatedAt": "2026-09-28",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:29.887Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-28"
   },
   {
     "id": "mcpedl-venom-f2569ee898f8",
@@ -91410,7 +91644,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-07-27",
     "updatedAt": "2026-07-28",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:29.915Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-07-28"
   },
   {
     "id": "mcpedl-roll-4d-skin-eaded569cff7",
@@ -91888,7 +92124,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-03-09",
     "updatedAt": "2026-10-31",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:29.974Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-31"
   },
   {
     "id": "mcpedl-gojo-ui-inventory-2752237fec08",
@@ -91914,7 +92152,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-03-22",
     "updatedAt": "2026-07-26",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:29.860Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-07-26"
   },
   {
     "id": "mcpedl-tnt-explosive-myloveee-ca7fe4d65e70",
@@ -92921,7 +93161,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-07-23",
     "updatedAt": "2026-07-31",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:30.730Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-07-31"
   },
   {
     "id": "mcpedl-pure-visual-13e3cda48ecf",
@@ -93375,7 +93617,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-07-21",
     "updatedAt": "2026-07-21",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:30.757Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-07-21"
   },
   {
     "id": "mcpedl-asmr-keyboard-sounds-67d41cb97e8a",
@@ -94216,7 +94460,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-03-28",
     "updatedAt": "2026-07-18",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:30.735Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-07-18"
   },
   {
     "id": "mcpedl-gojo-red-edition-2-ui-inventory-14f12d64cabf",
@@ -94326,7 +94572,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-06-14",
     "updatedAt": "2026-07-19",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:30.713Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-07-19"
   },
   {
     "id": "mcpedl-smc-no-fog-water-177fe553bf7f",
@@ -94495,7 +94743,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-03-21",
     "updatedAt": "2026-07-17",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:30.662Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-07-17"
   },
   {
     "id": "mcpedl-fake-heart-hardcore-4037c131c707",
@@ -94522,7 +94772,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-07-19",
     "updatedAt": "2026-07-19",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:30.725Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-07-19"
   },
   {
     "id": "mcpedl-shadow-eclipse-pvp-pack-b9947c1f53f7",
@@ -95936,7 +96188,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-04-09",
     "updatedAt": "2026-07-13",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:30.657Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-07-13"
   },
   {
     "id": "mcpedl-no-quit-button-afc5820e3f6e",
@@ -96055,7 +96309,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-07-13",
     "updatedAt": "2026-07-13",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:30.686Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-07-13"
   },
   {
     "id": "mcpedl-better-particles-36e400b12274",
@@ -96204,7 +96460,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-07-12",
     "updatedAt": "2026-08-19",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:31.485Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-19"
   },
   {
     "id": "mcpedl-glowing-visuals-0d02dd1664d5",
@@ -96400,7 +96658,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-06-30",
     "updatedAt": "2026-10-18",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:31.523Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-18"
   },
   {
     "id": "mcpedl-slowness16x-a1a90c657a85",
@@ -96654,7 +96914,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-04-10",
     "updatedAt": "2026-07-10",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:31.475Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-07-10"
   },
   {
     "id": "mcpedl-afterlife-optimiser-1bb85d6f812e",
@@ -96682,7 +96944,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-07-11",
     "updatedAt": "2026-07-11",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:31.480Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-07-11"
   },
   {
     "id": "mcpedl-adaptive-cape-310ac62d4078",
@@ -97293,7 +97557,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-07-11",
     "updatedAt": "2026-07-11",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:31.571Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-07-11"
   },
   {
     "id": "mcpedl-superman-visuals-cab327c4203a",
@@ -97467,7 +97733,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-03-13",
     "updatedAt": "2026-08-24",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:31.533Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-24"
   },
   {
     "id": "mcpedl-smooth-shaders-c302707057e5",
@@ -97910,7 +98178,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-03-08",
     "updatedAt": "2026-07-15",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:31.518Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-07-15"
   },
   {
     "id": "mcpedl-luffy-straw-hat-ui-inventory-8ddebec85a50",
@@ -98804,7 +99074,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-07-04",
     "updatedAt": "2026-07-04",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:31.458Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-07-04"
   },
   {
     "id": "mcpedl-night-vision-plus-969d8de51d77",
@@ -98889,7 +99161,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-07-03",
     "updatedAt": "2026-07-05",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:32.380Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-07-05"
   },
   {
     "id": "mcpedl-quick-craft-quick-loot-customisable-ad8606a5a5ce",
@@ -99089,7 +99363,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-07-03",
     "updatedAt": "2026-09-26",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:32.269Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-26"
   },
   {
     "id": "mcpedl-spiderfault-101-8107156d93fa",
@@ -99932,7 +100208,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-06-27",
     "updatedAt": "2026-06-27",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:32.391Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-06-27"
   },
   {
     "id": "mcpedl-guiding-moon-cb0611fc95f1",
@@ -100799,7 +101077,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-06-23",
     "updatedAt": "2026-06-23",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:32.278Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-06-23"
   },
   {
     "id": "mcpedl-totem-counter-b507d9a2a094",
@@ -100946,7 +101226,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-03-17",
     "updatedAt": "2026-06-22",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:32.344Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-06-22"
   },
   {
     "id": "mcpedl-argon-mod-v1-a90d377578a7",
@@ -100974,7 +101256,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-06-22",
     "updatedAt": "2026-08-11",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:32.321Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-11"
   },
   {
     "id": "mcpedl-black-ui-40860df1f076",
@@ -101334,7 +101618,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-06-21",
     "updatedAt": "2026-10-09",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:32.313Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-09"
   },
   {
     "id": "mcpedl-amber-ui-0b56b38a14ad",
@@ -102826,7 +103112,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-06-10",
     "updatedAt": "2026-06-24",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:32.376Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-06-24"
   },
   {
     "id": "mcpedl-bedrock-dark-mode-62a1c73d0e4f",
@@ -103648,7 +103936,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-06-12",
     "updatedAt": "2026-06-12",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:33.216Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-06-12"
   },
   {
     "id": "mcpedl-superior-3d-player-7f446d147d58",
@@ -103706,7 +103996,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-06-10",
     "updatedAt": "2026-06-12",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:33.155Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-06-12"
   },
   {
     "id": "mcpedl-better-illagers-da1acb82b568",
@@ -103826,7 +104118,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-03-27",
     "updatedAt": "2026-11-05",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:33.093Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-05"
   },
   {
     "id": "mcpedl-carbon-x-2ffb9294c0e2",
@@ -104001,7 +104295,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-05-23",
     "updatedAt": "2026-08-24",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:33.126Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-24"
   },
   {
     "id": "mcpedl-villager-kareogamerz-29316329532a",
@@ -104056,7 +104352,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-06-11",
     "updatedAt": "2026-08-18",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:33.132Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-18"
   },
   {
     "id": "mcpedl-aqua-fog-4c4253a0e274",
@@ -104570,7 +104868,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-03-24",
     "updatedAt": "2026-06-09",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:33.106Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-06-09"
   },
   {
     "id": "mcpedl-soymilk-labubu-totem-47817417e004",
@@ -104736,7 +105036,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-06-08",
     "updatedAt": "2026-09-10",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:33.102Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-10"
   },
   {
     "id": "mcpedl-argonx-b52c2269bbbc",
@@ -104764,7 +105066,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-06-08",
     "updatedAt": "2026-10-09",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:32.759Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-09"
   },
   {
     "id": "mcpedl-spawn-eggs-revert-987d18767589",
@@ -105678,7 +105982,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-06-04",
     "updatedAt": "2026-06-04",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:34.108Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-06-04"
   },
   {
     "id": "mcpedl-silent-nether-portals-74f083baa923",
@@ -105935,7 +106241,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-03-27",
     "updatedAt": "2026-06-02",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:33.994Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-06-02"
   },
   {
     "id": "mcpedl-frozen-visuals-1f6d7bad49d5",
@@ -106107,7 +106415,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-06-01",
     "updatedAt": "2026-08-16",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:33.920Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-16"
   },
   {
     "id": "mcpedl-crimson-forged-relics-326858918784",
@@ -107576,7 +107886,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-05-21",
     "updatedAt": "2026-09-02",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:33.946Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-02"
   },
   {
     "id": "mcpedl-dr-neutron-ultrareal-vibrant-visuals-61df548df7f3",
@@ -107877,7 +108189,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-05-18",
     "updatedAt": "2026-05-18",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:33.965Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-05-18"
   },
   {
     "id": "mcpedl-realism-shader-bd0f4230a8b6",
@@ -108085,7 +108399,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-05-05",
     "updatedAt": "2026-06-08",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:34.000Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-06-08"
   },
   {
     "id": "mcpedl-stryx-optimizer-pvp-pack-19daac4fa545",
@@ -109034,7 +109350,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-04-23",
     "updatedAt": "2026-10-05",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:34.134Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-05"
   },
   {
     "id": "mcpedl-eight-bit-texture-pack-bedrock-51b080b93280",
@@ -111434,7 +111752,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-04-18",
     "updatedAt": "2026-08-09",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:33.985Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-08-09"
   },
   {
     "id": "mcpedl-immersive-texture-nautilus-18e9e2f95a11",
@@ -111604,7 +111924,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-04-17",
     "updatedAt": "2026-04-17",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:34.869Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-04-17"
   },
   {
     "id": "mcpedl-rajs-quick-container-9dfa39bd4601",
@@ -111889,7 +112211,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-04-15",
     "updatedAt": "2026-04-16",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:34.830Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-04-16"
   },
   {
     "id": "mcpedl-sulfur-fps-booster-v2-b44a007f980c",
@@ -112171,7 +112495,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-04-13",
     "updatedAt": "2026-04-13",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:34.817Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-04-13"
   },
   {
     "id": "mcpedl-ancient-totem-classic-bedrock-port-921818286e1a",
@@ -112903,7 +113229,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-04-06",
     "updatedAt": "2026-04-06",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:35.045Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-04-06"
   },
   {
     "id": "mcpedl-samuca-saturated-6409232e793d",
@@ -115206,7 +115534,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-03-16",
     "updatedAt": "2026-03-16",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:34.834Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-03-16"
   },
   {
     "id": "mcpedl-item-rarity-viewer-b69-2-7fd11bc0a00d",
@@ -115857,7 +116187,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-03-12",
     "updatedAt": "2026-03-12",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:34.861Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-03-12"
   },
   {
     "id": "mcpedl-guioverhaul-57c814aed3be",
@@ -116067,7 +116399,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-03-10",
     "updatedAt": "2026-03-10",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:34.850Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-03-10"
   },
   {
     "id": "mcpedl-rdhx-bc7e34587fdb",
@@ -116181,7 +116515,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-03-10",
     "updatedAt": "2026-03-10",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:34.888Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-03-10"
   },
   {
     "id": "mcpedl-better-hay-bales-022ee754a611",
@@ -116798,7 +117134,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-03-03",
     "updatedAt": "2026-10-02",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:35.792Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-02"
   },
   {
     "id": "mcpedl-triton-with-ferns-64x64-16bfe6bfa089",
@@ -117937,7 +118275,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-02-21",
     "updatedAt": "2026-02-21",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:35.870Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-02-21"
   },
   {
     "id": "mcpedl-holy-saturation-25d7c3e0e3d5",
@@ -118081,7 +118421,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-02-28",
     "updatedAt": "2026-03-01",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:35.746Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-03-01"
   },
   {
     "id": "mcpedl-zyra-visuals-f900af234004",
@@ -118374,7 +118716,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2025-10-12",
     "updatedAt": "2026-02-17",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:35.776Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-02-17"
   },
   {
     "id": "mcpedl-old-realms-progress-screen-cb109b7f19bc",
@@ -119327,7 +119671,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-02-08",
     "updatedAt": "2026-02-08",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:35.914Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-02-08"
   },
   {
     "id": "mcpedl-reasonable-item-sizes-lite-c62b3bca5af8",
@@ -119475,7 +119821,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-02-07",
     "updatedAt": "2026-02-08",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:35.898Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-02-08"
   },
   {
     "id": "mcpedl-pixelsnap-399761c8f003",
@@ -120017,7 +120365,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-02-03",
     "updatedAt": "2026-10-30",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:35.709Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-10-30"
   },
   {
     "id": "mcpedl-pandagirls-21728e88de81",
@@ -120046,7 +120396,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-02-03",
     "updatedAt": "2026-02-03",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:35.788Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-02-03"
   },
   {
     "id": "mcpedl-new-armor-stand-resource-pack-f6e441e7f318",
@@ -120306,7 +120658,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2024-12-05",
     "updatedAt": "2026-01-31",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:36.685Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-01-31"
   },
   {
     "id": "mcpedl-pastel-armor-ae168c53d5e9",
@@ -120361,7 +120715,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2025-04-22",
     "updatedAt": "2026-09-17",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:36.726Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-09-17"
   },
   {
     "id": "mcpedl-firefault-16x-4900ac47baad",
@@ -121120,7 +121476,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-01-20",
     "updatedAt": "2026-01-20",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:36.721Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-01-20"
   },
   {
     "id": "mcpedl-assorted-allays-08c1dfb38c01",
@@ -121344,7 +121702,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-01-18",
     "updatedAt": "2026-01-18",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:36.649Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-01-18"
   },
   {
     "id": "mcpedl-inventory-organizer-03e566532b4a",
@@ -122089,7 +122449,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-01-11",
     "updatedAt": "2026-01-11",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:36.734Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-01-11"
   },
   {
     "id": "mcpedl-unofficial-title-selector-8ee5427f1de5",
@@ -122836,7 +123198,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-01-03",
     "updatedAt": "2026-01-03",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:36.680Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-01-03"
   },
   {
     "id": "mcpedl-better-creepers-c81d92aad5c2",
@@ -123204,7 +123568,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2025-12-30",
     "updatedAt": "2025-12-30",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:36.604Z",
+    "detailsAttemptedSourceUpdatedAt": "2025-12-30"
   },
   {
     "id": "mcpedl-change-water-colour-a1071ddd3b2d",
@@ -123286,7 +123652,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2025-12-29",
     "updatedAt": "2026-01-03",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:36.711Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-01-03"
   },
   {
     "id": "mcpedl-anvil-rename-limit-break-606835671c15",
@@ -123489,7 +123857,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2025-12-28",
     "updatedAt": "2025-12-28",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:37.510Z",
+    "detailsAttemptedSourceUpdatedAt": "2025-12-28"
   },
   {
     "id": "mcpedl-pocket-gui-dark-mode-a95dd17a3873",
@@ -123670,7 +124040,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2025-12-25",
     "updatedAt": "2025-12-26",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:37.560Z",
+    "detailsAttemptedSourceUpdatedAt": "2025-12-26"
   },
   {
     "id": "mcpedl-classic-aspect-ui-ced025302a89",
@@ -123699,7 +124071,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2025-12-26",
     "updatedAt": "2025-12-26",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:37.586Z",
+    "detailsAttemptedSourceUpdatedAt": "2025-12-26"
   },
   {
     "id": "mcpedl-java-subtitles-animations-d7b71d5e1c08",
@@ -124740,7 +125114,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2025-12-18",
     "updatedAt": "2025-12-19",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:37.485Z",
+    "detailsAttemptedSourceUpdatedAt": "2025-12-19"
   },
   {
     "id": "mcpedl-snowgirls-93a59005c346",
@@ -124776,7 +125152,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2025-12-18",
     "updatedAt": "2025-12-18",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:37.447Z",
+    "detailsAttemptedSourceUpdatedAt": "2025-12-18"
   },
   {
     "id": "mcpedl-enhanced-grass-a8718984aede",
@@ -124868,7 +125246,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2025-12-17",
     "updatedAt": "2025-12-17",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:37.576Z",
+    "detailsAttemptedSourceUpdatedAt": "2025-12-17"
   },
   {
     "id": "mcpedl-piglins-plus-v1-3-9c70612294c3",
@@ -124929,7 +125309,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2025-12-15",
     "updatedAt": "2025-12-25",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:37.490Z",
+    "detailsAttemptedSourceUpdatedAt": "2025-12-25"
   },
   {
     "id": "mcpedl-suspicious-stew-info-6142c49fb48c",
@@ -125029,7 +125411,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2025-12-16",
     "updatedAt": "2025-12-16",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:37.412Z",
+    "detailsAttemptedSourceUpdatedAt": "2025-12-16"
   },
   {
     "id": "mcpedl-threed-player-skin-9a45c8a9b1a7",
@@ -125195,7 +125579,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2025-09-21",
     "updatedAt": "2025-12-13",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:38.407Z",
+    "detailsAttemptedSourceUpdatedAt": "2025-12-13"
   },
   {
     "id": "mcpedl-f3-button-159b1b243f5b",
@@ -125252,7 +125638,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2025-12-12",
     "updatedAt": "2025-12-14",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:38.401Z",
+    "detailsAttemptedSourceUpdatedAt": "2025-12-14"
   },
   {
     "id": "mcpedl-sleek-visuals-3ffc4835c172",
@@ -126229,7 +126617,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2025-12-03",
     "updatedAt": "2025-12-03",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:38.329Z",
+    "detailsAttemptedSourceUpdatedAt": "2025-12-03"
   },
   {
     "id": "mcpedl-glint-ores-a1de048edabe",
@@ -126433,7 +126823,9 @@
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2025-12-02",
     "updatedAt": "2025-12-03",
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:20:38.342Z",
+    "detailsAttemptedSourceUpdatedAt": "2025-12-03"
   },
   {
     "id": "mcpedl-good-ore-ce5a9b839bfc",
