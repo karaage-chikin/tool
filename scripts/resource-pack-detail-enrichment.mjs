@@ -3,7 +3,7 @@ import { load } from "cheerio";
 import { isRestricted } from "./resource-pack-utils.mjs";
 const file="resource-packs.json",packs=JSON.parse(fs.readFileSync(file,"utf8"));
 const headers={"User-Agent":"Mozilla/5.0 (compatible; BedrockPackDirectory/3.1)","Accept":"text/html,application/xhtml+xml"};
-const MAX_HTML=5_000_000,MAX_DESCRIPTION=12_000;
+const MAX_HTML=5_000_000,MAX_DESCRIPTION=12_000,CONCURRENCY=Math.max(3,Math.min(30,Number(process.env.DETAIL_CONCURRENCY)||12)),runStarted=Date.now();
 const cleanText=value=>String(value||"").replace(/\s+/g," ").trim();
 function meta($,key){
  const el=$('meta[name="'+key+'"],meta[property="'+key+'"]').first();
@@ -57,7 +57,7 @@ async function one(pack){
  if(!/^https:\/\//i.test(pack.sourceUrl||""))return false;
  if((pack.fullDescription||pack.detailsFiltered)&&pack.detailsFetchedAt>=(pack.sourceUpdatedAt||""))return false;
  const attemptedAt=pack.detailsAttemptedAt||"";
- if(attemptedAt&&pack.detailsAttemptedSourceUpdatedAt===(pack.sourceUpdatedAt||"")&&Date.now()-Date.parse(attemptedAt)<7*24*60*60*1000)return false;
+ if(attemptedAt&&pack.detailsAttemptedSourceUpdatedAt===(pack.sourceUpdatedAt||"")&&Date.now()-Date.parse(attemptedAt)<30*24*60*60*1000)return false;
  try{
   const response=await fetch(pack.sourceUrl,{headers,signal:AbortSignal.timeout(15000)});
   if(response.status===429)throw new Error("HTTP 429 (rate limited)");
@@ -80,17 +80,19 @@ async function one(pack){
 }
 async function run(){
  let updated=0,failed=0;
- const targets=packs.filter(p=>/^https:\/\//i.test(p.sourceUrl||"")&&(!(p.fullDescription||p.detailsFiltered)||!p.detailsFetchedAt||p.detailsFetchedAt<(p.sourceUpdatedAt||""))&&(!(p.detailsAttemptedAt&&p.detailsAttemptedSourceUpdatedAt===(p.sourceUpdatedAt||""))||Date.now()-Date.parse(p.detailsAttemptedAt)>=7*24*60*60*1000));
+ const targets=packs.filter(p=>/^https:\/\//i.test(p.sourceUrl||"")&&(!(p.fullDescription||p.detailsFiltered)||!p.detailsFetchedAt||p.detailsFetchedAt<(p.sourceUpdatedAt||""))&&(!(p.detailsAttemptedAt&&p.detailsAttemptedSourceUpdatedAt===(p.sourceUpdatedAt||""))||Date.now()-Date.parse(p.detailsAttemptedAt)>=30*24*60*60*1000));
  console.log("Pages to inspect for details:",targets.length);
- for(let i=0;i<targets.length;i+=8){
-  const results=await Promise.all(targets.slice(i,i+8).map(one));
+ for(let i=0;i<targets.length;i+=CONCURRENCY){
+  const results=await Promise.all(targets.slice(i,i+CONCURRENCY).map(one));
   updated+=results.filter(Boolean).length;failed+=results.filter(x=>!x).length;
-  console.log("Detail metadata",Math.min(i+8,targets.length),"/",targets.length,"updated",updated,"failed",failed);
-  await new Promise(resolve=>setTimeout(resolve,200));
+  console.log("Detail metadata",Math.min(i+CONCURRENCY,targets.length),"/",targets.length,"updated",updated,"failed",failed,"workers",CONCURRENCY);
+  await new Promise(resolve=>setTimeout(resolve,100));
  }
  const before=packs.length;
  const retained=packs.filter(p=>!isRestricted(p.title,p.sourceUrl,p.description,p.fullDescription,Array.isArray(p.tags)?p.tags.join(" "):p.tags,p.category));
  fs.writeFileSync(file,JSON.stringify(retained,null,2)+"\n");
- console.log(JSON.stringify({targets:targets.length,updated,failed,filteredRestricted:before-retained.length,total:retained.length},null,2));
+ const summary={worker:"説明・メタデータ",targets:targets.length,scanned:targets.length,updated,failed,errors:failed,durationMs:Date.now()-runStarted,concurrency:CONCURRENCY,filteredRestricted:before-retained.length,total:retained.length};
+ fs.writeFileSync("resource-pack-detail-stats.json",JSON.stringify(summary,null,2)+"\\n");
+ console.log(JSON.stringify(summary,null,2));
 }
 run().catch(error=>{console.error(error);process.exit(1);});
