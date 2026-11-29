@@ -36,3 +36,42 @@ export function subtractCalendarYear(value=new Date()){
 export function titleKey(value){
  return normalizeText(value).replace(/[^a-z0-9ぁ-んァ-ヶ一-龯]/giu,"");
 }
+
+
+export function parseRelativeUpdatedDate(value, now=new Date(), allowBareToday=false){
+ const text=String(value??"").normalize("NFKC");
+ const labelled=text.match(/\\b(?:last\\s+updated|last\\s+update|updated|modified)\\s*(?:on\\s*)?[:：]?\\s*(today|yesterday|\\d+\\s+(?:hours?|days?|weeks?|months?|years?)\\s+ago)\\b/i);
+ const bare=allowBareToday?text.match(/(?:^|[\\n,])\\s*(today|yesterday)(?=$|[\\s,])/i):null;
+ const label=labelled?.[1]||bare?.[1];
+ if(!label)return null;
+ const date=new Date(now);
+ if(Number.isNaN(date.getTime()))return null;
+ const token=label.toLowerCase();
+ if(token==="today")return date;
+ if(token==="yesterday"){date.setUTCDate(date.getUTCDate()-1);return date;}
+ const match=token.match(/^(\\d+)\\s+(hours?|days?|weeks?|months?|years?)\\s+ago$/);
+ if(!match)return null;
+ const amount=Number(match[1]),unit=match[2].replace(/s$/,"");
+ if(!Number.isFinite(amount))return null;
+ if(unit==="hour")date.setUTCHours(date.getUTCHours()-amount);
+ else if(unit==="day")date.setUTCDate(date.getUTCDate()-amount);
+ else if(unit==="week")date.setUTCDate(date.getUTCDate()-amount*7);
+ else {
+  const months=unit==="year"?amount*12:amount;
+  const day=date.getUTCDate();
+  date.setUTCDate(1);
+  date.setUTCMonth(date.getUTCMonth()-months);
+  const lastDay=new Date(Date.UTC(date.getUTCFullYear(),date.getUTCMonth()+1,0)).getUTCDate();
+  date.setUTCDate(Math.min(day,lastDay));
+ }
+ return Number.isNaN(date.getTime())?null:date;
+}
+
+export function isModBayTextureDetailPath(value){
+ try{
+  const url=new URL(String(value||""),"https://modbay.org");
+  if(url.protocol!=="https:"||url.hostname.toLowerCase().replace(/^www\\./,"")!=="modbay.org")return false;
+  const parts=url.pathname.split("/").filter(Boolean);
+  return parts.length===2&&parts[0]==="textures"&&/\\.html$/i.test(parts[1]);
+ }catch{return false;}
+}

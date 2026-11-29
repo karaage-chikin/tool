@@ -9,6 +9,8 @@ on:
       - main
     paths:
       - "scripts/resource-pack-sync.mjs"
+      - "scripts/resource-pack-utils.mjs"
+      - "scripts/resource-pack-utils.test.mjs"
       - "scripts/resource-pack-additional-source.mjs"
       - "scripts/resource-pack-image-enrichment.mjs"
       - "scripts/resource-pack-detail-enrichment.mjs"

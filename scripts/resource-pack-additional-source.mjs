@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import { createHash } from "node:crypto";
 import { load } from "cheerio";
-import { category, isRestricted, normalizeSourceUrl, subtractCalendarYear, titleKey } from "./resource-pack-utils.mjs";
+import { category, isModBayTextureDetailPath, isRestricted, normalizeSourceUrl, parseRelativeUpdatedDate, subtractCalendarYear, titleKey } from "./resource-pack-utils.mjs";
 
 const file="resource-packs.json";
 const packs=JSON.parse(fs.readFileSync(file,"utf8"));
@@ -16,14 +16,15 @@ const maxPages=Math.max(1,Math.min(1000,Number(process.env.MAX_ADDITIONAL_PAGES)
 const staleLimit=Math.max(2,Math.min(20,Number(process.env.ADDITIONAL_STALE_PAGE_LIMIT)||12));
 const clean=s=>String(s||"").replace(/\s+/g," ").trim();
 function liveLog(type,provider,detail={}){const event={at:new Date().toISOString(),type,provider,...detail};console.log("[LIVE_SCAN] "+JSON.stringify(event));globalThis.__liveLogQueue=(globalThis.__liveLogQueue||Promise.resolve()).then(async()=>{const endpoint=process.env.RESOURCE_PACK_LIVE_LOG_URL,token=process.env.ACTIONS_ID_TOKEN;if(!endpoint||!token)return;try{await fetch(endpoint,{method:"POST",headers:{"Authorization":"Bearer "+token,"Content-Type":"application/json"},body:JSON.stringify(event),signal:AbortSignal.timeout(8000)});}catch(error){console.warn("Live log delivery failed:",error?.message||error);}});}
-const stats={"MCPEDL REST API":{scanned:0,added:0,duplicates:0,tooOld:0,noDate:0,notBedrock:0,errors:0},GitHub:{scanned:0,added:0,duplicates:0,tooOld:0,noDate:0,notBedrock:0,errors:0},ModBay:{scanned:0,added:0,duplicates:0,tooOld:0,noDate:0,notBedrock:0,errors:0},"Planet Minecraft":{scanned:0,added:0,duplicates:0,tooOld:0,noDate:0,notBedrock:0,errors:0},CurseForge:{scanned:0,added:0,duplicates:0,tooOld:0,noDate:0,notBedrock:0,errors:0}};
+const stats={"MCPEDL REST API":{scanned:0,added:0,duplicates:0,tooOld:0,noDate:0,notBedrock:0,errors:0,blocked:0},GitHub:{scanned:0,added:0,duplicates:0,tooOld:0,noDate:0,notBedrock:0,errors:0,blocked:0},ModBay:{scanned:0,added:0,duplicates:0,tooOld:0,noDate:0,notBedrock:0,errors:0,blocked:0},"Planet Minecraft":{scanned:0,added:0,duplicates:0,tooOld:0,noDate:0,notBedrock:0,errors:0,blocked:0},CurseForge:{scanned:0,added:0,duplicates:0,tooOld:0,noDate:0,notBedrock:0,errors:0,blocked:0}};
 const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 function parseDate(value){
  if(!value)return null;
  const d=new Date(value);
  return Number.isNaN(d.getTime())||d.getTime()>Date.now()+86400000?null:d;
 }
-function dateFromText(text){
+function dateFromText(text,allowBareRelative=false){
+ const relative=parseRelativeUpdatedDate(text,new Date(),allowBareRelative);if(relative)return relative;
  const patterns=[/\b(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+\d{1,2},?\s+\d{4}\b/i,/\b\d{1,2}\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*,?\s+\d{4}\b/i,/\b\d{4}-\d{2}-\d{2}\b/];
  for(const re of patterns){const m=String(text||"").match(re);if(m){const d=parseDate(m[0]);if(d)return d;}}
  return null;
@@ -146,7 +147,7 @@ function cardDateFromCard($,card){
   const x=$(el),d=parseDate(x.attr("datetime")||x.attr("data-date")||x.attr("data-published")||x.attr("content"));if(d)dates.push(d);
  });
  if(dates.length)return dates.sort((a,b)=>b-a)[0];
- return dateFromText(card.text());
+ return dateFromText(card.text(),true);
 }
 function cardTitle($,a){
  return clean(a.text()||a.attr("title")||a.find("img").attr("alt")||a.closest("article,li,.card,.resource,.project").find("h2,h3").first().text());
@@ -158,7 +159,6 @@ async function processListingCandidates(provider,candidates,base){
  for(const candidate of candidates){
   const listedDate=cardDateFromCard(candidate.$,candidate.card);
   if(listedDate&&listedDate<cutoff){stats[provider].tooOld++;continue;}
-  if(provider==="CurseForge"&&!listedDate){stats[provider].noDate++;continue;}
   const normalizedUrl=normalizeSourceUrl(candidate.href),key=titleKey(candidate.title);
   if(knownUrls.has(normalizedUrl)||knownTitles.has(key)||attemptedUrls.has(normalizedUrl)||attemptedTitles.has(key)||isRestricted(candidate.title,candidate.href)){
    stats[provider].duplicates++;continue;
@@ -214,55 +214,9 @@ async function processListingCandidates(provider,candidates,base){
  }
  return added;
 }
-async function fetchMcpedlRest(path){
- const primary="https://mcpedl.com/wp-json/wp/v2/"+path;
- try{return await fetchText(primary,"application/json");}
- catch(error){
-  if(!/HTTP 404/.test(String(error?.message||error)))throw error;
-  const [route,query=""]=path.split("?");
-  const fallback=new URL("https://mcpedl.com/");
-  fallback.searchParams.set("rest_route","/wp/v2/"+route);
-  for(const [key,value] of new URLSearchParams(query))fallback.searchParams.append(key,value);
-  liveLog("rest_fallback","MCPEDL REST API",{primary,fallback:fallback.href,reason:"wp-json route returned 404"});
-  return await fetchText(fallback.href,"application/json");
- }
-}
-async function scanMcpedlRest(){
- const st=stats["MCPEDL REST API"];let added=0;
- const catText=await fetchMcpedlRest("categories?slug=texture-packs");
- const cats=JSON.parse(catText);const categoryId=Array.isArray(cats)?Number(cats[0]?.id):0;
- if(!categoryId)throw new Error("MCPEDL Texture Packs category unavailable");
- for(let pageNo=1;pageNo<=Math.min(20,maxPages)&&added<maxNew;pageNo++){
-  const url="https://mcpedl.com/wp-json/wp/v2/posts?categories="+categoryId+"&per_page=100&page="+pageNo+"&orderby=date&order=desc&_embed=author,wp:featuredmedia";
-  let posts;try{posts=JSON.parse(await fetchMcpedlRest("posts?categories="+categoryId+"&per_page=100&page="+pageNo+"&orderby=date&order=desc&_embed=author,wp:featuredmedia"));}catch(error){if(String(error).includes("HTTP 400"))break;throw error;}
-  if(!Array.isArray(posts)||!posts.length)break;
-  let pageAdded=0;
-  for(const post of posts){
-   st.scanned++;
-   const link=String(post.link||"");let u;try{u=new URL(link);}catch{continue;}
-   if(u.hostname!=="mcpedl.com"||u.protocol!=="https:")continue;
-   const canonical=normalizeSourceUrl(link),title=clean(load(post.title?.rendered||"").text()).slice(0,160);
-   if(!canonical||!title||isRestricted(title,canonical)){continue;}
-   if(knownUrls.has(canonical)){st.duplicates++;continue;}
-   const date=parseDate(post.modified_gmt||post.date_gmt||post.modified||post.date);
-   if(!date){st.noDate++;continue;}if(date<cutoff){st.tooOld++;continue;}
-   const description=clean(load(post.excerpt?.rendered||post.content?.rendered||"").text()).slice(0,1200);
-   const author=clean(post._embedded?.author?.[0]?.name||"").slice(0,120);
-   const image=post._embedded?.["wp:featuredmedia"]?.[0]?.source_url||"";
-   const safe=safeImage(image,canonical);
-   const record=makeRecord("MCPEDL",canonical,title,author,description,date,safe);
-   const tk=titleKey(title);
-   if(knownTitles.has(tk)||knownIds.has(record.id)){st.duplicates++;continue;}
-   packs.push(record);knownUrls.add(canonical);knownTitles.add(tk);knownIds.add(record.id);st.added++;added++;pageAdded++;
-   if(added>=maxNew)break;
-  }
-  liveLog("listing_result","MCPEDL REST API",{page:pageNo,url,posts:posts.length,added:pageAdded,totalAdded:added});
-  if(posts.length<100)break;
-  await wait(250);
- }
- return added;
-}
-
+// MCPEDL's public WP REST route currently returns an HTML homepage instead of JSON.
+ // The HTML category collector in resource-pack-sync.mjs remains the supported source.
+ 
 async function scanGithubRepos(){
  const provider="GitHub",st=stats[provider];let added=0;
  const queryTerms=["bedrock resource pack","mcpe texture pack","minecraft bedrock texture pack","bedrock mcpack","minecraft bedrock resources","bedrock texture pack manifest","mcpe resource packs","minecraft bedrock pack format","bedrock resource pack manifest"];
@@ -341,14 +295,14 @@ async function scanHtmlSource(provider){
   let url,base,selector;
   if(provider==="ModBay"){base="https://modbay.org";url=pageNo===1?base+"/textures/":base+"/textures/page/"+pageNo+"/";selector='a[href*="/textures/"]';}
   else if(provider==="Planet Minecraft"){base="https://www.planetminecraft.com";url=pageNo===1?base+"/texture-packs/":base+"/texture-packs/?p="+(pageNo-1);selector='a[href*="/texture-pack/"]';}
-  else{base="https://www.curseforge.com";url=base+"/minecraft-bedrock/search?class=texture-packs&page="+pageNo+"&pageSize=50&sortBy=latest+update";selector='a[href*="/minecraft-bedrock/texture-packs/"]';}
+  else{base="https://www.curseforge.com";url=base+"/minecraft-bedrock/search?categories=texture-packs&page="+pageNo+"&pageSize=50&sortBy=latest+update";selector='a[href*="/minecraft-bedrock/texture-packs/"]';}
   liveLog("listing_scan",provider,{page:pageNo,url});
   const html=await fetchText(url),$=load(html),anchors=$(selector).toArray(),candidates=[],seen=new Set();
   for(const el of anchors){
    const a=$(el);let u;try{u=new URL(a.attr("href"),base);}catch{continue;}
    const parts=u.pathname.split("/").filter(Boolean);
    if(u.protocol!=="https:"||u.hostname!==new URL(base).hostname)continue;
-   if(provider==="ModBay"&&(parts.length<2||parts[0]!=="textures"||parts[1]==="page"||/^(tag|author|category)$/i.test(parts[1])))continue;
+   if(provider==="ModBay"&&!isModBayTextureDetailPath(u.href))continue;
    if(provider==="Planet Minecraft"&&(parts.length<2||parts[0]!=="texture-pack"))continue;
    if(provider==="CurseForge"&&(parts.length!==3||parts[0]!=="minecraft-bedrock"||parts[1]!=="texture-packs"))continue;
    u.search="";u.hash="";
@@ -363,7 +317,7 @@ async function scanHtmlSource(provider){
   liveLog("listing_result",provider,{page:pageNo,url,candidateLinks:candidates.length,added:pageAdded,totalAdded:added});
   if(candidates.length===0){console.warn(provider+" parser found no candidate links; stopping.");break;}
   stale=pageAdded===0?stale+1:0;
-  const providerStaleLimit=provider==="CurseForge"?5:staleLimit;
+  const providerStaleLimit=provider==="CurseForge"?Math.max(12,staleLimit):staleLimit;
   if(stale>=providerStaleLimit){console.log(provider+" stopped after "+stale+" pages without new verified Bedrock entries.");break;}
   await wait(450);
  }
@@ -376,13 +330,28 @@ function save(){fs.writeFileSync(file,JSON.stringify(packs,null,2)+"\n");}
   const started=Date.now();
   for(const [name,scan] of tasks){
    try{results[name]=await scan();save();}
-   catch(error){console.warn(name+" scan failed; keeping already collected records:",error?.message||error);stats[name].errors++;results[name]=0;save();}
+   catch(error){
+    const message=String(error?.message||error);
+    console.warn(name+" scan failed; keeping already collected records:",message);
+    if(/HTTP 403/.test(message)){
+     stats[name].blocked=(stats[name].blocked||0)+1;
+     stats[name].lastError=message.slice(0,240);
+     liveLog("source_blocked",name,{status:403,reason:"提供元が自動アクセスを拒否。回避せず巡回を停止"});
+    }else{
+     stats[name].errors=(stats[name].errors||0)+1;
+     stats[name].lastError=message.slice(0,240);
+    }
+    results[name]=0;save();
+   }
   }
   const entries=tasks.map(([name])=>stats[name]);
   workerStats[workerName]={scanned:entries.reduce((n,x)=>n+Number(x.scanned||0),0),added:entries.reduce((n,x)=>n+Number(x.added||0),0),errors:entries.reduce((n,x)=>n+Number(x.errors||0),0),durationMs:Date.now()-started,sources:tasks.map(([name])=>name)};
  }
+ stats["MCPEDL REST API"].unavailable=true;
+ stats["MCPEDL REST API"].reason="公開REST APIがJSONではなくHTMLを返すため停止。通常のカテゴリ一覧巡回は継続";
+ results["MCPEDL REST API"]=0;
  await Promise.all([
-  runWorker("Worker 1",[["MCPEDL REST API",scanMcpedlRest]]),
+  runWorker("Worker 1",[]),
   runWorker("Worker 2",[["GitHub",scanGithubRepos]]),
   runWorker("Worker 3",[["CurseForge",()=>scanHtmlSource("CurseForge")],["ModBay",()=>scanHtmlSource("ModBay")],["Planet Minecraft",()=>scanHtmlSource("Planet Minecraft")]])
  ]);

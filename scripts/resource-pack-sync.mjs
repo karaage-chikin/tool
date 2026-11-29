@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import { createHash } from "node:crypto";
 import { load } from "cheerio";
-import { category, isRestricted, normalizeSourceUrl, subtractCalendarYear, titleKey } from "./resource-pack-utils.mjs";
+import { category, isRestricted, normalizeSourceUrl, parseRelativeUpdatedDate, subtractCalendarYear, titleKey } from "./resource-pack-utils.mjs";
 // Collection is not capped at the 10,000-entry milestone; MAX_NEW_PACKS only limits work per run.
 const path="resource-packs.json";
 const packs=JSON.parse(fs.readFileSync(path,"utf8"));
