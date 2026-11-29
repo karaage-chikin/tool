@@ -11,16 +11,16 @@
       "scanned": 0,
       "added": 0,
       "errors": 0,
-      "durationMs": 1163,
+      "durationMs": 987,
       "sources": [
         "Faithful Official"
       ]
     },
     "Worker 3": {
-      "scanned": 98,
-      "added": 0,
+      "scanned": 105,
+      "added": 1,
       "errors": 0,
-      "durationMs": 43125,
+      "durationMs": 26661,
       "sources": [
         "CurseForge",
         "ModBay",
@@ -28,15 +28,15 @@
       ]
     }
   },
-  "addedFromAdditionalSource": 0,
-  "totalNewAdded": 0,
+  "addedFromAdditionalSource": 2,
+  "totalNewAdded": 2,
   "addedBySource": {
     "MCPEDL category listing": 0,
     "MCPEDL REST API": 0,
     "GitHub": 0,
     "Faithful Official": 0,
     "CurseForge": 0,
-    "ModBay": 0,
+    "ModBay": 2,
     "Planet Minecraft": 0
   },
   "sourceStats": {
@@ -73,10 +73,10 @@
       "reason": "収録候補がほぼないため自動収集対象から除外"
     },
     "ModBay": {
-      "scanned": 38,
-      "added": 0,
-      "duplicates": 104,
-      "tooOld": 24,
+      "scanned": 44,
+      "added": 1,
+      "duplicates": 111,
+      "tooOld": 26,
       "noDate": 0,
       "notBedrock": 0,
       "errors": 0,
@@ -94,9 +94,9 @@
       "lastError": "HTTP 403 at https://www.planetminecraft.com/texture-packs/"
     },
     "CurseForge": {
-      "scanned": 60,
+      "scanned": 61,
       "added": 0,
-      "duplicates": 117,
+      "duplicates": 119,
       "tooOld": 0,
       "noDate": 0,
       "notBedrock": 0,
@@ -114,7 +114,7 @@
       "blocked": 0
     }
   },
-  "total": 5141,
+  "total": 5142,
   "cutoff": "2025-11-29",
   "maxPages": 1000,
   "maxNew": 3000,

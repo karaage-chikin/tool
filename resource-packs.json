@@ -151503,5 +151503,31 @@
     "imagesAttemptedAt": "2026-11-29T17:11:53.762Z",
     "imagesAttemptedSourceUpdatedAt": "2026-11-29",
     "imagesFetchedAt": "2026-11-29"
+  },
+  {
+    "id": "modbay-8094-azureedge-private-exclusive-html-3f51d1acd94f",
+    "title": "🌊 AZUREEDGE PRIVATE EXCLUSIVE",
+    "author": "",
+    "category": "その他",
+    "description": "AZUREEDGE PRIVATE EXCLUSIVE is a 16x PvP texture pack for Minecraft Bedrock featuring vibrant cyan and blue visuals, custom PvP items, redesigned inventory UI, detailed armor, and beautiful sky",
+    "sourceUrl": "https://modbay.org/textures/8094-azureedge-private-exclusive.html",
+    "compatibility": "Bedrock Edition（対応バージョンは配布元で確認）",
+    "source": "ModBay",
+    "sourceType": "automatic",
+    "createdAt": "2026-11-29",
+    "sourceUpdatedAt": "2026-11-29",
+    "thumbnailUrl": "https://modbay.org/uploads/posts/2026-11/4435f8128a_azureedge-private-exclusive-cover.webp",
+    "galleryImages": [
+      "https://modbay.org/uploads/posts/2026-11/4435f8128a_azureedge-private-exclusive-cover.webp",
+      "https://modbay.org/templates/Modbay2/images/logo_s.png"
+    ],
+    "fullDescription": "",
+    "detailsFiltered": true,
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T18:21:51.782Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T18:21:52.933Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesFetchedAt": "2026-11-29"
   }
 ]
