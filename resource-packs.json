@@ -7810,7 +7810,7 @@
   {
     "id": "mcpedl-glowing-ores-pro",
     "title": "Glowing Ores Pro",
-    "author": "",
+    "author": "ZenXveda!\",\"feedback\",\"resolution\",\"light\"));",
     "category": "ブロック・建築",
     "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
     "sourceUrl": "https://mcpedl.com/glowing-ores-pro/",
@@ -7831,11 +7831,13 @@
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
     "imagesFetchedAt": "2026-11-27",
-    "fullDescription": "Version 1.1.10 - Cave Visibility & Engine Maintenance PBR Pipeline Stability: Performed routine integrity audits across all emissive texture maps (Overworld, Deepslate, Nether, and Ancient Debris) to guarantee seamless luminescence without visual artifacting or border seams. Universal Engine Synchronization: Retained full forward and backward compatibility from Minecraft Bedrock 1.16 through the newest 26.60+ updates, preventing any version mismatch warnings. Featherweight Architecture: Maintained an ultra-lean file size under 50 KB, delivering near-instant world loads, quick pack activation, and zero impact on FPS across mobile, console, and low-end PC devices. Survival & Achievement Friendly: 100% vanilla safe—does not disable Xbox Live Achievements or require any experimental gameplay toggles.",
+    "fullDescription": "Make your ores glow brightly so you can easily spot them in dark caves, created by ZenXveda!",
     "detailsFiltered": false,
-    "publishedAt": "2026-07-21 09:21:42Z",
-    "updatedAt": "2026-11-22 03:50:43Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-07-21",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T04:03:43.305Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-lower-fire",
