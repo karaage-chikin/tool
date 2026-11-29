@@ -10,15 +10,7 @@ function clearSavedAdminToken(){
  try{localStorage.removeItem(TOKEN_KEY);localStorage.removeItem(TOKEN_EXPIRY_KEY);}catch{}
  try{sessionStorage.removeItem(TOKEN_KEY);sessionStorage.removeItem(TOKEN_EXPIRY_KEY);}catch{}
 }
-function getSavedAdminToken(){
- try{
-  const value=sessionStorage.getItem(TOKEN_KEY)||"";
-  const expiry=Number(sessionStorage.getItem(TOKEN_EXPIRY_KEY)||0);
-  if(!/^[A-Za-z0-9_.-]{20,2048}$/.test(value)||(expiry&&expiry<=Date.now())){clearSavedAdminToken();return "";}
-  if(!expiry||expiry<=Date.now()){clearSavedAdminToken();return "";}
-  return value;
- }catch{return sessionStorage.getItem(TOKEN_KEY)||"";}
-}
+function getSavedAdminToken(){clearSavedAdminToken();return "";}
 
 let imageOffset = 0, packs = [], seedPacks = [], deletedPackIds = new Set(), galleryPollTimer = 0, activeCategory = "すべて", favoritesOnly = false, currentPage = 1, pageSize = 60, searchTimer = 0, suggestionActiveIndex = -1, modalReturnFocus = null, token = getSavedAdminToken(), currentModalId = null, currentGalleryImages = [], favoriteStorageAvailable = true, galleryPollEtag = "";
 const volatileFavorites = new Set();
@@ -233,7 +225,7 @@ async function api(path,options={}){
 const candidateCategories=BASE_CATEGORIES;
 
 async function loadTrash(){
- const box=$("trashList");if(!box||!token)return;
+ const box=$("trashList");if(!box)return;
  box.innerHTML='<div class="empty">削除履歴を読み込み中…</div>';
  try{const data=await api("/api/admin/trash"),items=data.items||[];
  box.innerHTML=items.length?items.map(x=>'<div class="admin-actions" style="align-items:center;justify-content:space-between;border-bottom:1px solid var(--border);padding:8px 0"><span>'+esc(x.title)+' <small>'+esc(formatDateJst(x.deleted_at))+'</small></span><button class="btn small" data-restore="'+esc(x.id)+'">復元</button></div>').join(""):'<p class="note">削除履歴はありません。</p>';
