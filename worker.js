@@ -58,17 +58,23 @@ async function readLimitedBytes(request) {
   return bytes;
 }
 function validPng(bytes) {
-  if (!(bytes instanceof Uint8Array) || bytes.length < 33 || bytes.length > MAX_IMAGE_BYTES) return false;
-  const signature = [137, 80, 78, 71, 13, 10, 26, 10];
-  if (!signature.every((v, i) => bytes[i] === v)) return false;
-  const view = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
-  const chunkLength = view.getUint32(8, false);
-  const isIHDR = bytes[12] === 73 && bytes[13] === 72 && bytes[14] === 68 && bytes[15] === 82;
-  const width = view.getUint32(16, false);
-  const height = view.getUint32(20, false);
-  return chunkLength === 13 && isIHDR && width > 0 && height > 0 &&
-    width <= 8192 && height <= 8192 && width * height <= 16_777_216 &&
-    bytes[24] === 8 && bytes[25] === 6;
+  if (!(bytes instanceof Uint8Array) || bytes.length < 57 || bytes.length > MAX_IMAGE_BYTES) return false;
+  const signature=[137,80,78,71,13,10,26,10];
+  if(!signature.every((v,i)=>bytes[i]===v))return false;
+  const view=new DataView(bytes.buffer,bytes.byteOffset,bytes.byteLength);
+  const crc32=(start,end)=>{let crc=0xffffffff;for(let i=start;i<end;i++){crc^=bytes[i];for(let bit=0;bit<8;bit++)crc=(crc>>>1)^((crc&1)?0xedb88320:0);}return (crc^0xffffffff)>>>0;};
+  let offset=8,seenIHDR=false,seenIDAT=false,seenIEND=false;
+  while(offset+12<=bytes.length){
+    const length=view.getUint32(offset,false);if(length>MAX_IMAGE_BYTES||offset+12+length>bytes.length)return false;
+    const type=String.fromCharCode(bytes[offset+4],bytes[offset+5],bytes[offset+6],bytes[offset+7]),dataStart=offset+8,crcAt=dataStart+length;
+    if(crc32(offset+4,crcAt)!==view.getUint32(crcAt,false))return false;
+    if(!seenIHDR){if(type!=="IHDR"||length!==13)return false;const width=view.getUint32(dataStart,false),height=view.getUint32(dataStart+4,false);if(!width||!height||width>8192||height>8192||width*height>16777216||bytes[dataStart+8]!==8||bytes[dataStart+9]!==6)return false;seenIHDR=true;}
+    else if(type==="IHDR")return false;
+    if(type==="IDAT")seenIDAT=true;
+    if(type==="IEND"){if(length!==0||!seenIDAT)return false;seenIEND=true;offset=crcAt+4;break;}
+    offset=crcAt+4;
+  }
+  return seenIHDR&&seenIDAT&&seenIEND&&offset===bytes.length;
 }
 async function rateLimit(env, request, route, limit, windowSeconds) {
   const ip = request.headers.get("CF-Connecting-IP") || "unknown";
@@ -80,7 +86,11 @@ async function rateLimit(env, request, route, limit, windowSeconds) {
     "INSERT INTO api_rate_limits (key_hash, window_start, count) VALUES (?, ?, 1) " +
     "ON CONFLICT(key_hash, window_start) DO UPDATE SET count = count + 1 RETURNING count"
   ).bind(keyHash, windowStart).first();
-  return { allowed: Number(row?.count || 0) <= limit, retryAfter: windowSeconds - (now - windowStart) };
+  const current=Number(row?.count||0);
+  const previous=await env.DB.prepare("SELECT count FROM api_rate_limits WHERE key_hash=? AND window_start=?").bind(keyHash,windowStart-windowSeconds).first();
+  const elapsed=(now-windowStart)/windowSeconds;
+  const weighted=current+Number(previous?.count||0)*(1-elapsed);
+  return { allowed: weighted <= limit, retryAfter: Math.max(1,Math.ceil(windowSeconds-(now-windowStart))) };
 }
 async function cleanup(env) {
   const now = Math.floor(Date.now() / 1000);
