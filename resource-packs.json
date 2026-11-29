@@ -7028,7 +7028,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-23",
-    "sourceUpdatedAt": "2026-11-23",
+    "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2150/989/glowing-armors-thumbnail-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2150/989/glowing-armors-thumbnail-png.png",
@@ -151379,5 +151379,20 @@
     "imagesAttemptedAt": "2026-11-29T14:48:22.648Z",
     "imagesAttemptedSourceUpdatedAt": "2026-11-29",
     "imagesFetchedAt": "2026-11-29"
+  },
+  {
+    "id": "mcpedl-interfaces-reimagined-0374971a02eb",
+    "title": "Interfaces Reimagined",
+    "author": "",
+    "category": "その他",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/interfaces-reimagined/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-11-29",
+    "sourceUpdatedAt": "2026-11-29",
+    "thumbnailUrl": "",
+    "galleryImages": []
   }
 ]
