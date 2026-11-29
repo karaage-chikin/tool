@@ -136,8 +136,12 @@ async function expansionPanel(){
  const lastRunText=last?"前回の巡回："+durationLabel(last.durationMs)+" ／ 新規追加 "+Number(last.added||0).toLocaleString("ja-JP")+"件 ／ "+Number(last.finalCount||last.currentCount||0).toLocaleString("ja-JP")+"件":"前回の巡回結果：まだありません";
  const etaDateText=etaDate&&!Number.isNaN(etaDate.getTime())?"予測到達日時："+formatDate(etaDate.getTime()):"";
  const sourceStats=last?.sourceStats&&typeof last.sourceStats==="object"?last.sourceStats:{};
- const sourceRows=Object.entries(sourceStats).map(([name,x])=>'<tr><td>'+esc(name)+'</td><td>'+esc(Number(x.added||0))+'</td><td>'+esc(Number(x.updated||0))+'</td><td>'+esc(Number(x.scanned||0))+'</td><td>'+esc(Number(x.duplicates||0))+'</td><td>'+esc(Number(x.tooOld||0))+'</td><td>'+esc(Number(x.noDate||0))+'</td><td>'+esc(Number(x.notBedrock||0))+'</td><td>'+esc(Number(x.errors||0))+'</td></tr>').join("");
- const sourceTable=sourceRows?'<h3>前回の収集元別結果</h3><table><thead><tr><th>収集元</th><th>追加</th><th>更新</th><th>調査</th><th>重複</th><th>1年以上前</th><th>日付不明</th><th>Bedrock確認不可</th><th>エラー</th></tr></thead><tbody>'+sourceRows+'</tbody></table>':"";
+ const sourceRows=Object.entries(sourceStats).map(([name,x])=>{
+  const status=x.unavailable?"未対応":Number(x.blocked||0)>0?"アクセス拒否（403）":Number(x.errors||0)>0?"要確認（エラー）":"稼働";
+  const detail=x.reason||x.lastError||"";
+  return '<tr><td>'+esc(name)+(detail?'<br><span class="muted">'+esc(detail)+'</span>':"")+'</td><td>'+esc(Number(x.added||0))+'</td><td>'+esc(Number(x.updated||0))+'</td><td>'+esc(Number(x.scanned||0))+'</td><td>'+esc(Number(x.duplicates||0))+'</td><td>'+esc(Number(x.tooOld||0))+'</td><td>'+esc(Number(x.noDate||0))+'</td><td>'+esc(Number(x.notBedrock||0))+'</td><td>'+esc(Number(x.errors||0))+'</td><td>'+esc(status)+'</td></tr>';
+ }).join("");
+ const sourceTable=sourceRows?'<h3>前回の収集元別結果</h3><table><thead><tr><th>収集元</th><th>追加</th><th>更新</th><th>調査</th><th>重複</th><th>1年以上前</th><th>日付不明</th><th>Bedrock確認不可</th><th>エラー</th><th>状態</th></tr></thead><tbody>'+sourceRows+'</tbody></table>':"";
 
  let workerFiles={};
  try{
