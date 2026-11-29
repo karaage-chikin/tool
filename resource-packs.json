@@ -385,11 +385,11 @@
       "https://cdn.mcpedl.com/web/content/logo.png",
       "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
       "https://media.forgecdn.net/attachments/1308/602/mcpedl.png",
-      "https://r2.mcpedl.com/submissions/129006/100/file00000000d80061f6843ff3d8328177d8conversationid67f9aeb3ee4c800c855f80c9f2da6daemessageid365a926ca9a441ffadf3c5f8302bed02_1-520x245.png",
+      "https://media.forgecdn.net/attachments/2254/432/1001360000-jpg.jpg",
       "https://r2.mcpedl.com/users/5981278/37960059fca1c33d05518f37b0c3b65b.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-28",
+    "imagesFetchedAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
     "fullDescription": "A texture packs for XpGames backrooms addon.",
     "detailsFiltered": false,
@@ -397,7 +397,9 @@
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T02:29:33.631Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T02:29:36.576Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "seed-017",
