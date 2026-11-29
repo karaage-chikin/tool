@@ -151234,6 +151234,13 @@
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "This pack adds Clicking Sounds in the game.",
+    "detailsFiltered": false,
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T13:43:08.046Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   }
 ]
