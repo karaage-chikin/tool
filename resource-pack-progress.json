@@ -1,41 +1,16 @@
 {
   "schema": 2,
-  "updatedAt": "2026-11-29T03:18:39.062Z",
-  "status": "completed",
-  "runStartedAt": "2026-11-29T03:17:56.156Z",
-  "runFinishedAt": "2026-11-29T03:18:39.062Z",
-  "baselineCount": 4651,
+  "updatedAt": "2026-11-29T03:18:55.489Z",
+  "status": "running",
+  "runStartedAt": "2026-11-29T03:18:55.489Z",
+  "runFinishedAt": null,
+  "baselineCount": 4658,
   "currentCount": 4658,
-  "stage": "今回の巡回サイクル終了",
+  "stage": "収集ジョブを開始",
   "stageHistory": [
     {
-      "at": "2026-11-29T03:17:56.156Z",
+      "at": "2026-11-29T03:18:55.489Z",
       "stage": "収集ジョブを開始",
-      "count": 4651
-    },
-    {
-      "at": "2026-11-29T03:18:06.359Z",
-      "stage": "MCPEDL収集完了・追加サイト収集中",
-      "count": 4651
-    },
-    {
-      "at": "2026-11-29T03:18:29.979Z",
-      "stage": "追加サイト収集完了・説明情報取得中",
-      "count": 4658
-    },
-    {
-      "at": "2026-11-29T03:18:33.783Z",
-      "stage": "説明・メタデータ取得完了・画像情報取得中",
-      "count": 4658
-    },
-    {
-      "at": "2026-11-29T03:18:36.690Z",
-      "stage": "画像情報取得完了・図鑑更新中",
-      "count": 4658
-    },
-    {
-      "at": "2026-11-29T03:18:39.062Z",
-      "stage": "今回の巡回サイクル終了",
       "count": 4658
     }
   ],
@@ -986,160 +961,5 @@
         }
       ]
     }
-  ],
-  "sourceStats": {
-    "MCPEDL category listing": {
-      "scanned": 177,
-      "added": 0,
-      "updated": 0,
-      "removed": 0
-    },
-    "MCPEDL REST API": {
-      "scanned": 0,
-      "added": 0,
-      "duplicates": 0,
-      "tooOld": 0,
-      "noDate": 0,
-      "notBedrock": 0,
-      "errors": 1
-    },
-    "GitHub": {
-      "scanned": 31,
-      "added": 7,
-      "duplicates": 4,
-      "tooOld": 0,
-      "noDate": 0,
-      "notBedrock": 0,
-      "errors": 20
-    },
-    "ModBay": {
-      "scanned": 66,
-      "added": 0,
-      "duplicates": 786,
-      "tooOld": 24,
-      "noDate": 62,
-      "notBedrock": 0,
-      "errors": 0
-    },
-    "Planet Minecraft": {
-      "scanned": 0,
-      "added": 0,
-      "duplicates": 0,
-      "tooOld": 0,
-      "noDate": 0,
-      "notBedrock": 0,
-      "errors": 1
-    },
-    "CurseForge": {
-      "scanned": 0,
-      "added": 0,
-      "duplicates": 23,
-      "tooOld": 0,
-      "noDate": 227,
-      "notBedrock": 0,
-      "errors": 0
-    }
-  },
-  "lastRun": {
-    "startedAt": "2026-11-29T03:17:56.156Z",
-    "finishedAt": "2026-11-29T03:18:39.062Z",
-    "durationMs": 42942,
-    "baselineCount": 4651,
-    "finalCount": 4658,
-    "added": 7,
-    "failed": false,
-    "addedBySource": {
-      "MCPEDL category listing": 0,
-      "MCPEDL REST API": 0,
-      "CurseForge": 0,
-      "ModBay": 0,
-      "Planet Minecraft": 0,
-      "GitHub": 7
-    },
-    "sourceStats": {
-      "MCPEDL category listing": {
-        "scanned": 177,
-        "added": 0,
-        "updated": 0,
-        "removed": 0
-      },
-      "MCPEDL REST API": {
-        "scanned": 0,
-        "added": 0,
-        "duplicates": 0,
-        "tooOld": 0,
-        "noDate": 0,
-        "notBedrock": 0,
-        "errors": 1
-      },
-      "GitHub": {
-        "scanned": 31,
-        "added": 7,
-        "duplicates": 4,
-        "tooOld": 0,
-        "noDate": 0,
-        "notBedrock": 0,
-        "errors": 20
-      },
-      "ModBay": {
-        "scanned": 66,
-        "added": 0,
-        "duplicates": 786,
-        "tooOld": 24,
-        "noDate": 62,
-        "notBedrock": 0,
-        "errors": 0
-      },
-      "Planet Minecraft": {
-        "scanned": 0,
-        "added": 0,
-        "duplicates": 0,
-        "tooOld": 0,
-        "noDate": 0,
-        "notBedrock": 0,
-        "errors": 1
-      },
-      "CurseForge": {
-        "scanned": 0,
-        "added": 0,
-        "duplicates": 23,
-        "tooOld": 0,
-        "noDate": 227,
-        "notBedrock": 0,
-        "errors": 0
-      }
-    },
-    "stageHistory": [
-      {
-        "at": "2026-11-29T03:17:56.156Z",
-        "stage": "収集ジョブを開始",
-        "count": 4651
-      },
-      {
-        "at": "2026-11-29T03:18:06.359Z",
-        "stage": "MCPEDL収集完了・追加サイト収集中",
-        "count": 4651
-      },
-      {
-        "at": "2026-11-29T03:18:29.979Z",
-        "stage": "追加サイト収集完了・説明情報取得中",
-        "count": 4658
-      },
-      {
-        "at": "2026-11-29T03:18:33.783Z",
-        "stage": "説明・メタデータ取得完了・画像情報取得中",
-        "count": 4658
-      },
-      {
-        "at": "2026-11-29T03:18:36.690Z",
-        "stage": "画像情報取得完了・図鑑更新中",
-        "count": 4658
-      },
-      {
-        "at": "2026-11-29T03:18:39.062Z",
-        "stage": "今回の巡回サイクル終了",
-        "count": 4658
-      }
-    ]
-  }
+  ]
 }
