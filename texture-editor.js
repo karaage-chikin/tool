@@ -1,5 +1,5 @@
 (()=>{'use strict';
-const $=(s,r=document)=>r.querySelector(s),$=(s,r=document)=>[...r.querySelectorAll(s)];
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 /* Keep navigation responsive even if a later editor feature fails to initialize. */
 document.addEventListener('click',e=>{
  const tab=e.target.closest('[data-page]');
