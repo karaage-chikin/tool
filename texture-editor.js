@@ -65,19 +65,93 @@ $('#preview3d').addEventListener('pointermove',e=>{if(e.buttons){rotation+=e.mov
 function projectData(){return{format:'bedrock-texture-studio',version:1,name:$('#textureName').value,category:$('#textureCategory').value,path:$('#texturePath').value,size:canvas.width,layers:layers.map(l=>({name:l.name,visible:l.visible,opacity:l.opacity,png:l.canvas.toDataURL('image/png')}))}}
 $('#saveProject').onclick=()=>downloadBlob(new Blob([JSON.stringify(projectData())],{type:'application/json'}),($('#textureName').value||'texture-project')+'.textureproject.json');
 $('#loadProject').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const j=JSON.parse(await f.text());if(j.format!=='bedrock-texture-studio'||!Array.isArray(j.layers))throw Error('対応していないプロジェクトです');canvas.width=canvas.height=+j.size||32;$('#canvasSize').value=canvas.width;$('#textureName').value=j.name||'my_texture';$('#textureCategory').value=j.category||'ブロック';$('#texturePath').value=j.path||'textures/blocks/my_texture.png';layers=[];for(const a of j.layers){const l=makeLayer(a.name,canvas.width,canvas.height),im=new Image();await new Promise((ok,no)=>{im.onload=ok;im.onerror=no;im.src=a.png});l.canvas.getContext('2d').drawImage(im,0,0);l.visible=a.visible!==false;l.opacity=a.opacity??1;layers.push(l)}active=0;renderLayers();composite();$('#editorStatus').textContent='プロジェクトを読み込みました'}catch(err){$('#editorStatus').textContent='読み込み失敗：'+err.message}};
-const uiEditor=$('#uiJsonEditor');
+const uiEditor=$('#uiJsonEditor'),uiStatus=$('#uiJsonStatus');
+let uiNodes=[],uiSelected=-1,uiDrag=null,uiAssets=[];
+const uiStage=$('#uiStage');
+function uiDefaultNodes(){return[
+ {name:'hud_panel',type:'panel',x:24,y:24,w:672,h:432,text:'',texture:''},
+ {name:'title_label',type:'label',x:250,y:90,w:220,h:42,text:'カスタムUI',texture:''},
+ {name:'action_button',type:'button',x:270,y:170,w:180,h:52,text:'ボタン',texture:''}
+]}
+function uiSelect(i){uiSelected=i;uiRender();uiFillProps()}
+function uiRender(){
+ if(!uiStage)return;uiStage.innerHTML='';
+ uiNodes.forEach((n,i)=>{const el=document.createElement('div');el.className='ui-node'+(i===uiSelected?' selected':'');el.dataset.index=String(i);el.dataset.type=n.type;el.style.left=(n.x/720*100)+'%';el.style.top=(n.y/480*100)+'%';el.style.width=(n.w/720*100)+'%';el.style.height=(n.h/480*100)+'%';el.textContent=n.type==='image'?(n.texture.split('/').pop()||'画像'):n.type==='panel'?(n.text||'パネル'):n.text||n.name;uiStage.append(el)});
+}
+function uiFillProps(){
+ const n=uiNodes[uiSelected],ids=['uiNodeName','uiNodeType','uiNodeX','uiNodeY','uiNodeW','uiNodeH','uiNodeText','uiNodeTexture'];
+ ids.forEach(id=>{const el=$('#'+id);if(el)el.disabled=!n});
+ if(!n){$('#uiNodeStatus').textContent='パーツを選択してください。';return}
+ $('#uiNodeName').value=n.name;$('#uiNodeType').value=n.type;$('#uiNodeX').value=n.x;$('#uiNodeY').value=n.y;$('#uiNodeW').value=n.w;$('#uiNodeH').value=n.h;$('#uiNodeText').value=n.text||'';$('#uiNodeTexture').value=n.texture||'';
+ $('#uiNodeStatus').textContent='選択中：'+n.name+'（'+n.type+'）';
+}
+function uiAdd(type){
+ const n={name:type+'_'+(uiNodes.length+1),type,x:250+uiNodes.length*12,y:130+uiNodes.length*12,w:type==='panel'?240:160,h:type==='label'?36:52,text:type==='label'?'テキスト':type==='button'?'ボタン':'',texture:''};
+ uiNodes.push(n);uiSelect(uiNodes.length-1);
+}
+function uiClamp(n){n.x=Math.max(0,Math.min(720-n.w,Math.round(+n.x||0)));n.y=Math.max(0,Math.min(480-n.h,Math.round(+n.y||0)));n.w=Math.max(1,Math.min(720,Math.round(+n.w||1)));n.h=Math.max(1,Math.min(480,Math.round(+n.h||1)));n.x=Math.min(n.x,720-n.w);n.y=Math.min(n.y,480-n.h)}
+function uiMakeJson(){
+ const ns=($('#uiNamespace').value.trim()||'custom').replace(/[^a-z0-9_]/gi,'_');
+ const controls=uiNodes.map((n,i)=>{const name=(n.name||('element_'+i)).replace(/[^a-z0-9_]/gi,'_');const c={type:n.type,size:[n.w,n.h],offset:[n.x,n.y],anchor_from:'top_left',anchor_to:'top_left'};if(n.type==='label'||n.type==='button')c.text=n.text||'';if(n.type==='image'&&n.texture)c.texture=n.texture;return{[name]:c}});
+ return{namespace:ns,custom_layout:{type:'panel',size:['100%','100%'],controls}};
+}
+function uiSyncJson(){uiEditor.value=JSON.stringify(uiMakeJson(),null,2);uiStatus.textContent='ビジュアル配置をJSONへ反映しました。保存先・画像パスを確認してください。'}
+function uiParseVisual(value){
+ if(!value||typeof value!=='object'||Array.isArray(value))throw Error('JSONの最上位はオブジェクトにしてください');
+ const ns=typeof value.namespace==='string'?value.namespace:'custom';$('#uiNamespace').value=ns;
+ let root=null;
+ for(const [key,val] of Object.entries(value)){if(key==='namespace'||!val||typeof val!=='object'||Array.isArray(val))continue;if(Array.isArray(val.controls)){root=val;break}}
+ if(!root)throw Error('controls配列を持つUI定義が見つかりません。高度な定義はJSON欄で編集してください。');
+ const list=[];
+ for(const item of root.controls){if(!item||typeof item!=='object'||Array.isArray(item))continue;const entry=Object.entries(item)[0];if(!entry)continue;const [name,raw]=entry;if(!raw||typeof raw!=='object'||Array.isArray(raw))continue;
+ const type=String(raw.type||'panel').split('@')[0];if(!['panel','label','image','button'].includes(type))continue;
+ const off=Array.isArray(raw.offset)?raw.offset:[20,20],size=Array.isArray(raw.size)?raw.size:[140,44];
+ const num=(v,d)=>typeof v==='number'&&Number.isFinite(v)?v:d;
+ const n={name,type,x:num(off[0],20),y:num(off[1],20),w:num(size[0],140),h:num(size[1],44),text:typeof raw.text==='string'?raw.text:'',texture:typeof raw.texture==='string'?raw.texture:''};uiClamp(n);list.push(n);
+ }
+ if(!list.length)throw Error('ビジュアル編集に変換できる panel・label・image・button がありません。元のJSONはJSON欄に残ります。');
+ uiNodes=list;uiSelected=0;uiRender();uiFillProps();uiStatus.textContent=list.length+'個の基本パーツを読み込みました。高度なbindings等はビジュアル変換時に保持されないため、元JSONを別途保存してください。';
+}
+function uiValidate(){
+ try{
+ const value=JSON.parse(uiEditor.value);if(!value||typeof value!=='object'||Array.isArray(value))throw Error('最上位はオブジェクトにしてください');
+ const warnings=[];if(typeof value.namespace!=='string'||!value.namespace.trim())warnings.push('namespaceがありません');
+ let controlCount=0;
+ for(const [key,val] of Object.entries(value)){if(key==='namespace')continue;if(!val||typeof val!=='object'||Array.isArray(val)){warnings.push(key+' はオブジェクトではありません');continue}
+ if(val.controls!==undefined){if(!Array.isArray(val.controls))warnings.push(key+'.controls は配列ではありません');else{controlCount+=val.controls.length;val.controls.forEach((item,i)=>{if(!item||typeof item!=='object'||Array.isArray(item))warnings.push(key+'.controls['+i+'] はオブジェクトではありません')})}}
+ if(val.type!==undefined&&!['panel','stack_panel','collection_panel','grid','label','image','input_panel','button','toggle','dropdown','slider','slider_box','edit_box','scroll_view','scrollbar_track','scrollbar_box','factory','screen','custom','selection_wheel'].includes(val.type))warnings.push(key+' のtype「'+val.type+'」は既知の基本型リスト外です');
+ }
+ const p=$('#uiJsonPath').value.trim();if(!/^ui\/[a-z0-9_/-]+\.json$/i.test(p))warnings.push('保存先は ui/ 以下の .json パスにしてください');
+ uiStatus.textContent='JSON構文OK。トップレベル定義 '+Math.max(0,Object.keys(value).length-1)+'件／直下controls '+controlCount+'件。'+(warnings.length?'確認事項：'+warnings.join(' / '):'基本構造チェックOK。')+' 実機互換性はMinecraftでの確認が必要です。';
+ return warnings.length===0;
+ }catch(err){uiStatus.textContent='検証エラー：'+err.message;return false}
+}
 if(uiEditor){
- const uiStatus=$('#uiJsonStatus');
- $('#uiJsonFile').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{uiEditor.value=await f.text();$('#uiJsonPath').value='ui/'+f.name.replace(/[^a-z0-9_.-]/gi,'_');uiStatus.textContent='JSONを読み込みました。保存先を確認して「JSONを検証」してください。'}catch(err){uiStatus.textContent='読み込み失敗：'+err.message}};
- $('#validateUiJson').onclick=()=>{try{const value=JSON.parse(uiEditor.value);if(!value||typeof value!=='object'||Array.isArray(value))throw Error('JSONの最上位はオブジェクトにしてください');uiStatus.textContent='JSON構文OK。最上位キー数：'+Object.keys(value).length+'。ゲーム内でのUI互換性は別途確認が必要です。'}catch(err){uiStatus.textContent='JSONエラー：'+err.message}};
- $('#downloadUiJson').onclick=()=>{try{JSON.parse(uiEditor.value);const p=$('#uiJsonPath').value.trim();if(!/^ui\/[a-z0-9_/-]+\.json$/i.test(p))throw Error('保存先は ui/ 以下の .json パスにしてください');downloadBlob(new Blob([uiEditor.value],{type:'application/json'}),p.split('/').pop())}catch(err){uiStatus.textContent='保存できません：'+err.message}};
+ $('#uiAddPanel').onclick=()=>uiAdd('panel');$('#uiAddLabel').onclick=()=>uiAdd('label');$('#uiAddImage').onclick=()=>uiAdd('image');$('#uiAddButton').onclick=()=>uiAdd('button');
+ $('#uiDeleteNode').onclick=()=>{if(uiSelected<0)return;uiNodes.splice(uiSelected,1);uiSelected=Math.min(uiSelected,uiNodes.length-1);uiRender();uiFillProps()};
+ uiStage.addEventListener('pointerdown',e=>{const el=e.target.closest('.ui-node');if(!el){uiSelect(-1);return}const i=+el.dataset.index;uiSelect(i);const r=uiStage.getBoundingClientRect(),n=uiNodes[i];uiDrag={i,startX:e.clientX,startY:e.clientY,x:n.x,y:n.y,scaleX:720/r.width,scaleY:480/r.height};uiStage.setPointerCapture(e.pointerId);e.preventDefault()});
+ uiStage.addEventListener('pointermove',e=>{if(!uiDrag)return;const n=uiNodes[uiDrag.i];n.x=uiDrag.x+(e.clientX-uiDrag.startX)*uiDrag.scaleX;n.y=uiDrag.y+(e.clientY-uiDrag.startY)*uiDrag.scaleY;uiClamp(n);uiRender();uiFillProps()});
+ const endDrag=()=>{uiDrag=null};uiStage.addEventListener('pointerup',endDrag);uiStage.addEventListener('pointercancel',endDrag);
+ const bindProp=(id,key,convert)=>$('#'+id).addEventListener('input',e=>{const n=uiNodes[uiSelected];if(!n)return;n[key]=convert?convert(e.target.value):e.target.value;if(['x','y','w','h'].includes(key))uiClamp(n);uiRender()});
+ bindProp('uiNodeName','name');bindProp('uiNodeType','type');bindProp('uiNodeX','x',Number);bindProp('uiNodeY','y',Number);bindProp('uiNodeW','w',Number);bindProp('uiNodeH','h',Number);bindProp('uiNodeText','text');bindProp('uiNodeTexture','texture');
+ $('#uiGenerateJson').onclick=uiSyncJson;
+ $('#uiLoadJsonVisual').onclick=()=>{try{uiParseVisual(JSON.parse(uiEditor.value))}catch(err){uiStatus.textContent='配置読み込み失敗：'+err.message}};
+ $('#uiJsonFile').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{uiEditor.value=await f.text();$('#uiJsonPath').value='ui/'+f.name.replace(/[^a-z0-9_.-]/gi,'_');uiStatus.textContent='JSONを読み込みました。必要なら「JSONから配置を読み込む」を押してください。'}catch(err){uiStatus.textContent='読み込み失敗：'+err.message}};
+ $('#validateUiJson').onclick=uiValidate;
+ $('#downloadUiJson').onclick=()=>{if(!uiValidate())return;const p=$('#uiJsonPath').value.trim();downloadBlob(new Blob([uiEditor.value],{type:'application/json'}),p.split('/').pop())};
  $('#clearUiJson').onclick=()=>{uiEditor.value='';uiStatus.textContent='UI JSONをクリアしました。'};
+ $('#uiAssetFiles').onchange=async e=>{for(const file of [...e.target.files]){if(file.type!=='image/png')continue;const dataUrl=await new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=no;r.readAsDataURL(file)});const safe=file.name.replace(/[^a-z0-9_.-]/gi,'_');uiAssets.push({name:safe,path:'textures/ui/'+safe,dataUrl})}uiRenderAssets();e.target.value=''};
+ function uiRenderAssets(){const root=$('#uiAssetList');root.innerHTML='';uiAssets.forEach((a,i)=>{const row=document.createElement('div');row.className='ui-asset-row';const label=document.createElement('span');label.textContent=a.path;const del=document.createElement('button');del.className='secondary';del.textContent='削除';del.onclick=()=>{uiAssets.splice(i,1);uiRenderAssets()};row.append(label,del);root.append(row)})}
+ function uiAssetBytes(data){const raw=atob(data.split(',')[1]);const bytes=new Uint8Array(raw.length);for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i);return bytes}
+ function appendUiAssets(files){const seen=new Set(files.map(f=>f.name));for(const a of uiAssets){if(!/^textures\/ui\/[a-z0-9_.-]+\.png$/i.test(a.path))throw Error('UI画像の保存先が不正です：'+a.path);if(seen.has(a.path))throw Error('同じ保存先のファイルが重複しています：'+a.path);seen.add(a.path);files.push({name:a.path,data:uiAssetBytes(a.dataUrl)})}}
+ window.__resourceUiAppendAssets=appendUiAssets;
+ uiNodes=uiDefaultNodes();uiSelected=0;uiRender();uiFillProps();uiRenderAssets();
 }
 function crc32(bytes){let c=~0;for(const b of bytes){c^=b;for(let k=0;k<8;k++)c=(c>>>1)^((c&1)?0xedb88320:0)}return(~c)>>>0}
 function zipStore(files){const enc=new TextEncoder(),locals=[],centrals=[];let offset=0;for(const f of files){const name=enc.encode(f.name),data=f.data instanceof Uint8Array?f.data:new Uint8Array(f.data),crc=crc32(data),h=new Uint8Array(30+name.length),v=new DataView(h.buffer);v.setUint32(0,0x04034b50,true);v.setUint16(4,20,true);v.setUint32(14,crc,true);v.setUint32(18,data.length,true);v.setUint32(22,data.length,true);v.setUint16(26,name.length,true);h.set(name,30);locals.push(h,data);const ch=new Uint8Array(46+name.length),d=new DataView(ch.buffer);d.setUint32(0,0x02014b50,true);d.setUint16(4,20,true);d.setUint16(6,20,true);d.setUint32(16,crc,true);d.setUint32(20,data.length,true);d.setUint32(24,data.length,true);d.setUint16(28,name.length,true);d.setUint32(42,offset,true);ch.set(name,46);centrals.push(ch);offset+=h.length+data.length}const centralSize=centrals.reduce((n,a)=>n+a.length,0),end=new Uint8Array(22),dv=new DataView(end.buffer);dv.setUint32(0,0x06054b50,true);dv.setUint16(8,files.length,true);dv.setUint16(10,files.length,true);dv.setUint32(12,centralSize,true);dv.setUint32(16,offset,true);return new Blob([...locals,...centrals,end],{type:'application/zip'})}
 function uuid(){return'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,c=>{const r=Math.random()*16|0;return(c==='x'?r:(r&3|8)).toString(16)})}
-$('#exportPack').onclick=async()=>{try{const name=$('#packName').value.trim()||'My Texture Pack',path=$('#texturePath').value.trim()||'textures/blocks/my_texture.png';if(!/^textures\/[a-z0-9_/-]+\.png$/i.test(path))throw Error('保存先は textures/ 以下のPNGパスにしてください');const png=new Uint8Array(await(await pngBlob()).arrayBuffer()),manifest={format_version:2,header:{name,description:$('#packDescription').value||'Created with Resource Pack Studio',uuid:uuid(),version:[1,0,0],min_engine_version:[1,20,0]},modules:[{type:'resources',uuid:uuid(),version:[1,0,0]}]};const files=[{name:'manifest.json',data:new TextEncoder().encode(JSON.stringify(manifest,null,2))},{name:'pack_icon.png',data:png},{name:path,data:png}];const uiPath=$('#uiJsonPath')?.value.trim()||'ui/custom_screen.json',uiText=$('#uiJsonEditor')?.value.trim()||'';if(uiText){if(!/^ui\/[a-z0-9_/-]+\.json$/i.test(uiPath))throw Error('UI JSONの保存先は ui/ 以下の .json パスにしてください');JSON.parse(uiText);files.push({name:uiPath,data:new TextEncoder().encode(uiText)})}downloadBlob(zipStore(files),name.replace(/[\\/:*?"<>|]/g,'_')+'.mcpack');$('#exportStatus').textContent='mcpackを作成しました。Bedrockで開いてインポートしてください。'}catch(e){$('#exportStatus').textContent='書き出し失敗：'+e.message}};
-$('#exportZip').onclick=async()=>{try{const name=($('#packName').value.trim()||'My Texture Pack'),path=$('#texturePath').value.trim()||'textures/blocks/my_texture.png';if(!/^textures\/[a-z0-9_/-]+\.png$/i.test(path))throw Error('保存先は textures/ 以下のPNGパスにしてください');const png=new Uint8Array(await(await pngBlob()).arrayBuffer()),manifest={format_version:2,header:{name,description:$('#packDescription').value||'Created with Resource Pack Studio',uuid:uuid(),version:[1,0,0],min_engine_version:[1,20,0]},modules:[{type:'resources',uuid:uuid(),version:[1,0,0]}]};const files=[{name:'manifest.json',data:new TextEncoder().encode(JSON.stringify(manifest,null,2))},{name:'pack_icon.png',data:png},{name:path,data:png}];const uiPath=$('#uiJsonPath')?.value.trim()||'ui/custom_screen.json',uiText=$('#uiJsonEditor')?.value.trim()||'';if(uiText){if(!/^ui\/[a-z0-9_/-]+\.json$/i.test(uiPath))throw Error('UI JSONの保存先は ui/ 以下の .json パスにしてください');JSON.parse(uiText);files.push({name:uiPath,data:new TextEncoder().encode(uiText)})}downloadBlob(zipStore(files),name.replace(/[\\/:*?"<>|]/g,'_')+'.zip');$('#exportStatus').textContent='ZIPを作成しました。'}catch(e){$('#exportStatus').textContent='書き出し失敗：'+e.message}};
+$('#exportPack').onclick=async()=>{try{const name=$('#packName').value.trim()||'My Texture Pack',path=$('#texturePath').value.trim()||'textures/blocks/my_texture.png';if(!/^textures\/[a-z0-9_/-]+\.png$/i.test(path))throw Error('保存先は textures/ 以下のPNGパスにしてください');const png=new Uint8Array(await(await pngBlob()).arrayBuffer()),manifest={format_version:2,header:{name,description:$('#packDescription').value||'Created with Resource Pack Studio',uuid:uuid(),version:[1,0,0],min_engine_version:[1,20,0]},modules:[{type:'resources',uuid:uuid(),version:[1,0,0]}]};const files=[{name:'manifest.json',data:new TextEncoder().encode(JSON.stringify(manifest,null,2))},{name:'pack_icon.png',data:png},{name:path,data:png}];const uiPath=$('#uiJsonPath')?.value.trim()||'ui/custom_screen.json',uiText=$('#uiJsonEditor')?.value.trim()||'';if(uiText){if(!/^ui\/[a-z0-9_/-]+\.json$/i.test(uiPath))throw Error('UI JSONの保存先は ui/ 以下の .json パスにしてください');JSON.parse(uiText);files.push({name:uiPath,data:new TextEncoder().encode(uiText)})}window.__resourceUiAppendAssets?.(files);downloadBlob(zipStore(files),name.replace(/[\\/:*?"<>|]/g,'_')+'.mcpack');$('#exportStatus').textContent='mcpackを作成しました。Bedrockで開いてインポートしてください。'}catch(e){$('#exportStatus').textContent='書き出し失敗：'+e.message}};
+$('#exportZip').onclick=async()=>{try{const name=($('#packName').value.trim()||'My Texture Pack'),path=$('#texturePath').value.trim()||'textures/blocks/my_texture.png';if(!/^textures\/[a-z0-9_/-]+\.png$/i.test(path))throw Error('保存先は textures/ 以下のPNGパスにしてください');const png=new Uint8Array(await(await pngBlob()).arrayBuffer()),manifest={format_version:2,header:{name,description:$('#packDescription').value||'Created with Resource Pack Studio',uuid:uuid(),version:[1,0,0],min_engine_version:[1,20,0]},modules:[{type:'resources',uuid:uuid(),version:[1,0,0]}]};const files=[{name:'manifest.json',data:new TextEncoder().encode(JSON.stringify(manifest,null,2))},{name:'pack_icon.png',data:png},{name:path,data:png}];const uiPath=$('#uiJsonPath')?.value.trim()||'ui/custom_screen.json',uiText=$('#uiJsonEditor')?.value.trim()||'';if(uiText){if(!/^ui\/[a-z0-9_/-]+\.json$/i.test(uiPath))throw Error('UI JSONの保存先は ui/ 以下の .json パスにしてください');JSON.parse(uiText);files.push({name:uiPath,data:new TextEncoder().encode(uiText)})}window.__resourceUiAppendAssets?.(files);downloadBlob(zipStore(files),name.replace(/[\\/:*?"<>|]/g,'_')+'.zip');$('#exportStatus').textContent='ZIPを作成しました。'}catch(e){$('#exportStatus').textContent='書き出し失敗：'+e.message}};
 $('#textureCategory').onchange=()=>{const p={ブロック:'textures/blocks/',アイテム:'textures/items/',モブ:'textures/entity/',UI:'textures/ui/'}[$('#textureCategory').value];$('#texturePath').value=p+($('#textureName').value||'my_texture')+'.png';draw3d()};
 $('#textureName').oninput=()=>{const p={ブロック:'textures/blocks/',アイテム:'textures/items/',モブ:'textures/entity/',UI:'textures/ui/'}[$('#textureCategory').value];$('#texturePath').value=p+($('#textureName').value||'my_texture')+'.png'};
 try{Object.assign(ui,JSON.parse(localStorage.getItem('textureEditorUiV2')||'{}'))}catch{}applyUI();renderLayers();composite();historyButtons();
