@@ -135670,5 +135670,22 @@
     "fullDescription": "",
     "detailsFiltered": true,
     "detailsFetchedAt": "2026-11-29"
+  },
+  {
+    "id": "modbay-5879-minatlikha-filipino-language-html-2b2e382694a1",
+    "title": "Minat'Likha: Filipino Language Overhaul",
+    "author": "",
+    "category": "言語・フォント",
+    "description": "Minat'Likha fully localizes Minecraft Bedrock into formal Filipino, translating UI, items, menus, and in-game text to deep Tagalog for immersive national-language play.",
+    "sourceUrl": "https://modbay.org/textures/5879-minatlikha-filipino-language.html",
+    "compatibility": "Bedrock Edition（対応バージョンは配布元で確認）",
+    "source": "ModBay",
+    "sourceType": "automatic",
+    "createdAt": "2025-11-29",
+    "sourceUpdatedAt": "2025-11-29",
+    "thumbnailUrl": "https://modbay.org/uploads/fotos/foto_4084.webp?1764426610",
+    "galleryImages": [
+      "https://modbay.org/uploads/fotos/foto_4084.webp?1764426610"
+    ]
   }
 ]
