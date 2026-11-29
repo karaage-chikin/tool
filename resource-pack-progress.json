@@ -1,170 +1,45 @@
 {
   "schema": 2,
-  "updatedAt": "2026-11-29T22:24:05.147Z",
+  "updatedAt": "2026-11-29T22:25:00.210Z",
   "status": "completed",
-  "runStartedAt": "2026-11-29T22:23:17.757Z",
-  "runFinishedAt": "2026-11-29T22:24:05.147Z",
+  "runStartedAt": "2026-11-29T22:24:26.306Z",
+  "runFinishedAt": "2026-11-29T22:25:00.210Z",
   "baselineCount": 5145,
   "currentCount": 5145,
   "stage": "今回の巡回サイクル終了",
   "stageHistory": [
     {
-      "at": "2026-11-29T22:23:17.757Z",
+      "at": "2026-11-29T22:24:26.306Z",
       "stage": "収集ジョブを開始",
       "count": 5145
     },
     {
-      "at": "2026-11-29T22:23:28.944Z",
+      "at": "2026-11-29T22:24:32.614Z",
       "stage": "MCPEDL収集完了・追加サイト収集中",
       "count": 5145
     },
     {
-      "at": "2026-11-29T22:24:03.972Z",
+      "at": "2026-11-29T22:24:59.240Z",
       "stage": "追加サイト収集完了・説明情報取得中",
       "count": 5145
     },
     {
-      "at": "2026-11-29T22:24:04.539Z",
+      "at": "2026-11-29T22:24:59.719Z",
       "stage": "説明・メタデータ取得完了・画像情報取得中",
       "count": 5145
     },
     {
-      "at": "2026-11-29T22:24:05.006Z",
+      "at": "2026-11-29T22:25:00.103Z",
       "stage": "画像情報取得完了・図鑑更新中",
       "count": 5145
     },
     {
-      "at": "2026-11-29T22:24:05.147Z",
+      "at": "2026-11-29T22:25:00.210Z",
       "stage": "今回の巡回サイクル終了",
       "count": 5145
     }
   ],
   "history": [
-    {
-      "startedAt": "2026-11-29T22:14:35.194Z",
-      "finishedAt": "2026-11-29T22:15:26.661Z",
-      "durationMs": 51535,
-      "baselineCount": 5145,
-      "finalCount": 5145,
-      "added": 0,
-      "failed": false,
-      "addedBySource": {
-        "MCPEDL category listing": 0,
-        "MCPEDL REST API": 0,
-        "GitHub": 0,
-        "Faithful Official": 0,
-        "CurseForge": 0,
-        "ModBay": 0,
-        "Planet Minecraft": 0
-      },
-      "sourceStats": {
-        "MCPEDL category listing": {
-          "scanned": 179,
-          "added": 0,
-          "updated": 0,
-          "removed": 0,
-          "noDate": 0,
-          "tooOld": 0
-        },
-        "MCPEDL REST API": {
-          "scanned": 0,
-          "added": 0,
-          "duplicates": 0,
-          "tooOld": 0,
-          "noDate": 0,
-          "notBedrock": 0,
-          "errors": 0,
-          "blocked": 0,
-          "unavailable": true,
-          "reason": "公開REST APIがJSONではなくHTMLを返すため停止。通常のカテゴリ一覧巡回は継続"
-        },
-        "GitHub": {
-          "scanned": 0,
-          "added": 0,
-          "duplicates": 0,
-          "tooOld": 0,
-          "noDate": 0,
-          "notBedrock": 0,
-          "errors": 0,
-          "blocked": 0,
-          "unavailable": true,
-          "reason": "収録候補がほぼないため自動収集対象から除外"
-        },
-        "ModBay": {
-          "scanned": 37,
-          "added": 0,
-          "duplicates": 104,
-          "tooOld": 24,
-          "noDate": 0,
-          "notBedrock": 0,
-          "errors": 0,
-          "blocked": 0
-        },
-        "Planet Minecraft": {
-          "scanned": 0,
-          "added": 0,
-          "duplicates": 0,
-          "tooOld": 0,
-          "noDate": 0,
-          "notBedrock": 0,
-          "errors": 0,
-          "blocked": 1,
-          "lastError": "HTTP 403 at https://www.planetminecraft.com/texture-packs/"
-        },
-        "CurseForge": {
-          "scanned": 64,
-          "added": 0,
-          "duplicates": 123,
-          "tooOld": 0,
-          "noDate": 0,
-          "notBedrock": 0,
-          "errors": 0,
-          "blocked": 0
-        },
-        "Faithful Official": {
-          "scanned": 0,
-          "added": 0,
-          "duplicates": 0,
-          "tooOld": 0,
-          "noDate": 5,
-          "notBedrock": 0,
-          "errors": 0,
-          "blocked": 0
-        }
-      },
-      "stageHistory": [
-        {
-          "at": "2026-11-29T22:14:35.194Z",
-          "stage": "収集ジョブを開始",
-          "count": 5145
-        },
-        {
-          "at": "2026-11-29T22:14:41.780Z",
-          "stage": "MCPEDL収集完了・追加サイト収集中",
-          "count": 5145
-        },
-        {
-          "at": "2026-11-29T22:15:25.484Z",
-          "stage": "追加サイト収集完了・説明情報取得中",
-          "count": 5145
-        },
-        {
-          "at": "2026-11-29T22:15:26.056Z",
-          "stage": "説明・メタデータ取得完了・画像情報取得中",
-          "count": 5145
-        },
-        {
-          "at": "2026-11-29T22:15:26.530Z",
-          "stage": "画像情報取得完了・図鑑更新中",
-          "count": 5145
-        },
-        {
-          "at": "2026-11-29T22:15:26.661Z",
-          "stage": "今回の巡回サイクル終了",
-          "count": 5145
-        }
-      ]
-    },
     {
       "startedAt": "2026-11-29T22:15:48.060Z",
       "finishedAt": "2026-11-29T22:16:41.598Z",
@@ -1291,6 +1166,131 @@
           "count": 5145
         }
       ]
+    },
+    {
+      "startedAt": "2026-11-29T22:24:26.306Z",
+      "finishedAt": "2026-11-29T22:25:00.210Z",
+      "durationMs": 33962,
+      "baselineCount": 5145,
+      "finalCount": 5145,
+      "added": 0,
+      "failed": false,
+      "addedBySource": {
+        "MCPEDL category listing": 0,
+        "MCPEDL REST API": 0,
+        "GitHub": 0,
+        "Faithful Official": 0,
+        "CurseForge": 0,
+        "ModBay": 0,
+        "Planet Minecraft": 0
+      },
+      "sourceStats": {
+        "MCPEDL category listing": {
+          "scanned": 179,
+          "added": 0,
+          "updated": 0,
+          "removed": 0,
+          "noDate": 0,
+          "tooOld": 0
+        },
+        "MCPEDL REST API": {
+          "scanned": 0,
+          "added": 0,
+          "duplicates": 0,
+          "tooOld": 0,
+          "noDate": 0,
+          "notBedrock": 0,
+          "errors": 0,
+          "blocked": 0,
+          "unavailable": true,
+          "reason": "公開REST APIがJSONではなくHTMLを返すため停止。通常のカテゴリ一覧巡回は継続"
+        },
+        "GitHub": {
+          "scanned": 0,
+          "added": 0,
+          "duplicates": 0,
+          "tooOld": 0,
+          "noDate": 0,
+          "notBedrock": 0,
+          "errors": 0,
+          "blocked": 0,
+          "unavailable": true,
+          "reason": "収録候補がほぼないため自動収集対象から除外"
+        },
+        "ModBay": {
+          "scanned": 37,
+          "added": 0,
+          "duplicates": 104,
+          "tooOld": 24,
+          "noDate": 0,
+          "notBedrock": 0,
+          "errors": 0,
+          "blocked": 0
+        },
+        "Planet Minecraft": {
+          "scanned": 0,
+          "added": 0,
+          "duplicates": 0,
+          "tooOld": 0,
+          "noDate": 0,
+          "notBedrock": 0,
+          "errors": 0,
+          "blocked": 1,
+          "lastError": "HTTP 403 at https://www.planetminecraft.com/texture-packs/"
+        },
+        "CurseForge": {
+          "scanned": 65,
+          "added": 0,
+          "duplicates": 125,
+          "tooOld": 0,
+          "noDate": 0,
+          "notBedrock": 0,
+          "errors": 0,
+          "blocked": 0
+        },
+        "Faithful Official": {
+          "scanned": 0,
+          "added": 0,
+          "duplicates": 0,
+          "tooOld": 0,
+          "noDate": 5,
+          "notBedrock": 0,
+          "errors": 0,
+          "blocked": 0
+        }
+      },
+      "stageHistory": [
+        {
+          "at": "2026-11-29T22:24:26.306Z",
+          "stage": "収集ジョブを開始",
+          "count": 5145
+        },
+        {
+          "at": "2026-11-29T22:24:32.614Z",
+          "stage": "MCPEDL収集完了・追加サイト収集中",
+          "count": 5145
+        },
+        {
+          "at": "2026-11-29T22:24:59.240Z",
+          "stage": "追加サイト収集完了・説明情報取得中",
+          "count": 5145
+        },
+        {
+          "at": "2026-11-29T22:24:59.719Z",
+          "stage": "説明・メタデータ取得完了・画像情報取得中",
+          "count": 5145
+        },
+        {
+          "at": "2026-11-29T22:25:00.103Z",
+          "stage": "画像情報取得完了・図鑑更新中",
+          "count": 5145
+        },
+        {
+          "at": "2026-11-29T22:25:00.210Z",
+          "stage": "今回の巡回サイクル終了",
+          "count": 5145
+        }
+      ]
     }
   ],
   "sourceStats": {
@@ -1350,7 +1350,7 @@
     "CurseForge": {
       "scanned": 65,
       "added": 0,
-      "duplicates": 124,
+      "duplicates": 125,
       "tooOld": 0,
       "noDate": 0,
       "notBedrock": 0,
@@ -1369,9 +1369,9 @@
     }
   },
   "lastRun": {
-    "startedAt": "2026-11-29T22:23:17.757Z",
-    "finishedAt": "2026-11-29T22:24:05.147Z",
-    "durationMs": 47456,
+    "startedAt": "2026-11-29T22:24:26.306Z",
+    "finishedAt": "2026-11-29T22:25:00.210Z",
+    "durationMs": 33962,
     "baselineCount": 5145,
     "finalCount": 5145,
     "added": 0,
@@ -1442,7 +1442,7 @@
       "CurseForge": {
         "scanned": 65,
         "added": 0,
-        "duplicates": 124,
+        "duplicates": 125,
         "tooOld": 0,
         "noDate": 0,
         "notBedrock": 0,
@@ -1462,32 +1462,32 @@
     },
     "stageHistory": [
       {
-        "at": "2026-11-29T22:23:17.757Z",
+        "at": "2026-11-29T22:24:26.306Z",
         "stage": "収集ジョブを開始",
         "count": 5145
       },
       {
-        "at": "2026-11-29T22:23:28.944Z",
+        "at": "2026-11-29T22:24:32.614Z",
         "stage": "MCPEDL収集完了・追加サイト収集中",
         "count": 5145
       },
       {
-        "at": "2026-11-29T22:24:03.972Z",
+        "at": "2026-11-29T22:24:59.240Z",
         "stage": "追加サイト収集完了・説明情報取得中",
         "count": 5145
       },
       {
-        "at": "2026-11-29T22:24:04.539Z",
+        "at": "2026-11-29T22:24:59.719Z",
         "stage": "説明・メタデータ取得完了・画像情報取得中",
         "count": 5145
       },
       {
-        "at": "2026-11-29T22:24:05.006Z",
+        "at": "2026-11-29T22:25:00.103Z",
         "stage": "画像情報取得完了・図鑑更新中",
         "count": 5145
       },
       {
-        "at": "2026-11-29T22:24:05.147Z",
+        "at": "2026-11-29T22:25:00.210Z",
         "stage": "今回の巡回サイクル終了",
         "count": 5145
       }
