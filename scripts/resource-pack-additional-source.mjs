@@ -46,7 +46,7 @@ async function flushLiveLogs(){
   if(failed)console.warn("Live log batch delivery failed:",failed,"/",batch.length);
  }
 }
-const stats={"MCPEDL REST API":{scanned:0,added:0,duplicates:0,tooOld:0,noDate:0,notBedrock:0,errors:0,blocked:0},GitHub:{scanned:0,added:0,duplicates:0,tooOld:0,noDate:0,notBedrock:0,errors:0,blocked:0},ModBay:{scanned:0,added:0,duplicates:0,tooOld:0,noDate:0,notBedrock:0,errors:0,blocked:0},"Planet Minecraft":{scanned:0,added:0,duplicates:0,tooOld:0,noDate:0,notBedrock:0,errors:0,blocked:0},CurseForge:{scanned:0,added:0,duplicates:0,tooOld:0,noDate:0,notBedrock:0,errors:0,blocked:0}};
+const stats={"MCPEDL REST API":{scanned:0,added:0,duplicates:0,tooOld:0,noDate:0,notBedrock:0,errors:0,blocked:0},GitHub:{scanned:0,added:0,duplicates:0,tooOld:0,noDate:0,notBedrock:0,errors:0,blocked:0},ModBay:{scanned:0,added:0,duplicates:0,tooOld:0,noDate:0,notBedrock:0,errors:0,blocked:0},"Planet Minecraft":{scanned:0,added:0,duplicates:0,tooOld:0,noDate:0,notBedrock:0,errors:0,blocked:0},CurseForge:{scanned:0,added:0,duplicates:0,tooOld:0,noDate:0,notBedrock:0,errors:0,blocked:0},"Faithful Official":{scanned:0,added:0,duplicates:0,tooOld:0,noDate:0,notBedrock:0,errors:0,blocked:0}};
 const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 function parseDate(value){
  if(!value)return null;
@@ -244,6 +244,54 @@ async function processListingCandidates(provider,candidates,base){
  }
  return added;
 }
+async function scanFaithfulOfficial(){
+ const provider="Faithful Official",st=stats[provider];let added=0;
+ const folders=[
+  {path:"32x-Bedrock/September 2026/",title:"Faithful 32x Bedrock"},
+  {path:"Classic-32x-Bedrock/",title:"Classic Faithful 32x Bedrock"},
+  {path:"Classic-32x-Jappa-Bedrock/",title:"Classic Faithful 32x Jappa Bedrock"}
+ ];
+ for(const folder of folders){
+  const listingUrl="https://database.faithfulpack.net/packs/"+folder.path.split("/").map(encodeURIComponent).join("/");
+  try{
+   const html=await fetchText(listingUrl),$=load(html),files=[];
+   $("tr").each((_,row)=>{
+    const r=$(row),a=r.find('a[href$=".mcpack"]').first();
+    if(!a.length)return;
+    const href=a.attr("href");let fileUrl;
+    try{fileUrl=new URL(href,listingUrl).href;}catch{return;}
+    const updated=dateFromText(r.text());
+    if(!updated){st.noDate++;return;}
+    files.push({url:fileUrl,updated,label:clean(a.text())});
+   });
+   if(!files.length){liveLog("discovery_result",provider,{folder:folder.path,files:0});continue;}
+   files.sort((a,b)=>b.updated-a.updated);
+   const latest=files[0],canonical=normalizeSourceUrl(latest.url);
+   st.scanned++;
+   if(latest.updated<cutoff){st.tooOld++;continue;}
+   const existing=packs.find(p=>normalizeSourceUrl(p.sourceUrl)===canonical);
+   if(existing){
+    const oldDate=parseDate(existing.sourceUpdatedAt);
+    if(!oldDate||latest.updated>oldDate)existing.sourceUpdatedAt=latest.updated.toISOString().slice(0,10);
+    st.duplicates++;continue;
+   }
+   const title=folder.title,key=titleKey(title);
+   if(!canonical||knownUrls.has(canonical)||knownTitles.has(key)||isRestricted(title,latest.label,latest.url)){
+    st.duplicates++;continue;
+   }
+   const description="Faithful公式が配布するMinecraft Bedrock Edition向けテクスチャパックです。配布元の最新ファイル情報を確認して掲載しています。";
+   const record=makeRecord(provider,canonical,title,"Faithful Team",description,latest.updated,"");
+   record.sourceUrl=latest.url;
+   packs.push(record);knownUrls.add(canonical);knownTitles.add(key);knownIds.add(record.id);
+   st.added++;added++;
+   liveLog("candidate_added",provider,{title,sourceUrl:latest.url,updatedAt:latest.updated.toISOString().slice(0,10),hasImage:false});
+  }catch(error){
+   st.errors++;st.lastError=String(error?.message||error).slice(0,220);
+   liveLog("discovery_error",provider,{folder:folder.path,reason:st.lastError});
+  }
+ }
+ return added;
+}
 // MCPEDL's public WP REST route currently returns an HTML homepage instead of JSON.
  // The HTML category collector in resource-pack-sync.mjs remains the supported source.
  
@@ -392,7 +440,7 @@ function save(){fs.writeFileSync(file,JSON.stringify(packs,null,2)+"\n");}
  results.GitHub=0;
  await Promise.all([
   runWorker("Worker 1",[]),
-  runWorker("Worker 2",[]),
+  runWorker("Worker 2",[["Faithful Official",scanFaithfulOfficial]]),
   runWorker("Worker 3",[["CurseForge",()=>scanHtmlSource("CurseForge")],["ModBay",()=>scanHtmlSource("ModBay")],["Planet Minecraft",()=>scanHtmlSource("Planet Minecraft")]])
  ]);
  const added=Object.values(results).reduce((sum,n)=>sum+n,0);
