@@ -528,7 +528,7 @@ export default {
     if (request.method === "POST" && url.pathname === "/api/collector/live-log") {
       if (!(await verifyCollectorOidc(request))) return reply({error:"収集ジョブの認証に失敗しました。"},401,origin);
       const body=await readJson(request);
-      const allowed=["page_request","page_loaded","listing_scan","listing_result","candidate_found","candidate_skipped","candidate_added","collector_error"];
+      const allowed=["page_request","page_loaded","listing_scan","listing_result","candidate_filter","candidate_found","candidate_skipped","candidate_added","collector_error","discovery_result","discovery_candidates","discovery_error","manifest_tree_unavailable"];
       const type=String(body.type||"").slice(0,40),provider=String(body.provider||"").slice(0,80);
       if(!allowed.includes(type)) return reply({error:"ログ種別が不正です。"},400,origin);
       await env.DB.prepare("CREATE TABLE IF NOT EXISTS resource_pack_live_scan_logs (id INTEGER PRIMARY KEY AUTOINCREMENT, at TEXT NOT NULL, provider TEXT NOT NULL, event_type TEXT NOT NULL, title TEXT NOT NULL DEFAULT '', url TEXT NOT NULL DEFAULT '', detail TEXT NOT NULL DEFAULT '')").run();
