@@ -149406,12 +149406,19 @@
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "The Best Minecraft Patched Shader With Black Hole in the End and Realistic Rain,Fog,Brighty Environment With Cubic Clouds with Auroras",
+    "detailsFiltered": false,
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T12:30:40.518Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-voxelbro-hide-touch-buttons-pro-fb5610738197",
     "title": "VOXELBRO: Hide Touch Buttons Pro",
-    "author": "",
+    "author": "VOXELBRO",
     "category": "その他",
     "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
     "sourceUrl": "https://mcpedl.com/voxelbro-hide-touch-buttons-pro/",
@@ -149421,12 +149428,19 @@
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "Hides ALL new Joystick, Aim Crosshair, Action & Classic MCPE touch buttons for clean PC-like gameplay & YouTube videos! 2 Subpacks. Achievements ON!",
+    "detailsFiltered": false,
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T12:30:40.498Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-voxelbro-ultimate-custom-totems-9908b00e9935",
     "title": "VOXELBRO: Ultimate Custom Totems",
-    "author": "",
+    "author": "VOXELBRO",
     "category": "その他",
     "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
     "sourceUrl": "https://mcpedl.com/voxelbro-ultimate-custom-totems/",
@@ -149436,7 +149450,14 @@
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "16 custom-crafted Custom Totems in 1 pack! Switch via Gear icon: Steve, Herobrine, Pig King, Warden, Axolotl, Nokia 3310 & more. Achievements ON!",
+    "detailsFiltered": false,
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T12:30:40.546Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-doomsday-shader-09948086a320",
@@ -149451,6 +149472,13 @@
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "Toxic emerald fog, green god-rays and a Doom-inspired atmosphere for Minecraft Bedrock Vibrant Visuals. Heavy volumetric fog, glowing green skies and murky e…",
+    "detailsFiltered": false,
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T12:30:40.460Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   }
 ]
