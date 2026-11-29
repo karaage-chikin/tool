@@ -22,7 +22,7 @@ function extractImages(html,base){
   if(safe)found.push(safe);
  });
  $("img").each((_,el)=>{
-  const img=$(el),src=img.attr("data-src")||img.attr("data-lazy-src")||img.attr("data-original")||img.attr("src")||(img.attr("srcset")||"").split(",")[0].trim().split(/\s+/)[0];
+   const img=$(el),src=img.attr("data-src")||img.attr("data-lazy-src")||img.attr("data-original")||img.attr("src")||((img.attr("srcset")||"").split(",").map(part=>{const bits=part.trim().split(/\s+/);return {url:bits[0],width:Number((bits[1]||"").replace(/w$/,""))||0};}).sort((a,b)=>b.width-a.width)[0]?.url)||"";
   const parent=img.closest("article,figure,li,[class*='gallery'],[class*='image'],[class*='media']").first();
   const clues=[img.attr("class"),img.attr("alt"),img.attr("title"),parent.attr("class"),parent.attr("id"),parent.text().slice(0,160)].join(" ");
   if(!src||PROMO.test(clues))return;
