@@ -18585,9 +18585,11 @@
     "imagesFetchedAt": "2026-11-27",
     "fullDescription": "Make your shining gold more beautiful, luxury",
     "detailsFiltered": false,
-    "publishedAt": "2026-11-09 10:45:40Z",
-    "updatedAt": "2026-11-09 10:48:22Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-11-09",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T15:18:28.125Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-view-a-s-1-13-by-mendes-craft",
