@@ -13,7 +13,7 @@ const attemptedUrls=new Set(),attemptedTitles=new Set();
 const headers={"User-Agent":"Mozilla/5.0 (compatible; KaraageChikinBedrockPackDirectory/4.1; +https://karaage-chikin.github.io/tool/)","Accept":"text/html,application/xhtml+xml,application/json"};
 const maxNew=Math.max(0,Math.min(20000,Number(process.env.MAX_NEW_PACKS)||3000));
 const maxPages=Math.max(1,Math.min(1000,Number(process.env.MAX_ADDITIONAL_PAGES)||1000));
-const staleLimit=Math.max(2,Math.min(20,Number(process.env.ADDITIONAL_STALE_PAGE_LIMIT)||3));
+const staleLimit=Math.max(2,Math.min(20,Number(process.env.ADDITIONAL_STALE_PAGE_LIMIT)||12));
 const clean=s=>String(s||"").replace(/\s+/g," ").trim();
 function liveLog(type,provider,detail={}){const event={at:new Date().toISOString(),type,provider,...detail};console.log("[LIVE_SCAN] "+JSON.stringify(event));globalThis.__liveLogQueue=(globalThis.__liveLogQueue||Promise.resolve()).then(async()=>{const endpoint=process.env.RESOURCE_PACK_LIVE_LOG_URL,token=process.env.ACTIONS_ID_TOKEN;if(!endpoint||!token)return;try{await fetch(endpoint,{method:"POST",headers:{"Authorization":"Bearer "+token,"Content-Type":"application/json"},body:JSON.stringify(event),signal:AbortSignal.timeout(8000)});}catch(error){console.warn("Live log delivery failed:",error?.message||error);}});}
 const stats={"MCPEDL REST API":{scanned:0,added:0,duplicates:0,tooOld:0,noDate:0,notBedrock:0,errors:0},GitHub:{scanned:0,added:0,duplicates:0,tooOld:0,noDate:0,notBedrock:0,errors:0},ModBay:{scanned:0,added:0,duplicates:0,tooOld:0,noDate:0,notBedrock:0,errors:0},"Planet Minecraft":{scanned:0,added:0,duplicates:0,tooOld:0,noDate:0,notBedrock:0,errors:0},CurseForge:{scanned:0,added:0,duplicates:0,tooOld:0,noDate:0,notBedrock:0,errors:0}};
@@ -115,7 +115,7 @@ function makeRecord(provider,canonical,title,author,description,date,image){
  return {id,title,author,category:category(title),description:description||"Bedrock Edition向けリソースパックです。詳細・対応バージョンは配布元ページで確認してください。",sourceUrl,compatibility:"Bedrock Edition（対応バージョンは配布元で確認）",source:provider,sourceType:"automatic",createdAt:date.toISOString().slice(0,10),sourceUpdatedAt:date.toISOString().slice(0,10),thumbnailUrl:image,galleryImages:image?[image]:[]};
 }
 async function addExternal(provider,href,title,card$,card,base){
- const st=stats[provider];st.scanned++;liveLog("candidate_found",provider,{title,sourceUrl:href});
+ const st=stats[provider];liveLog("candidate_found",provider,{title,sourceUrl:href});
  let u;try{u=new URL(href,base);}catch{st.errors++;return false;}
  if(u.protocol!=="https:"||u.hostname.toLowerCase().replace(/^www\./,"")!==new URL(base).hostname.toLowerCase().replace(/^www\./,""))return false;
  const canonical=normalizeSourceUrl(u.href);if(!canonical)return false;
@@ -265,7 +265,24 @@ async function scanGithubRepos(){
   try{
    const branch=repo.default_branch||"main";
    const rawBase="https://raw.githubusercontent.com/"+repo.full_name+"/"+encodeURIComponent(branch)+"/";
-   const manifest=JSON.parse(await fetchText(rawBase+"manifest.json","application/json"));
+   let manifest=null,manifestPath="";
+   const candidatePaths=["manifest.json"];
+   try{
+    const treeUrl="https://api.github.com/repos/"+repo.full_name+"/git/trees/"+encodeURIComponent(branch)+"?recursive=1";
+    const tree=JSON.parse(await fetchText(treeUrl,"application/vnd.github+json"));
+    for(const item of (Array.isArray(tree.tree)?tree.tree:[])){
+     if(item.type==="blob"&&/(?:^|\\/)manifest\\.json$/i.test(item.path)&&item.path!=="manifest.json")candidatePaths.push(item.path);
+    }
+   }catch(treeError){
+    liveLog("manifest_tree_unavailable",provider,{repository:repo.full_name,reason:String(treeError?.message||treeError).slice(0,160)});
+   }
+   for(const candidatePath of candidatePaths.slice(0,13)){
+    try{
+     const parsed=JSON.parse(await fetchText(rawBase+candidatePath.split("/").map(encodeURIComponent).join("/"),"application/json"));
+     if(Array.isArray(parsed.modules)&&parsed.modules.some(m=>m?.type==="resources")){manifest=parsed;manifestPath=candidatePath;break;}
+    }catch{}
+   }
+   if(!manifest)throw new Error("No Bedrock resource manifest found in repository root or subfolders");
    const resourceModule=Array.isArray(manifest.modules)&&manifest.modules.some(m=>m?.type==="resources");
    const finalTitle=clean(manifest.header?.name||repo.name).replace(/[-_]+/g," ").slice(0,160);
    const description=clean(manifest.header?.description||repo.description).slice(0,1200);
@@ -275,10 +292,10 @@ async function scanGithubRepos(){
    const record=makeRecord(provider,repoUrl,finalTitle,repo.owner?.login||"",description,updated,"");
    if(knownIds.has(record.id)){st.duplicates++;return false;}
    packs.push(record);knownUrls.add(canonical);knownTitles.add(key);knownIds.add(record.id);
-   st.added++;added++;liveLog("candidate_added",provider,{title:finalTitle,sourceUrl:repoUrl,hasImage:false,updatedAt:updated.toISOString().slice(0,10)});
+   st.added++;added++;liveLog("candidate_added",provider,{title:finalTitle,sourceUrl:repoUrl,hasImage:false,manifestPath,updatedAt:updated.toISOString().slice(0,10)});
    return true;
   }catch(error){
-   st.errors++;liveLog("candidate_skipped",provider,{repository:repo.full_name,reason:"Recent repository did not expose a valid root Bedrock resource manifest"});return false;
+   st.errors++;liveLog("candidate_skipped",provider,{repository:repo.full_name,reason:"Bedrock resource manifest not found in root or scanned subfolders"});return false;
   }
  }
  for(let i=0;i<candidates.length;i+=8){
