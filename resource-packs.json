@@ -5158,14 +5158,16 @@
       "https://media.forgecdn.net/attachments/1988/801/talking-villager-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-11-29",
     "fullDescription": "Shadow Elytra adds a dark, mysterious wing design to Minecraft, giving your character an epic shadow-powered look. 🪽",
     "detailsFiltered": false,
     "publishedAt": "2026-05-08",
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T14:18:10.576Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T14:18:13.975Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-serp-reworked",
@@ -60620,12 +60622,14 @@
       "https://r2.mcpedl.com/users/3692447/af66f6ab0430c1ccd880aae3fa0f566d.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-11-29",
     "publishedAt": "2026-04-20",
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T14:18:10.488Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T14:18:13.975Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-reefys-animated-xp-bars-5edef4342625",
