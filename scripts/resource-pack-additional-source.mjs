@@ -152,6 +152,7 @@ function cardTitle($,a){
  return clean(a.text()||a.attr("title")||a.find("img").attr("alt")||a.closest("article,li,.card,.resource,.project").find("h2,h3").first().text());
 }
 async function processListingCandidates(provider,candidates,base){
+ stats[provider].scanned+=candidates.length;
  let added=0;
  const eligible=[];
  for(const candidate of candidates){
@@ -170,7 +171,6 @@ async function processListingCandidates(provider,candidates,base){
  if(provider==="ModBay"){
   const st=stats[provider];
   async function inspectModBay(candidate){
-   st.scanned++;
    const canonical=normalizeSourceUrl(candidate.href);
    let detail$=candidate.$,date=cardDateFromCard(candidate.$,candidate.card);
    let description=clean(candidate.card.find("p,[class*='description'],[class*='summary']").first().text()).slice(0,1200);
