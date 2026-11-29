@@ -7830,14 +7830,16 @@
       "https://r2.mcpedl.com/users/5246956/d062d554fe3cbc699927a323c2e00a0c.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-11-29",
     "fullDescription": "Make your ores glow brightly so you can easily spot them in dark caves, created by ZenXveda!",
     "detailsFiltered": false,
     "publishedAt": "2026-07-21",
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T04:03:43.305Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T04:03:46.808Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-lower-fire",
@@ -135884,13 +135886,27 @@
     "sourceType": "automatic",
     "createdAt": "2026-11-26",
     "sourceUpdatedAt": "2026-11-26",
-    "thumbnailUrl": "https://raw.githubusercontent.com/Faithful-Resource-Pack/Faithful-32x-Bedrock/bedrock-latest/pack_icon.png",
+    "thumbnailUrl": "https://repository-images.githubusercontent.com/310557780/85c4adf1-56c1-4fbb-a569-7a3934518a1a",
     "galleryImages": [
-      "https://raw.githubusercontent.com/Faithful-Resource-Pack/Faithful-32x-Bedrock/bedrock-latest/pack_icon.png"
+      "https://repository-images.githubusercontent.com/310557780/85c4adf1-56c1-4fbb-a569-7a3934518a1a",
+      "https://github.githubassets.com/assets/platform-025c223913033b6d.webp",
+      "https://github.githubassets.com/assets/platform-dark-5652b3fee35ced8b.webp",
+      "https://github.githubassets.com/assets/copilot-200a1ebea10c78ed.webp",
+      "https://github.githubassets.com/assets/copilot-dark-16171b0d3080e70f.webp",
+      "https://github.githubassets.com/assets/changelog-f3cfe2d3a6b4818b.webp",
+      "https://github.githubassets.com/assets/changelog-dark-8aa733db00350e61.webp",
+      "https://github.githubassets.com/assets/universe-9af583553ea01049.webp",
+      "https://camo.githubusercontent.com/ce7ca457db7f7b638fcffd59437a1aa26ece705f50dd44b530718d9b38de0cca/68747470733a2f2f64617461626173652e666169746866756c7061636b2e6e65742f696d616765732f6272616e64696e672f6c6f676f732f7472616e73706172656e742f68642f6633325f6c6f676f2e706e673f773d323536",
+      "https://camo.githubusercontent.com/49d54a09ccd9162e819286b014f25441f783bd4d4278e800338ab07b3c7ba205/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f7265706f2d73697a652f466169746866756c2d5265736f757263652d5061636b2f466169746866756c2d3332782d426564726f636b",
+      "https://camo.githubusercontent.com/0ccb9b2dea5311f4d137cccf84211e8a300ad04840b69f50abf2e36101132853/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f6973737565732f466169746866756c2d5265736f757263652d5061636b2f466169746866756c2d3332782d426564726f636b",
+      "https://camo.githubusercontent.com/47716edcf83a4bb972d7a7f99a90541346ede69941fa42d6040aed753fa6059e/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f6973737565732d70722f466169746866756c2d5265736f757263652d5061636b2f466169746866756c2d3332782d426564726f636b"
     ],
     "fullDescription": "BranchesTagsOpen more actions menuLatest commit History2,736 Commits2,736 CommitsFolders and filesNameNameLast commit messageLast commit date.github/workflows.github/workflows fontfont models/entitymodels/entity render_controllersrender_controllers shadowsshadows texturestextures uiui waterwater .gitignore.gitignore LICENSE.txtLICENSE.txt README.mdREADME.md blocks.jsonblocks.json manifest.jsonmanifest.json pack_icon.pngpack_icon.png Repository files navigation Faithful 32x The go-to 32x resource pack for Minecraft. Official Bedrock Edition repository How to download: The latest release versions can be downloaded on our website and the latest unreleased versions on our database. AboutThe official repository for the Bedrock version of Faithful 32xfaithfulpack.netTopics32x32x32bedrockfaithfulminecraftminecraft-bedrock-editionresource-packtexture-packResourcesReadmeLicenseActivityCustom propertiesStarsWatchersForks9 forksReport repositoryReleasesContributors",
     "detailsFiltered": false,
-    "detailsFetchedAt": "2026-11-28"
+    "detailsFetchedAt": "2026-11-28",
+    "imagesAttemptedAt": "2026-11-29T04:03:46.808Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-26",
+    "imagesFetchedAt": "2026-11-29"
   },
   {
     "id": "modbay-7180-pandamines-vibrant-visuals-unlock-a1e97fd33449",
@@ -136059,11 +136075,27 @@
     "sourceType": "automatic",
     "createdAt": "2026-08-18",
     "sourceUpdatedAt": "2026-08-18",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://opengraph.githubassets.com/fdd370ea7ae78987fc71036022e73c82ac09bae8b6be9a71345d588283c6ece0/YasserNull/chest-overlay",
+    "galleryImages": [
+      "https://opengraph.githubassets.com/fdd370ea7ae78987fc71036022e73c82ac09bae8b6be9a71345d588283c6ece0/YasserNull/chest-overlay",
+      "https://github.githubassets.com/assets/platform-025c223913033b6d.webp",
+      "https://github.githubassets.com/assets/platform-dark-5652b3fee35ced8b.webp",
+      "https://github.githubassets.com/assets/copilot-200a1ebea10c78ed.webp",
+      "https://github.githubassets.com/assets/copilot-dark-16171b0d3080e70f.webp",
+      "https://github.githubassets.com/assets/changelog-f3cfe2d3a6b4818b.webp",
+      "https://github.githubassets.com/assets/changelog-dark-8aa733db00350e61.webp",
+      "https://github.githubassets.com/assets/universe-9af583553ea01049.webp",
+      "https://camo.githubusercontent.com/59f3db1dbe07ad5801c8b90898a81cc66907c458093c82c5e8e0b42be61b316c/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f646f776e6c6f6164732f5961737365724e756c6c2f63686573742d6f7665726c61792f746f74616c3f6c6162656c3d446f776e6c6f616473",
+      "https://camo.githubusercontent.com/1777ca85975a64dac856a9a03d39af0d3b59ecd98924e53e6916b294ec55085f/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f762f72656c656173652f5961737365724e756c6c2f63686573742d6f7665726c61793f696e636c7564655f70726572656c6561736573266c6162656c3d52656c65617365",
+      "https://camo.githubusercontent.com/0da8e64382f51f8ef270d7b28321ef934ea8f642e18e0370920945d33368646e/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4c6963656e73652d47504c76332d626c75652e737667",
+      "https://github.com/YasserNull/chest-overlay/raw/main/docs/images/cubecraft.gif"
+    ],
     "fullDescription": "BranchesTagsOpen more actions menuLatest commit History6 Commits6 CommitsFolders and filesNameNameLast commit messageLast commit datedocs/imagesdocs/images uiui LICENSELICENSE README.mdREADME.md manifest.jsonmanifest.json pack_icon.pngpack_icon.png Repository files navigationChest Overlay What is Chest Overlay? Chest Overlay is a resource pack that allows you to move while a chest is open. Requirements Touch screen: This pack works only on touch screen devices. Installation You can download and install Chest Overlay via one of the following methods: GitHub Releases: Download the latest version from the Releases page. CurseForge: Download the latest version from CurseForge. License Chest Overlay is licensed under the GNU General Public License v3.0. Donate Ko-fi AboutMCPE texture pack that allows you to move while a chest is open.ResourcesReadmeGPL-3.0 licenseActivityStarsWatchersForks0 forksReport repositoryReleasesPackagesContributors",
     "detailsFiltered": false,
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T04:03:46.808Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-08-18",
+    "imagesFetchedAt": "2026-11-29"
   },
   {
     "id": "github-MCPE-a5495c2abc78",
@@ -136077,11 +136109,24 @@
     "sourceType": "automatic",
     "createdAt": "2026-05-27",
     "sourceUpdatedAt": "2026-05-27",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://opengraph.githubassets.com/2ec9c2d79b231f4d547f7b53ab90fe5f61c02b355323d0d92b41676b36cf2764/SummerFields/MCPE",
+    "galleryImages": [
+      "https://opengraph.githubassets.com/2ec9c2d79b231f4d547f7b53ab90fe5f61c02b355323d0d92b41676b36cf2764/SummerFields/MCPE",
+      "https://github.githubassets.com/assets/platform-025c223913033b6d.webp",
+      "https://github.githubassets.com/assets/platform-dark-5652b3fee35ced8b.webp",
+      "https://github.githubassets.com/assets/copilot-200a1ebea10c78ed.webp",
+      "https://github.githubassets.com/assets/copilot-dark-16171b0d3080e70f.webp",
+      "https://github.githubassets.com/assets/changelog-f3cfe2d3a6b4818b.webp",
+      "https://github.githubassets.com/assets/changelog-dark-8aa733db00350e61.webp",
+      "https://github.githubassets.com/assets/universe-9af583553ea01049.webp",
+      "https://camo.githubusercontent.com/1074444c60d7352ce81568366f6b663ab30e270d1362ba63e3449cb64fe91e54/687474703a2f2f73756d6d65726669656c64732e696e666f2f6173736574732f7369676e61747572652f7369676e322e706e67"
+    ],
     "fullDescription": "",
     "detailsFiltered": true,
-    "detailsFetchedAt": "2026-11-29"
+    "detailsFetchedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T04:03:46.809Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-05-27",
+    "imagesFetchedAt": "2026-11-29"
   },
   {
     "id": "github-mcpe-c095a3243fad",
@@ -136095,13 +136140,25 @@
     "sourceType": "automatic",
     "createdAt": "2026-11-23",
     "sourceUpdatedAt": "2026-11-23",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://opengraph.githubassets.com/b9995bbca0dc7d433dd38f21229588810888ef77dacc54505661f378e101bcd7/Ven0m0/mcpe",
+    "galleryImages": [
+      "https://opengraph.githubassets.com/b9995bbca0dc7d433dd38f21229588810888ef77dacc54505661f378e101bcd7/Ven0m0/mcpe",
+      "https://github.githubassets.com/assets/platform-025c223913033b6d.webp",
+      "https://github.githubassets.com/assets/platform-dark-5652b3fee35ced8b.webp",
+      "https://github.githubassets.com/assets/copilot-200a1ebea10c78ed.webp",
+      "https://github.githubassets.com/assets/copilot-dark-16171b0d3080e70f.webp",
+      "https://github.githubassets.com/assets/changelog-f3cfe2d3a6b4818b.webp",
+      "https://github.githubassets.com/assets/changelog-dark-8aa733db00350e61.webp",
+      "https://github.githubassets.com/assets/universe-9af583553ea01049.webp"
+    ],
     "fullDescription": "BranchesTagsOpen more actions menuLatest commit History82 Commits82 CommitsFolders and filesNameNameLast commit messageLast commit date.claude.claude .github.github elytra_in_lavaelytra_in_lava no_bat_spawnno_bat_spawn quiet_ravagerquiet_ravager scriptsscripts silk_touch_dropsilk_touch_drop .gitignore.gitignore .oxfmtrc.json.oxfmtrc.json .oxlintrc.json.oxlintrc.json .pre-commit-config.yaml.pre-commit-config.yaml AGENTS.mdAGENTS.md Build-McAddon.ps1Build-McAddon.ps1 CLAUDE.mdCLAUDE.md PLAN.mdPLAN.md README.mdREADME.md cliff.tomlcliff.toml package.jsonpackage.json renovate.jsonrenovate.json Repository files navigationmcpe Three independent Minecraft Bedrock Edition packs. Each has its own folder, manifest, and UUIDs; any of them can be applied to a world without the others, and all can be enabled together. silk_touch_drop (behavior pack) — always drop exactly 1 of a block when broken, Silk Touch or not no_bat_spawn (behavior pack) — stop bats spawning naturally quiet_ravager (resource pack) — lower vanilla Ravager sounds to 20% volume Silk Touch Drops Behavior pack that changes vanilla break-drop behavior for a set of blocks: breaking any of them with any tool, including bare hand, always drops exactly 1 of the block itself. Silk Touch makes no difference. No other block, item, recipe, or vanilla behavior is changed. Covered blocks: All vanilla leaves (oak, spruce, birch, jungle, acacia, dark oak, mangrove, cherry, azalea, flowering azalea), vines, weeping vines, twisting vines Sculk family: sculk, sculk vein, sculk catalyst, sculk shrieker, sculk sensor, calibrated sculk sensor. The four non-sculk-block members normally drop nothing (experience only) without Silk Touch. Ice, packed ice, blue ice. Plain ice normally leaves water behind and drops nothing; this pack drops the ice block and leaves air, matching Silk Touch behavior. Turtle egg. A turtle egg block holds 1-4 eggs; this pack drops exactly 1 regardless of how many the block held, consistent with the one-drop rule applied everywhere else. Glass: plain glass, tinted glass, all 16 stained glass colors, plain glass pane, and all 16 stained glass pane colors. Normally these shatter without Silk Touch; this pack always drops exactly 1 of the block broken. Ender Chest: normally drops 8 obsidian without Silk Touch, or the chest itself with Silk Touch; this pack always drops exactly 1 minecraft:ender_chest regardless. Ender Chest interaction and per-player stored contents are untouched — the pack only affects the block-break moment. Supported Bedrock version 1.26.40.05 and newer (min_engine_version [1, 26, 40]). Uses the stable @minecraft/server 2.9.0 script module - no experimental toggles or Beta APIs required. Installation Copy the silk_touch_drop folder into your Bedrock development_behavior_packs directory (or import it as a .mcpack): %LOCALAPPDATA%\\Packages\\Microsoft.MinecraftUWP_8wekyb3d8bbwe\\LocalState\\games\\com.mojang\\development_behavior_packs\\silk_touch_drop Enabling in a world Create or open a world's settings. Under Behavior Packs, find Silk Touch Drops in the available list and activate it. No resource pack or experimental toggles are required. Works in existing survival worlds; no world conversion needed. Testing In a world with the pack active, break each covered block and confirm exactly 1 of itself drops each time: Bare hand Wooden pickaxe / shears (whichever is the vanilla tool for that block) Diamond tool with Silk Touch Diamond tool without Silk Touch Creative mode: block breaks instantly, drops nothing (matches vanilla creative behavior) Ender Chest specifically: place a few items in it, break it, place a new one, confirm the same items are still there (contents are stored per-player, not on the block, and are unaffected) Deliberately not covered Bee nests and beehives. A bee nest already drops itself with Silk Touch, and crucially it drops with the bees still inside. Because this pack works by cancelling the break and spawning a fresh item, it can only ever produce an empty nest — covering it would make the Silk Touch case strictly worse than vanilla. Any block whose value lives in its block entity data belongs in this category. Known limitations Breaking is implemented by cancelling the vanilla break and re-creating it in script, so the tool used takes no durability damage from breaking a covered block. Only covers player breaks. Explosions, pistons, and /setblock ... destroy do not fire the event this pack hooks, so they still use vanilla drop behavior. Ender Chests have very high blast resistance, so normal explosions (TNT, creepers) cannot break them regardless. No Bat Spawn Behavior pack that stops bats spawning naturally, via a data-driven spawn_rules/bat.json override with an empty conditions array — no script, no @minecraft/server dependency. Bat spawn eggs, /summon minecraft:bat, and monster spawners are unaffected; already-spawned bats are not removed. See no_bat_spawn/README.md for the full scope, installation, and testing steps. AboutMinecraft bedrock behavior packs/texture packsTopicsbedrock-addonmcpemcpe-addonminecraftminecraft-bedrock-moddingResourcesReadmeActivityStarsWatchersForks1 forkReport repositoryReleasesUsed byContributorsLanguages",
     "detailsFiltered": false,
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T03:18:33.520Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-23"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-23",
+    "imagesAttemptedAt": "2026-11-29T04:03:46.809Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-23",
+    "imagesFetchedAt": "2026-11-29"
   },
   {
     "id": "github-mc_be_lothlorien-bffa64d8011e",
@@ -136115,13 +136172,25 @@
     "sourceType": "automatic",
     "createdAt": "2026-11-28",
     "sourceUpdatedAt": "2026-11-28",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://repository-images.githubusercontent.com/1394658374/22a150c2-71fc-4058-bb88-6ea1250d2a7e",
+    "galleryImages": [
+      "https://repository-images.githubusercontent.com/1394658374/22a150c2-71fc-4058-bb88-6ea1250d2a7e",
+      "https://github.githubassets.com/assets/platform-025c223913033b6d.webp",
+      "https://github.githubassets.com/assets/platform-dark-5652b3fee35ced8b.webp",
+      "https://github.githubassets.com/assets/copilot-200a1ebea10c78ed.webp",
+      "https://github.githubassets.com/assets/copilot-dark-16171b0d3080e70f.webp",
+      "https://github.githubassets.com/assets/changelog-f3cfe2d3a6b4818b.webp",
+      "https://github.githubassets.com/assets/changelog-dark-8aa733db00350e61.webp",
+      "https://github.githubassets.com/assets/universe-9af583553ea01049.webp"
+    ],
     "fullDescription": "",
     "detailsFiltered": true,
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T03:18:33.454Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-28"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-28",
+    "imagesAttemptedAt": "2026-11-29T04:03:46.809Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-28",
+    "imagesFetchedAt": "2026-11-29"
   },
   {
     "id": "github-xray-plus-44b157e3ff04",
@@ -136135,13 +136204,28 @@
     "sourceType": "automatic",
     "createdAt": "2026-07-12",
     "sourceUpdatedAt": "2026-07-12",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://opengraph.githubassets.com/a925fb9539e745796a279129a57fbee291fb8240e9458e7126f7afae189bc9c2/Hawariii/xray-plus",
+    "galleryImages": [
+      "https://opengraph.githubassets.com/a925fb9539e745796a279129a57fbee291fb8240e9458e7126f7afae189bc9c2/Hawariii/xray-plus",
+      "https://github.githubassets.com/assets/platform-025c223913033b6d.webp",
+      "https://github.githubassets.com/assets/platform-dark-5652b3fee35ced8b.webp",
+      "https://github.githubassets.com/assets/copilot-200a1ebea10c78ed.webp",
+      "https://github.githubassets.com/assets/copilot-dark-16171b0d3080e70f.webp",
+      "https://github.githubassets.com/assets/changelog-f3cfe2d3a6b4818b.webp",
+      "https://github.githubassets.com/assets/changelog-dark-8aa733db00350e61.webp",
+      "https://github.githubassets.com/assets/universe-9af583553ea01049.webp",
+      "https://camo.githubusercontent.com/1a90a49060fde31a4f616e6aaa1e70671b1e3751a62e57acd6c61905db26fdce/68747470733a2f2f6d656469612e666f72676563646e2e6e65742f6174746163686d656e74732f313439352f3139312f696d675f32303236303132365f3139323233385f3330342e6a7067",
+      "https://camo.githubusercontent.com/dfd95e455f9b7a34130ea1b6422e390745257fa56333a31512cdf92aa9d010ca/68747470733a2f2f6d656469612e666f72676563646e2e6e65742f6174746163686d656e74732f313439352f3139322f696d675f32303236303132365f3139323232375f3733332e6a7067",
+      "https://camo.githubusercontent.com/30a8d61641543671ef831c6bdc03981cdddb7acaa99d05e6a7bed7c04a903885/68747470733a2f2f6d656469612e666f72676563646e2e6e65742f6174746163686d656e74732f313439352f3139332f696d675f32303236303132365f3139323231385f3735332e6a7067"
+    ],
     "fullDescription": "BranchesTagsOpen more actions menuLatest commit History3 Commits3 CommitsFolders and filesNameNameLast commit messageLast commit datexrayxray CHANGELOG.mdCHANGELOG.md README.mdREADME.md Repository files navigationX-ray plus+ by Aizhu This resource pack makes underground ores easy to find by turning most underground blocks transparent while keeping all ores clearly visible with outlines. Without night vision (Smooth Lighting OFF + Brightness 100%) With night vision With block outlines Features Transparent stone, deepslate, and underground blocks All ores remain visible and easy to identify with outlines Supports overworld and underground mining Optimized for mobile devices Safe to use with achievements enabled Performance Optimized for MCPE and low-end devices. No heavy shaders or scripts, ensuring smooth gameplay without significant FPS drops. Notes Resource pack only (no behavior pack required) Best used for mining and exploration Use responsibly on multiplayer servers Supported Versions Minecraft Bedrock Edition (MCPE/BE) Official/patch Version 1.21+ Support me YouTube: @siaizhu TikTok: @siiaizhu Donate: Sociabuzz Ko-fi Discord Community: Coming Soon More addons and texture packs: https://legacy.curseforge.com/members/aizhu/projects If you enjoy this addon, consider following me on CurseForge so you don't miss future updates and new projects. AboutClean outline X-Ray texture pack for Minecraft Bedrock. Easier mining while staying survival-friendlywww.curseforge.com/minecraft-bedrock/texture-packs/x-ray-plus-plusTopicsmcbemcpeminecraftminecraft-pommresources-packtexture-packxrayResourcesReadmeActivityStarsWatchersForks0 forksReport repositoryReleasesPackagesContributors",
     "detailsFiltered": false,
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T03:18:33.430Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-07-12"
+    "detailsAttemptedSourceUpdatedAt": "2026-07-12",
+    "imagesAttemptedAt": "2026-11-29T04:03:46.809Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-07-12",
+    "imagesFetchedAt": "2026-11-29"
   },
   {
     "id": "github-Hovac-Texture-Pack-09ce25c7767a",
@@ -136155,13 +136239,25 @@
     "sourceType": "automatic",
     "createdAt": "2026-05-28",
     "sourceUpdatedAt": "2026-05-28",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://opengraph.githubassets.com/f8f80253c5ae2d16457e531612254a9d190b150f426092f45aa6e5e982dff76a/P4pawan/Hovac-Texture-Pack",
+    "galleryImages": [
+      "https://opengraph.githubassets.com/f8f80253c5ae2d16457e531612254a9d190b150f426092f45aa6e5e982dff76a/P4pawan/Hovac-Texture-Pack",
+      "https://github.githubassets.com/assets/platform-025c223913033b6d.webp",
+      "https://github.githubassets.com/assets/platform-dark-5652b3fee35ced8b.webp",
+      "https://github.githubassets.com/assets/copilot-200a1ebea10c78ed.webp",
+      "https://github.githubassets.com/assets/copilot-dark-16171b0d3080e70f.webp",
+      "https://github.githubassets.com/assets/changelog-f3cfe2d3a6b4818b.webp",
+      "https://github.githubassets.com/assets/changelog-dark-8aa733db00350e61.webp",
+      "https://github.githubassets.com/assets/universe-9af583553ea01049.webp"
+    ],
     "fullDescription": "BranchesTagsOpen more actions menuLatest commit History9 Commits9 CommitsFolders and filesNameNameLast commit messageLast commit datesrcsrc .gitattributes.gitattributes LICENSELICENSE README.mdREADME.md Texture pack installer.batTexture pack installer.bat Repository files navigationHovac-Texture-Pack A custom Minecraft Bedrock Edition (MCBE) texture pack designed for a unique gameplay experience. 📁 Repository Structure src/: Contains the core pack files (manifest, icon, and textures). particles/: Custom particle effects. 🚀 Installation Use the Texture pack installer.bat Activate the pack in Settings > Global Resources. ✨ Features High-fidelity textures Custom UI elements Optimized for performance 🛠️ Development If you want to contribute or modify the pack: Clone the repo: git clone https://github.com/P4pawan/Hovac-Texture-Pack.git Make your changes in the /src folder. Test in-game using the \"Development Resource Packs\" folder. Created with ❤️ by [SweatyHovac] AboutHovac's texture pack for MCBE + MCPE with custom UI, sfx and font.ResourcesReadmeMIT licenseActivityStarsWatchersForks0 forksReport repositoryReleasesPackagesContributorsLanguages",
     "detailsFiltered": false,
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T03:18:33.408Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-05-28"
+    "detailsAttemptedSourceUpdatedAt": "2026-05-28",
+    "imagesAttemptedAt": "2026-11-29T04:03:46.809Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-05-28",
+    "imagesFetchedAt": "2026-11-29"
   },
   {
     "id": "github-Tessera-a229edf2e992",
@@ -136175,13 +136271,25 @@
     "sourceType": "automatic",
     "createdAt": "2026-11-25",
     "sourceUpdatedAt": "2026-11-25",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://opengraph.githubassets.com/03da0f3b3e6a118581c99890e97c54de2ff89bd735c34927b2e1d417a57ad4c0/AFAlimru/Tessera",
+    "galleryImages": [
+      "https://opengraph.githubassets.com/03da0f3b3e6a118581c99890e97c54de2ff89bd735c34927b2e1d417a57ad4c0/AFAlimru/Tessera",
+      "https://github.githubassets.com/assets/platform-025c223913033b6d.webp",
+      "https://github.githubassets.com/assets/platform-dark-5652b3fee35ced8b.webp",
+      "https://github.githubassets.com/assets/copilot-200a1ebea10c78ed.webp",
+      "https://github.githubassets.com/assets/copilot-dark-16171b0d3080e70f.webp",
+      "https://github.githubassets.com/assets/changelog-f3cfe2d3a6b4818b.webp",
+      "https://github.githubassets.com/assets/changelog-dark-8aa733db00350e61.webp",
+      "https://github.githubassets.com/assets/universe-9af583553ea01049.webp"
+    ],
     "fullDescription": "BranchesTagsOpen more actions menuLatest commit History2 Commits2 CommitsFolders and filesNameNameLast commit messageLast commit date.github/workflows.github/workflows docsdocs include/Tesserainclude/Tessera packspacks srcsrc third_party/chunkerthird_party/chunker toolstools .gitignore.gitignore CHANGELOG.mdCHANGELOG.md COPYINGCOPYING LICENSELICENSE README.mdREADME.md THIRD_PARTY_NOTICES.mdTHIRD_PARTY_NOTICES.md lip.tomllip.toml manifest.jsonmanifest.json xmake.luaxmake.lua Repository files navigationTessera LeviLamina client mod for Minecraft Bedrock (1.26.60, Windows): resource packs can use the Java Edition resource pack format for blocks and items — block states, 3D models, OptiFine connected textures and CIT, 1.21.4 item definitions, labPBR — on top of everything they already do as Bedrock packs. Guide (what it can do, how it works, making packs, tool, API): English · 简体中文 · 繁體中文 More: API reference · roadmap · research notes Build export PATH=\"/path/to/LLVM-22/bin:$PATH\" # clang-cl from LLVM 22 xmake f -a x64 -m release -p windows -y xmake build Tessera # the mod -> bin/Tessera/ xmake build tessera_tool # the pack tool -> build/windows/x64/release/tessera-tool.exe Low-level rules (state_textures.json) Besides Java-format assets, a pack can also give Tessera rules directly in state_textures.json at its root (Bedrock state names, texture names from terrain_texture.json): { \"format_version\": 1, \"rules\": [ { \"block\": \"redstone_wire\", \"when\": { \"redstone_signal\": \"1..15\" }, \"on\": [\"north\", \"south\", \"east\", \"west\"], \"replace\": { \"redstone_dust_line\": \"my_dust_climb_p{redstone_signal}\" }, \"tint\": \"none\" } ] } Field Meaning block Block name or list (minecraft: optional) when State conditions: number, true/false, string, range \"a..b\", or a list of these; computed states (tessera:…) and other mods' keys too on Where the quad sits in the block cell: bottom, top, north, south, east, west, side, center replace Source texture → target texture (name#1 picks an array entry, {state} is replaced by the value); \"*\" / \"*:<face>\" replace by face position rotation { \"x\": 90, \"y\": 180 }: Java-style rotation for \"*:<face>\" keys tint keep (default), none, or #RRGGBB The first matching rule wins for each quad. Details: docs/api.md. AboutJava resource pack features for Minecraft Bedrock: block states, 3D models, connected textures (OptiFine CTM), CIT, 1.21.4 item definitions and labPBR, read straight from Java-format files in Bedrock packs. LeviLamina library mod.ResourcesReadmeActivityStarsWatchersForks0 forksReport repositoryReleasesPackagesContributorsLanguages",
     "detailsFiltered": false,
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T03:18:33.494Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-25"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-25",
+    "imagesAttemptedAt": "2026-11-29T04:03:46.809Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-25",
+    "imagesFetchedAt": "2026-11-29"
   },
   {
     "id": "github-Vantage-8c6788818e4d",
@@ -136195,13 +136303,25 @@
     "sourceType": "automatic",
     "createdAt": "2026-11-25",
     "sourceUpdatedAt": "2026-11-25",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://opengraph.githubassets.com/a4930417a6e1041505439fa347b9228b2c50cd472e85f8ead7c21031fc44529e/Draco12191712-VivaanBobade/Vantage",
+    "galleryImages": [
+      "https://opengraph.githubassets.com/a4930417a6e1041505439fa347b9228b2c50cd472e85f8ead7c21031fc44529e/Draco12191712-VivaanBobade/Vantage",
+      "https://github.githubassets.com/assets/platform-025c223913033b6d.webp",
+      "https://github.githubassets.com/assets/platform-dark-5652b3fee35ced8b.webp",
+      "https://github.githubassets.com/assets/copilot-200a1ebea10c78ed.webp",
+      "https://github.githubassets.com/assets/copilot-dark-16171b0d3080e70f.webp",
+      "https://github.githubassets.com/assets/changelog-f3cfe2d3a6b4818b.webp",
+      "https://github.githubassets.com/assets/changelog-dark-8aa733db00350e61.webp",
+      "https://github.githubassets.com/assets/universe-9af583553ea01049.webp"
+    ],
     "fullDescription": "",
     "detailsFiltered": true,
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T03:18:33.387Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-25"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-25",
+    "imagesAttemptedAt": "2026-11-29T04:03:46.809Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-25",
+    "imagesFetchedAt": "2026-11-29"
   },
   {
     "id": "github-yasuflatland-ride-minecraft-194b442f223a",
@@ -136215,13 +136335,37 @@
     "sourceType": "automatic",
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://opengraph.githubassets.com/29e980142f42b08e11568281e83e169472f736b5520a869913ecd3f5b8879b1a/yasuflatland-lf/yasuflatland-ride-minecraft",
+    "galleryImages": [
+      "https://opengraph.githubassets.com/29e980142f42b08e11568281e83e169472f736b5520a869913ecd3f5b8879b1a/yasuflatland-lf/yasuflatland-ride-minecraft",
+      "https://github.githubassets.com/assets/platform-025c223913033b6d.webp",
+      "https://github.githubassets.com/assets/platform-dark-5652b3fee35ced8b.webp",
+      "https://github.githubassets.com/assets/copilot-200a1ebea10c78ed.webp",
+      "https://github.githubassets.com/assets/copilot-dark-16171b0d3080e70f.webp",
+      "https://github.githubassets.com/assets/changelog-f3cfe2d3a6b4818b.webp",
+      "https://github.githubassets.com/assets/changelog-dark-8aa733db00350e61.webp",
+      "https://github.githubassets.com/assets/universe-9af583553ea01049.webp",
+      "https://github.com/yasuflatland-lf/yasuflatland-ride-minecraft/raw/main/packs/yasu_ride_rp/pack_icon.png",
+      "https://camo.githubusercontent.com/cd0aead44e2f301f8ff75a58a9c18b72f9df80cbbd71088b1f60f469555e9f35/68747470733a2f2f696d672e736869656c64732e696f2f636f6465636f762f632f6769746875622f79617375666c61746c616e642d6c662f79617375666c61746c616e642d726964652d6d696e6563726166742f6d61696e3f6c6162656c3d616c6c253230636f6465266c6f676f3d636f6465636f76",
+      "https://camo.githubusercontent.com/14b010fbbff29ae020b529852c65be103d62022c3dd2d9b68d4e56fd2bf14af2/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f64796e616d69632f6a736f6e3f75726c3d68747470732533412532462532466170692e636f6465636f762e696f253246617069253246763225324667697468756225324679617375666c61746c616e642d6c662532467265706f7325324679617375666c61746c616e642d726964652d6d696e656372616674253246636f6d706f6e656e74732532462533466272616e63682533446d61696e2671756572793d253234253542302535442e636f766572616765267375666669783d253235266c6162656c3d646f6d61696e253230616e642532306170706c69636174696f6e266c6f676f3d636f6465636f7626636f6c6f723d627269676874677265656e",
+      "https://camo.githubusercontent.com/f0cb8ba13592d31161791daf5df230b9e7c063b00e304ac5a2f0661e7e2c8a57/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4c6963656e73652d4d49542d626c75652e737667",
+      "https://github.com/yasuflatland-lf/yasuflatland-ride-minecraft/raw/main/docs/images/suv-front-left.png",
+      "https://github.com/yasuflatland-lf/yasuflatland-ride-minecraft/raw/main/docs/images/suv-flying-headlights.png",
+      "https://github.com/yasuflatland-lf/yasuflatland-ride-minecraft/raw/main/docs/images/suv-side.png",
+      "https://github.com/yasuflatland-lf/yasuflatland-ride-minecraft/raw/main/docs/images/suv-submarine-rear.png",
+      "https://github.com/yasuflatland-lf/yasuflatland-ride-minecraft/raw/main/docs/images/sportsboat-afloat.png",
+      "https://github.com/yasuflatland-lf/yasuflatland-ride-minecraft/raw/main/docs/images/sportsboat-headlights.png",
+      "https://github.com/yasuflatland-lf/yasuflatland-ride-minecraft/raw/main/docs/images/sportsboat-side.png",
+      "https://github.com/yasuflatland-lf/yasuflatland-ride-minecraft/raw/main/docs/images/sportsboat-rear.png"
+    ],
     "fullDescription": "",
     "detailsFiltered": true,
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T03:18:33.557Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T04:03:46.809Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesFetchedAt": "2026-11-29"
   },
   {
     "id": "github-minecraft-1b2d8fac49df",
@@ -136235,13 +136379,25 @@
     "sourceType": "automatic",
     "createdAt": "2026-11-24",
     "sourceUpdatedAt": "2026-11-24",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://opengraph.githubassets.com/daba4074b04ecf9adf168800bcb1acf9e5c1abe1c002619b1d3c06b76ecbb4b6/Vega-Me/minecraft",
+    "galleryImages": [
+      "https://opengraph.githubassets.com/daba4074b04ecf9adf168800bcb1acf9e5c1abe1c002619b1d3c06b76ecbb4b6/Vega-Me/minecraft",
+      "https://github.githubassets.com/assets/platform-025c223913033b6d.webp",
+      "https://github.githubassets.com/assets/platform-dark-5652b3fee35ced8b.webp",
+      "https://github.githubassets.com/assets/copilot-200a1ebea10c78ed.webp",
+      "https://github.githubassets.com/assets/copilot-dark-16171b0d3080e70f.webp",
+      "https://github.githubassets.com/assets/changelog-f3cfe2d3a6b4818b.webp",
+      "https://github.githubassets.com/assets/changelog-dark-8aa733db00350e61.webp",
+      "https://github.githubassets.com/assets/universe-9af583553ea01049.webp"
+    ],
     "fullDescription": "BranchesTagsOpen more actions menuLatest commit History12 Commits12 CommitsFolders and filesNameNameLast commit messageLast commit datetexture-packstexture-packs .gitignore.gitignore README.mdREADME.md Repository files navigationMinecraft Minecraft projects (Bedrock / PE). texture-packs/ — Bedrock resource packs (.mcpack) AboutMinecraft projects (Bedrock texture packs, etc.)ResourcesReadmeActivityStarsWatchersForks0 forksReport repositoryReleasesPackagesContributorsLanguages",
     "detailsFiltered": false,
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T03:22:49.652Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-24"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-24",
+    "imagesAttemptedAt": "2026-11-29T04:03:46.809Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-24",
+    "imagesFetchedAt": "2026-11-29"
   },
   {
     "id": "github-HUD-Suite-4fd7a25d8dbf",
@@ -136255,13 +136411,25 @@
     "sourceType": "automatic",
     "createdAt": "2026-11-23",
     "sourceUpdatedAt": "2026-11-23",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://opengraph.githubassets.com/e4b21c1a9a02ccc0583cf4afa3f65fca3c0bc8b1945dba96b4f3764bb366d58c/Eabusham2/HUD-Suite",
+    "galleryImages": [
+      "https://opengraph.githubassets.com/e4b21c1a9a02ccc0583cf4afa3f65fca3c0bc8b1945dba96b4f3764bb366d58c/Eabusham2/HUD-Suite",
+      "https://github.githubassets.com/assets/platform-025c223913033b6d.webp",
+      "https://github.githubassets.com/assets/platform-dark-5652b3fee35ced8b.webp",
+      "https://github.githubassets.com/assets/copilot-200a1ebea10c78ed.webp",
+      "https://github.githubassets.com/assets/copilot-dark-16171b0d3080e70f.webp",
+      "https://github.githubassets.com/assets/changelog-f3cfe2d3a6b4818b.webp",
+      "https://github.githubassets.com/assets/changelog-dark-8aa733db00350e61.webp",
+      "https://github.githubassets.com/assets/universe-9af583553ea01049.webp"
+    ],
     "fullDescription": "BranchesTagsOpen more actions menuLatest commit History6 Commits6 CommitsFolders and filesNameNameLast commit messageLast commit date.github/workflows.github/workflows packspacks teststests .gitignore.gitignore LICENSELICENSE README.mdREADME.md build.pybuild.py readout_entity.pyreadout_entity.py requirements.txtrequirements.txt Repository files navigationHUD Suite A Minecraft Bedrock resource pack that lets you resize chat and captions, shows an FPS and CPS counter, and adds a HUD Editor button to the pause menu. It works alongside UI Utils and Déesse UI. Download: latest release File What it is HUDSuite_v3_3.mcpack Everything in one resource pack: chat/captions resize, HUD Editor, FPS + CPS. HUDSuite_v3_3.mcaddon The same pack plus an optional behavior pack that adds a second, script-counted CPS line. Features Each feature below is written the way it was asked for, followed by how the pack does it. \"A GUI that lets me resize chat diagonally, vertically or horizontally, from the top right, top or right\" Pause → HUD Editor shows a fullscreen preview of your chat box. Drag the bar under the box to change its width and the bar beside it to change its height. Change both and the box grows diagonally from its corner. Bedrock pins the chat at its top-left corner. To resize it without moving it, the right edge sets the width, the bottom edge sets the height, and the bottom-right corner moves when you change both. \"Make chat not move, only resize\" Chat stays where the game puts it. The pack only changes its maximum width and height ($g_chat_max); its position is never touched. \"Corner resize of the chat box and right side width resize and height, EXACTLY like resizing an image or text box in Google Slides, but only from the right side for width\" The chat preview grows from its top-left corner, like dragging a corner handle in Google Slides. Width is changed from the right side only, and height from the bottom. \"If there's no drag way, have a slider that's parallel with the edge and the select point lines up\" Bedrock's UI can't report where a drag ended, so each edge has a bar that runs along it. The bar's handle sits on the box's edge, so dragging the handle drags the edge. \"Captions resize like chat. Captions are bottom right; captions only change width\" The gold box in the editor is the captions preview, anchored bottom-right like in game. Its bar changes width only, and the handle lines up with the box's left edge ($g_cap_size). \"Make the resize generate a preview, make the preview box fullscreen, outline the chat and captions, and show all the counters, not just FPS\" The editor fills the whole screen. Chat (blue) and captions (gold) are drawn at their real screen positions with outlines, and they update live as you drag. The counter preview shows both lines, FPS 60 and CPS 8. \"Add an FPS counter and a CPS counter\" FPS: worked out from the game's frame time, smoothed and updated 4 times a second. CPS: arm swings started in the last second, counting hits and air clicks, up to 20. Both are drawn by the HUD paper doll, so they work with the resource pack alone and need no behavior pack. The .mcaddon adds an optional second CPS line that the game's script engine counts. \"Drag around the counters with a snap to areas (detect the mouse position and move the counter until you release the click)\" The editor has a 3×3 grid of snap spots (top-left … bottom-right). A preview of FPS 60 / CPS 8 jumps to the spot you pick. You can fine-tune it with the Move left/right and Move down/up sliders in the gear menu. Bedrock never tells a pack where the mouse let go, so a free drag can't move the real counter or be saved. That's why it uses snap spots (see Known limits). \"A default button\" Default in the editor shows the default layout and the default value of every setting. \"Scale text size as an option, with a button to toggle scaling the chat text\" Chat text: the editor's text slider previews the size ($g_chat_text). The on/off switch is $g_chat_text_custom in the config file. true makes chat use that size, and false (the default) keeps the game's own Chat Settings → Font Size. FPS/CPS text: the Text size slider in the gear menu (50–200 %). \"Put the HUD button on the pause menu, as its own menu like Déesse UI, with the coordinate values shown\" Press Esc and the HUD Editor button is at the top left. It opens a separate full-screen editor. The panel at the top right shows the exact value of every setting so you can copy it. \"Save the values in the pack config button when loading in\" The FPS/CPS settings live in the pack's own settings menu. Open Settings → Global Resources → HUD Suite → gear icon. The game saves these for you: Show FPS / CPS readout Show FPS Show CPS Text size % Move left / right Move down / up \"Persistence via a JSON file, or dump it into a log and read the log\" Chat size, captions size and the counter's screen corner are saved in ui/_global_variables.json inside the pack (see Saving). The game only lets the player model read the gear menu settings, and the menus and HUD layout can't read them, so these sizes have to go in the file. Packs can't write files or logs, so you copy the editor's values into it once. \"Add a v# to the name\" The pack shows as HUD Suite v3.3 in Global Resources. New versions keep the same pack ID, so they replace the old one instead of piling up copies. \"Compatible with UI Utils and Déesse UI, latest GDK version, one resource pack\" Every UI change is a small merge rather than a whole-file replacement: chat max size, captions size, an opt-in chat text size, and the paper doll's spot and size. That lets it stack with UI Utils and Déesse UI. Built for the current Bedrock (min engine 1.21.130; the behavior pack uses @minecraft/server 2.5.0). The config path under Saving is the one used by the current Windows (GDK) version. Everything except the optional script CPS line is in a single .mcpack. Install Open the .mcpack (or .mcaddon) to import it. Go to Settings → Global Resources, activate HUD Suite v3.3, and put it above UI Utils / Déesse UI. Make sure Settings → Video → Hide Paperdoll is off, because the FPS/CPS counter is drawn by the paper doll. (.mcaddon only, optional) Go to World → Edit → Behavior Packs and add HUD Suite v3.3 - CPS for the script-counted CPS line. Using it What Where Resize chat / captions, pick the counter spot, preview text size, Default Esc → HUD Editor FPS/CPS on/off, text size, move left/right/up/down (saved automatically) Settings → Global Resources → HUD Suite → gear Keep chat/captions sizes and the counter's corner Config file (below) Saving Copy the values shown in the editor into: %appdata%\\Minecraft Bedrock\\users\\shared\\games\\com.mojang\\resource_packs\\<HUD Suite folder>\\ui\\_global_variables.json Key Meaning Default $g_chat_max chat width, max height [\"100%\", \"50%\"] $g_chat_text_custom true = use $g_chat_text instead of the game's font size false $g_chat_text chat text size 1.0 $g_cap_size captions width [\"30%\", \"100%\"] $g_fc_show FPS/CPS area on/off true $g_fc_anchor FPS/CPS screen spot \"top_left\" $g_fc_offset FPS/CPS offset [15, 15] $g_fc_size paper doll frame size [15, 15] $g_cnt_anchor / $g_cnt_offset / $g_cnt_scale spot and size of the optional script CPS line \"top_right\" / [-6, 6] / 0.9 Restart the game (or re-enter the world) to apply. To reset, put the defaults back. Known limits No free drag that saves. Bedrock's UI never reports where something was dragged, so counter spots snap to a grid and edges use bars. Packs can't write files. Nothing in-game can save to the config file, so editor values are copied by hand. The gear menu settings are the one thing the game saves for you. CPS ceiling. CPS is counted from arm swings, the same signal other CPS/keystroke packs use. If your game ignores a click while the previous swing is still in its first half, very fast clicking reads about 6 CPS. Paper doll. In the HUD, the paper doll is replaced by the counter. Your player looks normal everywhere else. A pack that also replaces player.entity.json will conflict, and whichever pack is higher in the list wins. Script CPS line only runs in worlds where you can add behavior packs, not on servers you don't run. Build from source packs/ holds the generated pack source; build.py generates it and the release files. pip install -r requirements.txt # Pillow (pinned) python build.py # -> packs/HUDSuite_RP, packs/HUDSuite_BP, dist/*.mcpack, dist/*.mcaddon build.py patches the vanilla player.entity.json. It downloads that file once from Mojang/bedrock-samples (pinned to v1.26.60.5) into vanilla/. File Purpose build.py manifests and pack settings, HUD overrides, pause-menu HUD Editor, config defaults, CPS script, checks, packaging readout_entity.py FPS/CPS readout: pixel font, 13 pre-shifted geometries, render controller, Molang tests/ Molang interpreter + readout tests, CPS script test .github/workflows/release.yml builds from source, tests, and publishes a release (see Releasing) Tests python tests/test_readout_settings.py # gear menu settings: on/off, FPS/CPS toggles, size, move python tests/test_readout_fps_cps.py # FPS 30-240, CPS 1-20, drop to 0, digit rendering node tests/cps_script/test.mjs # behavior pack CPS script against a mock @minecraft/server python tests/check_packs_in_sync.py # after build.py: committed packs/ matches the source Releasing Releases are built from source by GitHub Actions: Set the new version in build.py (VER = [major, minor, patch]), then run python build.py and commit packs/. Go to Actions → Release → Run workflow. The workflow builds the .mcpack and .mcaddon from source, runs the tests, and publishes a release tagged v<version> with both files attached. It has three options: notes: extra text added to the release notes. overwrite: if that version is already released, replace its files. dry_run: build and test only. The files go to the run's artifacts instead of a release. License MIT. Credits Title \"preserved text\" pattern from LeGend077/json-ui-examples (MIT). The paper-doll FPS/CPS technique was studied in Modules+ and OpenQuasar. The implementation, font and models here are original. Search keywords (ignore) hud-suite, minecraft, minecraft-bedrock, resource-pack, behavior-pack, mcpack, mcaddon, hud, hud-editor, json-ui, molang, fps-counter, cps-counter, chat-resize, caption-resize, text-scaling, pause-menu, paper-doll, snap-grid, ui-settings, ui-utils, deesse-ui, global-resources, manual-configuration, minecraft-scripting, python, pillow, pixel-font, render-controller, pack-generator AboutMinecraft Bedrock resource pack: resize chat & captions, FPS + CPS counter, and a HUD Editor button on the pause menu. Works with UI Utils & Déesse UI.Topicsbedrock-addonbedrock-editionbehavior-packcaptionschat-uicps-counterfps-counterhudhud-editorjson-uimcaddonmcpackmcpeminecraftminecraft-bedrockminecraft-resource-packminecraft-script-apimolangresource-packtexture-packResourcesReadmeMIT licenseActivityStarsWatchersForks0 forksReport repositoryReleasesPackagesContributorsLanguages",
     "detailsFiltered": false,
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T03:22:49.390Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-23"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-23",
+    "imagesAttemptedAt": "2026-11-29T04:03:46.809Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-23",
+    "imagesFetchedAt": "2026-11-29"
   },
   {
     "id": "github-bedrock-race-minimap-bf863385d44a",
@@ -136275,13 +136443,26 @@
     "sourceType": "automatic",
     "createdAt": "2026-11-23",
     "sourceUpdatedAt": "2026-11-23",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://opengraph.githubassets.com/b5b5ee897c511e7a4329247a8d7a22a27940bb508b5c9c54bfbca09d8a3844c9/RetireX-Online/bedrock-race-minimap",
+    "galleryImages": [
+      "https://opengraph.githubassets.com/b5b5ee897c511e7a4329247a8d7a22a27940bb508b5c9c54bfbca09d8a3844c9/RetireX-Online/bedrock-race-minimap",
+      "https://github.githubassets.com/assets/platform-025c223913033b6d.webp",
+      "https://github.githubassets.com/assets/platform-dark-5652b3fee35ced8b.webp",
+      "https://github.githubassets.com/assets/copilot-200a1ebea10c78ed.webp",
+      "https://github.githubassets.com/assets/copilot-dark-16171b0d3080e70f.webp",
+      "https://github.githubassets.com/assets/changelog-f3cfe2d3a6b4818b.webp",
+      "https://github.githubassets.com/assets/changelog-dark-8aa733db00350e61.webp",
+      "https://github.githubassets.com/assets/universe-9af583553ea01049.webp",
+      "https://github.com/RetireX-Online/bedrock-race-minimap/raw/main/docs/preview.png"
+    ],
     "fullDescription": "BranchesTagsOpen more actions menuLatest commit History1 Commit1 CommitFolders and filesNameNameLast commit messageLast commit datedocsdocs patchpatch pmmp/MinimapExamplepmmp/MinimapExample resource_packresource_pack toolstools .gitattributes.gitattributes .gitignore.gitignore LICENSELICENSE NOTICENOTICE README.en.mdREADME.en.md README.mdREADME.md Repository files navigationbedrock-race-minimap 마인크래프트 베드락 서버에서 HUD에 실시간 미니맵을 띄우는 방법입니다. 리소스팩과 서버 패킷 두 가지만 씁니다. RetireX Online의 카트 레이싱 경주 미니맵 기술을 떼어 내 정리했습니다. 트랙 지도 위에 자기 화살표와 다른 레이서 점 최대 7개를 그리고, 초당 5번 갱신해도 화면에서는 끊김 없이 움직입니다. English README 위 그림은 예시 텍스처로 만든 합성 그림입니다. 게임 캡처가 아닙니다. 어떻게 그리나 (GeoUI) JSON UI 이미지가 아니라 \"GeoUI\" 기법으로 그립니다. HUD에 자기 플레이어 모델을 그리는 렌더러(live_player_renderer)를 작게 하나 둡니다. 플레이어 모델에 지도 판과 마커 뼈를 몸에서 멀리 떨어진 곳(피벗 높이 140)에 덧붙입니다. 이 렌더러가 그것을 HUD 위에 그립니다. 서버는 보는 사람 자기 플레이어 엔티티의 속성(정수 14개)만 바꿔 보냅니다. 클라이언트의 Molang이 매 프레임 값을 풀고 보간해서 마커를 옮깁니다. 자세한 원리는 docs/how-it-works.md에 있습니다. 렌더러 원점 기법은 Au12jp/GeouiStudio(Apache-2.0)에서 배웠습니다. 들어 있는 것 경로 내용 resource_pack/ 예시 리소스팩: HUD 패널, 지오메트리, 애니메이션, 렌더 컨트롤러, 예시 지도·마커 텍스처 patch/player_entity_patch.json 바닐라 player.entity.json에 덧붙일 부분. 엔티티 파일이 아니므로 팩 밖에 둡니다. tools/patch_player_entity.php 바닐라 player.entity.json에 위 패치를 합치는 도구 pmmp/MinimapExample/ PocketMine-MP 5 예시 플러그인 docs/ 원리, 서버 프로토콜, PMMP, 다른 구동기, 지도 그림 tools/build_example.mjs, tools/generate_textures.mjs 예시 리소스팩 JSON과 텍스처를 다시 만드는 스크립트(Node 18 이상, 의존성 없음) 서버 소스 코드는 들어 있지 않습니다. 대신 어떤 서버 소프트웨어에서든 따라 할 수 있게 패킷 수준으로 설명합니다. 빠른 시작 (PocketMine-MP) 리소스팩 만들기 Mojang bedrock-samples에서 대상 클라이언트 버전의 resource_pack/entity/player.entity.json을 받습니다. Mojang 파일이라 이 레포에는 넣지 않았습니다. 실행합니다. php tools/patch_player_entity.php path/to/vanilla/player.entity.json resource_pack/entity/player.entity.json resource_pack 폴더의 내용물을 zip(또는 .mcpack)으로 묶습니다. manifest.json이 zip 맨 위에 있어야 합니다. zip을 서버 resource_packs/에 넣고, resource_packs.yml의 resource_stack에 적은 뒤 force_resources: true로 둡니다. PocketMine-MP 5는 폴더째인 팩을 읽지 않습니다. 플러그인 넣기: pmmp/MinimapExample을 phar로 묶어 서버 plugins/에 넣습니다. 폴더째 쓰려면 DevTools가 필요합니다. 설정: 처음 켜면 생기는 plugin_data/MinimapExample/config.yml에서 world(지도 그림의 월드)와 bounds(지도가 덮는 영역)를 맞춥니다. 켜기: 그 월드에서 /minimap on을 칩니다. 켠 사람들끼리 서로 지도에 보입니다(최대 8명). 더 자세한 것은 docs/pmmp.md를 보세요. BDS, Go, Nukkit 계열 등은 docs/other-engines.md에 있습니다. 서버가 해야 할 일 (요약) 할 일 방법 속성 스키마 알리기 StartGame의 player property data(playerActorProperties)에 minimap:* 속성 목록을 넣습니다. 이게 없으면 아무것도 안 그려지고 오류도 나지 않습니다. 대부분의 서드파티 서버(PocketMine-MP 포함)는 이 칸을 비워 보냅니다. 값 보내기 보는 사람 자기 플레이어 runtime id로 SetActorData(synced properties만, 바뀐 것만)를 4틱마다 보냅니다. HUD 켜고 끄기 보이지 않는 제목 표식 §m§i§n§i§m§a§p를 보내면 켜집니다. 끌 때는 minimap:enabled를 0으로 보내고 제목과 제목 시간 설정을 초기화합니다. 속성 표, 위치 압축 공식, 주의점은 docs/protocol.md에 있습니다. 한계와 주의 칸은 8개입니다(자기 1 + 다른 사람 7). 늘리려면 지오메트리, 애니메이션, 속성을 같이 늘려야 합니다(tools/build_example.mjs의 SLOTS). 엔티티 속성은 최대 32개라 22칸까지입니다. 지도는 최대 32장(minimap:map 0~31)입니다. 렌더러 조건이 \"UI 안의 자기 플레이어\"라서, 미니맵이 켜진 동안 인벤토리 같은 다른 UI의 자기 미리보기에도 미니맵 뼈가 그려질 수 있습니다. 투명화 효과를 받으면 이 렌더러가 플레이어를 그리지 않아 미니맵도 사라집니다. 확인한 범위 예시 플러그인: PHP 문법 검사, 인코더 시험, PocketMine-MP 5.44.3 기준 PHPStan 레벨 8, PocketMine-MP 5.44.3 서버에서 로드·활성화 패킷: PocketMine-MP 자체 패킷 클래스로 스키마 NBT와 SetActorData를 인코딩했다가 되읽기 예시 리소스팩: 클라이언트 Molang 동작을 흉내 내는 RetireX 시험용 계산기로 마커 위치·숨김·화살표·색·보간 계산 정품 클라이언트로 이 예시 팩을 띄워 보지는 않았습니다. 운영 미니맵 값 그대로인 것: 지오메트리, 애니메이션 수치, Molang 해독, 속성 범위, HUD 오프셋 이 예시에서 새로 정한 것(정품 미시험): HUD 제목 표식, --hide-body, 여러 속성을 한 SetActorData에 모아 보내기 라이선스 Apache License 2.0. 출처와 고지는 NOTICE에 있습니다. GeoUI 렌더러 원점 기법: Au12jp/GeouiStudio(Apache-2.0). 이 레포에 그 소스 파일은 들어 있지 않습니다. Mojang 바닐라 파일은 들어 있지 않습니다(Minecraft EULA 대상). Minecraft는 Mojang Synergies AB의 상표입니다. 이 프로젝트는 Mojang·Microsoft와 관련이 없습니다. AboutReal-time HUD race minimap for Minecraft Bedrock servers: GeoUI live_player_renderer + entity properties. Docs, example resource pack, PocketMine-MP 5 example plugin.Topicsjson-uiminecraft-bedrockminimapmolangpocketmine-mpresource-packResourcesReadmeApache-2.0 licenseActivityCustom propertiesStarsWatchersForks1 forkReport repositoryReleasesPackagesContributorsLanguages",
     "detailsFiltered": false,
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T03:22:49.288Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-23"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-23",
+    "imagesAttemptedAt": "2026-11-29T04:03:46.809Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-23",
+    "imagesFetchedAt": "2026-11-29"
   },
   {
     "id": "github-Bedrock-RP-f9873e1d2f99",
@@ -136295,13 +136476,25 @@
     "sourceType": "automatic",
     "createdAt": "2026-11-23",
     "sourceUpdatedAt": "2026-11-23",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://opengraph.githubassets.com/b6fd99c3759e43d0aeeb91906f59390680d69ce7541e383f324250ef8297faff/Project-Crystalized/Bedrock-RP",
+    "galleryImages": [
+      "https://opengraph.githubassets.com/b6fd99c3759e43d0aeeb91906f59390680d69ce7541e383f324250ef8297faff/Project-Crystalized/Bedrock-RP",
+      "https://github.githubassets.com/assets/platform-025c223913033b6d.webp",
+      "https://github.githubassets.com/assets/platform-dark-5652b3fee35ced8b.webp",
+      "https://github.githubassets.com/assets/copilot-200a1ebea10c78ed.webp",
+      "https://github.githubassets.com/assets/copilot-dark-16171b0d3080e70f.webp",
+      "https://github.githubassets.com/assets/changelog-f3cfe2d3a6b4818b.webp",
+      "https://github.githubassets.com/assets/changelog-dark-8aa733db00350e61.webp",
+      "https://github.githubassets.com/assets/universe-9af583553ea01049.webp"
+    ],
     "fullDescription": "BranchesTagsOpen more actions menuLatest commit History36 Commits36 CommitsFolders and filesNameNameLast commit messageLast commit dateCrystalized BedrockCrystalized Bedrock geyser_assets/custom_mappingsgeyser_assets/custom_mappings README.mdREADME.md Repository files navigationCrystalized Bedrock/Geyser Resource Pack! Contributers for the assets used in this pack and the list of custom unicodes can be found here. How to use This Resource Pack was intended to be used with Geyser. To get started, make sure you've set Geyser up on your server and confirm it works. Go into the Crystalied Bedrock folder, And zip everything (where manifest.json is) into a zip folder (7-zip recommended on Windows) then rename the zip to a .mcpack file. Put the .mcpack file in plugins/geyser-<platform>/packs on your server. Next, take the custom_mappings folder inside geyser_assets and replace it with the custom_mappings folder on your server (in plugins/geyser-<platform>/) Restart your server if its on, and hopefully it should work next time you join. For text translations; Copy everything from here and place everything in plugins/geyser-<platform>/locales/overrides/. Restart the server and everything should work. Notes: English (United Kingdom) isn't available, you will need to switch to English (United States) to see non-broken text in English. Strings that aren't translated in your language will show the text strings instead of English texts like what Java does. Theres nothing I can do about this. If you want to help Translate Crystalized you're more than welcome to join the discord (see github org's description) AboutBedrock assets (including resource pack)ResourcesReadmeActivityCustom propertiesStarsWatchersForks0 forksReport repositoryReleasesPackagesContributors",
     "detailsFiltered": false,
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T03:22:49.320Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-23"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-23",
+    "imagesAttemptedAt": "2026-11-29T04:03:46.809Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-23",
+    "imagesFetchedAt": "2026-11-29"
   },
   {
     "id": "github-sarcastic-messages-d40c66ebdfc3",
@@ -136315,13 +136508,25 @@
     "sourceType": "automatic",
     "createdAt": "2026-11-27",
     "sourceUpdatedAt": "2026-11-27",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://opengraph.githubassets.com/7615daf990a9acf46e9de423bd0425c025b1fb610c3d5af8c90c4d65885e822a/TheCoberto/sarcastic-messages",
+    "galleryImages": [
+      "https://opengraph.githubassets.com/7615daf990a9acf46e9de423bd0425c025b1fb610c3d5af8c90c4d65885e822a/TheCoberto/sarcastic-messages",
+      "https://github.githubassets.com/assets/platform-025c223913033b6d.webp",
+      "https://github.githubassets.com/assets/platform-dark-5652b3fee35ced8b.webp",
+      "https://github.githubassets.com/assets/copilot-200a1ebea10c78ed.webp",
+      "https://github.githubassets.com/assets/copilot-dark-16171b0d3080e70f.webp",
+      "https://github.githubassets.com/assets/changelog-f3cfe2d3a6b4818b.webp",
+      "https://github.githubassets.com/assets/changelog-dark-8aa733db00350e61.webp",
+      "https://github.githubassets.com/assets/universe-9af583553ea01049.webp"
+    ],
     "fullDescription": "BranchesTagsOpen more actions menuLatest commit History1 Commit1 CommitFolders and filesNameNameLast commit messageLast commit date.github/workflows.github/workflows listinglisting messagesmessages promopromo sarcastic_messages_rpsarcastic_messages_rp .gitignore.gitignore CHANGELOG.mdCHANGELOG.md README.mdREADME.md generate.ps1generate.ps1 Repository files navigationSarcastic Messages Minecraft Bedrock Resource Pack Replaces every loading screen tip and adds hundreds of main menu splash texts, all sarcastic and none of them with swearing. This is the clean version of Sarcastic Vulgar Messages. Turning it on The main menu and loading screens show before a world loads, so this has to be a global resource pack: Settings → Global Resources → My Packs, then activate it. Editing the messages Edit messages/tips.txt and messages/splashes.txt (one message per line). Run powershell -NoProfile -ExecutionPolicy Bypass -File generate.ps1. generate.ps1 reads the tip keys from Minecraft's own en_US.lang, so every vanilla tip gets replaced. Education Edition tips are skipped because regular Bedrock never shows them, and any extra tips are kept for slots added in future updates. Run it again after a Minecraft update in case new tips were added. Limits Vanilla splash texts are built into the game, and packs add to them rather than replace them, so some normal splashes still show up. Only English (US) tips are replaced. Other languages show the normal tips. AboutMinecraft Bedrock resource pack: sarcastic loading tips and splash texts, no swearing.ResourcesReadmeActivityStarsWatchersForks0 forksReport repositoryReleasesPackagesContributorsLanguages",
     "detailsFiltered": false,
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T03:22:49.344Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-27"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-27",
+    "imagesAttemptedAt": "2026-11-29T04:03:47.571Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-11-29"
   },
   {
     "id": "github-naruto-ultimate-shinobi-ba46b4dc9f77",
@@ -136335,13 +136540,25 @@
     "sourceType": "automatic",
     "createdAt": "2026-11-10",
     "sourceUpdatedAt": "2026-11-10",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://opengraph.githubassets.com/6aa47df01c2a5bee01325f537c6891bfb23cdb676ec8883b6e6aba9df532c446/EnderDevelopment/naruto-ultimate-shinobi",
+    "galleryImages": [
+      "https://opengraph.githubassets.com/6aa47df01c2a5bee01325f537c6891bfb23cdb676ec8883b6e6aba9df532c446/EnderDevelopment/naruto-ultimate-shinobi",
+      "https://github.githubassets.com/assets/platform-025c223913033b6d.webp",
+      "https://github.githubassets.com/assets/platform-dark-5652b3fee35ced8b.webp",
+      "https://github.githubassets.com/assets/copilot-200a1ebea10c78ed.webp",
+      "https://github.githubassets.com/assets/copilot-dark-16171b0d3080e70f.webp",
+      "https://github.githubassets.com/assets/changelog-f3cfe2d3a6b4818b.webp",
+      "https://github.githubassets.com/assets/changelog-dark-8aa733db00350e61.webp",
+      "https://github.githubassets.com/assets/universe-9af583553ea01049.webp"
+    ],
     "fullDescription": "BranchesTagsOpen more actions menuLatest commit History2 Commits2 CommitsFolders and filesNameNameLast commit messageLast commit datebehavior_packbehavior_pack resource_packresource_pack README.mdREADME.md generate_textures.pygenerate_textures.py package-addon.shpackage-addon.sh Repository files navigationMinecraft Bedrock Naruto Add-On Naruto Ultimate Shinobi is a Minecraft Bedrock mod add-on that adds Naruto Uzumaki as the first playable shinobi stage, with a custom 3D model, 128x128 texture, idle and running animations, Naruto AI, melee combat, Rasengan, Shadow Clone Scroll, Headband activation, enhanced movement, and water-running behavior for Android-compatible Bedrock worlds. Install Install Minecraft Bedrock Edition 1.21.0 or newer. Install Python 3 and the zip utility on a computer. Run the texture and packaging script from the project directory: sh package-addon.sh The script validates the Behavior Pack and Resource Pack JSON files, generates the texture assets, and creates: build/naruto-ultimate-shinobi-naruto.mcaddon Transfer the .mcaddon file to an Android device with Minecraft Bedrock installed. Open the file with Minecraft and import both packs. Create or open a test world. Activate the Behavior Pack and Resource Pack for the world. Enable the Script API or Beta APIs required by the installed Minecraft Bedrock version. Use Use the following commands in the world: /give @s nus:naruto_headband /give @s nus:rasengan /give @s nus:shadow_clone_scroll /summon nus:naruto Use the Naruto Headband to activate or deactivate Naruto mode. When Naruto mode is active, the player receives: Increased movement speed through a Speed effect. Approximately triple jump height through a Jump Boost effect. Water-running behavior that moves the player onto the water surface when suitable conditions are detected. Use the Rasengan to damage nearby non-player entities within approximately four blocks. The ability applies damage, knockback, a particle effect, and an item cooldown. Use the Shadow Clone Scroll to summon three temporary Naruto entities around the player. The clones disappear after approximately ten seconds. The summoned Naruto entity has custom geometry and texture assets, idle and running animations, wandering behavior, monster targeting, melee attacks, health, collision, water pathing, and a Naruto Headband loot drop. The add-on source contains the following packs: behavior_pack: entity behavior, items, loot table, scripts, and manifests. resource_pack: entity model, texture, animations, render controller, item icons, and manifests. Runtime testing must be completed in Minecraft Bedrock on Android. The workspace can validate JSON files and create the .mcaddon, but it cannot launch Minecraft or verify exact movement multipliers on a device. More Minecraft mod projects by EnderDevelopment: https://github.com/EnderDevelopment Project page: https://dash.enderdevelopment.com/community/188fb8a5-dccf-4f0c-abcc-068de43b7b5c?utm_source=github&utm_medium=readme&utm_campaign=auto_publish&utm_content=188fb8a5-dccf-4f0c-abcc-068de43b7b5c AboutA Minecraft Bedrock add-on that brings Naruto Uzumaki with jutsu, combat, animations, and enhanced abilities.Topicsbehavior-packminecraft-bedrockminecraft-modnarutoresource-packResourcesReadmeActivityCustom propertiesStarsWatchersForks0 forksReport repositoryReleasesPackagesContributorsLanguages",
     "detailsFiltered": false,
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T03:22:49.640Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-10"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-10",
+    "imagesAttemptedAt": "2026-11-29T04:03:47.571Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-10",
+    "imagesFetchedAt": "2026-11-29"
   },
   {
     "id": "github-Fictoria_Impact-0e2358e4c286",
@@ -136355,13 +136572,35 @@
     "sourceType": "automatic",
     "createdAt": "2026-11-27",
     "sourceUpdatedAt": "2026-11-27",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://opengraph.githubassets.com/a9f6c8778b2a6a11b01c4ba08ef9b628b359b6d7b15b94669b215ddba4e41746/DrabMarkerDM/Fictoria_Impact",
+    "galleryImages": [
+      "https://opengraph.githubassets.com/a9f6c8778b2a6a11b01c4ba08ef9b628b359b6d7b15b94669b215ddba4e41746/DrabMarkerDM/Fictoria_Impact",
+      "https://github.githubassets.com/assets/platform-025c223913033b6d.webp",
+      "https://github.githubassets.com/assets/platform-dark-5652b3fee35ced8b.webp",
+      "https://github.githubassets.com/assets/copilot-200a1ebea10c78ed.webp",
+      "https://github.githubassets.com/assets/copilot-dark-16171b0d3080e70f.webp",
+      "https://github.githubassets.com/assets/changelog-f3cfe2d3a6b4818b.webp",
+      "https://github.githubassets.com/assets/changelog-dark-8aa733db00350e61.webp",
+      "https://github.githubassets.com/assets/universe-9af583553ea01049.webp",
+      "https://github.com/DrabMarkerDM/Fictoria_Impact/raw/main/docs/Images/14.jpeg",
+      "https://camo.githubusercontent.com/a7b36ccdebad5161bd39d1fef86d5fd803ba24a1ed089f35ee7af5d4c38d97be/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f76657273696f6e2d76302e332e382e352d626c7565",
+      "https://camo.githubusercontent.com/badbb64cb314f385f387a7cbd65df787dbaea481bc4e0e75dfb55d0426824d0d/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f5363726970742532304150492d322e372e302d336662393530",
+      "https://camo.githubusercontent.com/bc855e6e079565a54a169f10f9b4c2b8fa168e47ad0a2fbd995df5990948f12f/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f426564726f636b25323045646974696f6e2d737570706f727465642d383935376535",
+      "https://camo.githubusercontent.com/ddb30790e96fe4503d4a1d3a80a5df1275714371fa4f6782c3b3ca544d7ded57/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6c6963656e73652d4d49542d6f72616e6765",
+      "https://github.com/DrabMarkerDM/Fictoria_Impact/raw/main/docs/Images/17.jpeg",
+      "https://github.com/DrabMarkerDM/Fictoria_Impact/raw/main/docs/Images/15.png",
+      "https://github.com/DrabMarkerDM/Fictoria_Impact/raw/main/docs/Images/9.jpeg",
+      "https://github.com/DrabMarkerDM/Fictoria_Impact/raw/main/docs/Images/12.jpeg",
+      "https://github.com/DrabMarkerDM/Fictoria_Impact/raw/main/docs/Images/18.jpeg"
+    ],
     "fullDescription": "A bedrock-edition Add-On about the combat logic of entity AI - DrabMarkerDM/Fictoria_Impact",
     "detailsFiltered": false,
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T03:22:49.589Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-27"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-27",
+    "imagesAttemptedAt": "2026-11-29T04:03:47.571Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-11-29"
   },
   {
     "id": "github-PreciseDecimalXP-Bedrock-0e676536498a",
@@ -136375,13 +136614,28 @@
     "sourceType": "automatic",
     "createdAt": "2026-08-31",
     "sourceUpdatedAt": "2026-08-31",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://opengraph.githubassets.com/a79e54554e294d4b192692e26acae0dfb3a0c65da7b85b87fd2595e659e4ab51/indpriyanshuraj/PreciseDecimalXP-Bedrock",
+    "galleryImages": [
+      "https://opengraph.githubassets.com/a79e54554e294d4b192692e26acae0dfb3a0c65da7b85b87fd2595e659e4ab51/indpriyanshuraj/PreciseDecimalXP-Bedrock",
+      "https://github.githubassets.com/assets/platform-025c223913033b6d.webp",
+      "https://github.githubassets.com/assets/platform-dark-5652b3fee35ced8b.webp",
+      "https://github.githubassets.com/assets/copilot-200a1ebea10c78ed.webp",
+      "https://github.githubassets.com/assets/copilot-dark-16171b0d3080e70f.webp",
+      "https://github.githubassets.com/assets/changelog-f3cfe2d3a6b4818b.webp",
+      "https://github.githubassets.com/assets/changelog-dark-8aa733db00350e61.webp",
+      "https://github.githubassets.com/assets/universe-9af583553ea01049.webp",
+      "https://camo.githubusercontent.com/eaa5f44f4c22d07500f839bcdea622cf7a79634f579787e9cb53989ec04d1574/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f762f72656c656173652f696e6470726979616e73687572616a2f50726563697365446563696d616c58502d426564726f636b3f646973706c61795f6e616d653d746167",
+      "https://camo.githubusercontent.com/ad0dbbe4edf98b9c04a21f95291a0f949654129a9a0abede6bb5dfac02e9a19b/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f6c6963656e73652f696e6470726979616e73687572616a2f50726563697365446563696d616c58502d426564726f636b",
+      "https://camo.githubusercontent.com/7098db2d5d42e5f3104ec30524544f288895c60bd103a1f943702cf74e3d75d4/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4d696e656372616674253230426564726f636b2d312e32312e3131302532422d627269676874677265656e"
+    ],
     "fullDescription": "BranchesTagsOpen more actions menuLatest commit History1 Commit1 CommitFolders and filesNameNameLast commit messageLast commit date.github.github scriptsscripts srcsrc .editorconfig.editorconfig .gitattributes.gitattributes .gitignore.gitignore CHANGELOG.mdCHANGELOG.md CODE_OF_CONDUCT.mdCODE_OF_CONDUCT.md CONTRIBUTING.mdCONTRIBUTING.md LICENSELICENSE NOTICENOTICE README.mdREADME.md SECURITY.mdSECURITY.md Repository files navigationPrecise Decimal XP Precise Decimal XP is a Minecraft Bedrock Edition resource pack that replaces the vanilla XP level display with a configurable decimal value. Display your XP level with 0 to 6 decimal places while keeping the pack focused on the HUD. It does not add gameplay systems, scripts, or a behavior pack. Features 0–6 decimal places through seven built-in subpacks. Resource-pack only — no behavior pack or script is required. No experiments or cheats required for the pack itself. Useful when the vanilla rounded XP level does not provide enough precision. Designed for normal Bedrock resource-pack workflows. Note: Precise Decimal XP changes the XP level shown in the HUD. It does not change how XP is earned, stored, or calculated by Minecraft. Precision Subpacks Subpack Decimal places Example p0 0 21 p1 1 21.1 p2 2 21.19 p3 3 21.199 p4 4 21.1992 p5 5 21.19928 p6 6 21.199288 The selected subpack controls how many fractional digits are displayed after the integer XP level. Installation Global Resource Pack Download the desired .mcpack release from GitHub Releases or the project's CurseForge page. Open the .mcpack file to import it into Minecraft. Open Settings → Global Resources. Activate Precise Decimal XP. Open the pack's subpack settings and choose the desired precision. Return to the game. Reload Minecraft when necessary. World Resource Pack Import the .mcpack file. Open the target world's settings. Open Resource Packs. Activate Precise Decimal XP. Select the desired precision subpack. Load the world. For a Realm or Bedrock Dedicated Server, apply the pack to the world resource-pack configuration so the selected configuration can be distributed with the world. Compatibility Precise Decimal XP overrides parts of the Bedrock HUD. It can therefore conflict with another resource pack that also overrides the same HUD definitions or controls. For a compatibility report, include: Minecraft version Platform Selected precision subpack Other active resource packs, especially HUD-related packs See CONTRIBUTING.md for contribution and testing expectations and SECURITY.md for security-related reporting. Building From Source The pack source lives in src/. The build system creates a distributable .mcpack without modifying src/. Requirements A POSIX-compatible shell (the GitHub workflow uses Bash on Ubuntu). zip unzip Build The default build reads the newest release version and channel from CHANGELOG.md: ./scripts/build-mcpack.sh You can explicitly select the channel when it matches the newest changelog entry: ./scripts/build-mcpack.sh --release ./scripts/build-mcpack.sh --beta ./scripts/build-mcpack.sh --alpha The output is written to dist/ using the same channel naming convention used for published CurseForge files: precise-decimal-xp-bedrock-vX.Y.Z-release.mcpack precise-decimal-xp-bedrock-vX.Y.Z-beta.mcpack precise-decimal-xp-bedrock-vX.Y.Z-alpha.mcpack See CONTRIBUTING.md for development and validation guidance. Releases Releases are driven by version tags that match the newest entry in CHANGELOG.md. GitHub Actions validates the tag, changelog, and manifest version, builds the .mcpack, and publishes the GitHub Release. Release channels are: Release — stable release, tagged vX.Y.Z. Beta — pre-release, tagged vX.Y.Z-beta. Alpha — pre-release, tagged vX.Y.Z-alpha. The generated file uses the channel suffix as shown above. Read the CHANGELOG.md before updating versions and review the release workflow when changing release automation. Contributing Contributions, bug reports, compatibility reports, documentation improvements, and focused feature proposals are welcome. Before contributing, read CONTRIBUTING.md and CODE_OF_CONDUCT.md. For security vulnerabilities, use the private process described in SECURITY.md instead of public issues or discussions. Community and Downloads GitHub Repository GitHub Discussions GitHub Releases CurseForge MCPEDL Project Files CONTRIBUTING.md — contribution, testing, release, and documentation guidelines. CODE_OF_CONDUCT.md — community standards and private incident reporting. SECURITY.md — private vulnerability reporting. CHANGELOG.md — release history and version declarations. LICENSE — Apache License 2.0. NOTICE — copyright and attribution notice. .github/ — issue forms, pull-request templates, Dependabot, and Actions workflows. scripts/build-mcpack.sh — reproducible .mcpack build script. src/ — the resource-pack source. License Precise Decimal XP is licensed under the Apache License 2.0. See NOTICE for the project copyright notice and attribution information. Contributors Thanks to everyone who contributes code, testing, documentation, compatibility reports, issue reports, or other useful feedback to Precise Decimal XP. View contributors on GitHub. Code of Conduct · Contributing · Security · Changelog · License AboutPrecise Decimal XP 🟢🔢✨ is a Minecraft Bedrock Edition / MCPE addon that displays your Experience Points (XP) with precise decimal accuracy 🎯, giving you a cleaner and more detailed way to track XP progression. ⚡indpriyanshuraj.github.io/PreciseDecimalXP-Bedrock/Topicsaddondecimalxpgameminecraftminecraft-bedrockprecise-decimal-xpresources-packtexture-packResourcesReadmeApache-2.0 licenseCode of conductCode of conductContributingContributingSecurity policySecurity policyActivityStarsWatchersForks0 forksReport repositoryReleasesPackagesUsed byContributorsLanguages",
     "detailsFiltered": false,
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T03:22:49.625Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-08-31"
+    "detailsAttemptedSourceUpdatedAt": "2026-08-31",
+    "imagesAttemptedAt": "2026-11-29T04:03:47.571Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-08-31",
+    "imagesFetchedAt": "2026-11-29"
   },
   {
     "id": "github-New-Zealand-Natives-Addon-ef3b4068f032",
@@ -136395,12 +136649,24 @@
     "sourceType": "automatic",
     "createdAt": "2026-07-01",
     "sourceUpdatedAt": "2026-07-01",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://opengraph.githubassets.com/c499bdfbccca97a259e59df3874dcd08fa7290b875c53d9b2fadc68e5534a103/eccentricdevotion/New-Zealand-Natives-Addon",
+    "galleryImages": [
+      "https://opengraph.githubassets.com/c499bdfbccca97a259e59df3874dcd08fa7290b875c53d9b2fadc68e5534a103/eccentricdevotion/New-Zealand-Natives-Addon",
+      "https://github.githubassets.com/assets/platform-025c223913033b6d.webp",
+      "https://github.githubassets.com/assets/platform-dark-5652b3fee35ced8b.webp",
+      "https://github.githubassets.com/assets/copilot-200a1ebea10c78ed.webp",
+      "https://github.githubassets.com/assets/copilot-dark-16171b0d3080e70f.webp",
+      "https://github.githubassets.com/assets/changelog-f3cfe2d3a6b4818b.webp",
+      "https://github.githubassets.com/assets/changelog-dark-8aa733db00350e61.webp",
+      "https://github.githubassets.com/assets/universe-9af583553ea01049.webp"
+    ],
     "fullDescription": "BranchesTagsOpen more actions menuLatest commit History276 Commits276 CommitsFolders and filesNameNameLast commit messageLast commit date.github/workflows.github/workflows addonaddon behavior_packs/natives_bpbehavior_packs/natives_bp resource_packs/natives_rpresource_packs/natives_rp skin_packs/natives_spskin_packs/natives_sp .gitignore.gitignore LICENSELICENSE README.mdREADME.md TODO.mdTODO.md Repository files navigationNZ Natives Addon Minecraft Bedrock behaviour and resource pack that adds various NZ native animals to the game. Dolphins, Hector’s / Maui’s Frogs (Archey’s, Hochstetter's, Hamilton's & Maud Island) Geckos (Green & Jewelled) (Moko Kākāriki) Giant Kōkopu (Fish / young are whitebait) Giraffe weevil (Tūwhaipapa) (Rob C) Haast’s eagle Harakeke Harvestman (Rob C) Hoiho (yellow-eyed penguin) Huhu Grubs / Beetles Huia Hura (giant centipede) Ileodictyon cibarius (a basket fungus) Kakapo Katipo Kea Kererū King Shag (Kawau) Kiwi Kina (Sea Urchin) Kōkako Kōtare (Kingfisher) Kotuku Kēkēwai (Freshwater crayfish) Kowhai Kunekune (Pig) Long-finned Eels (Tuna) Moa Monarch butterfly / caterpillar Native parasitoid wasps New Zealand falcon (Kārearea) Pāpaka (Paddle crab) Pāteke (Brown Teal) (Rob L) Piwakawaka / Fantail Pohutukawa Powelliphanta Pukeko (Rob L) Pūriri moth Red Admiral Ruru (Morepork) Saddleback (Tīeke) Sea Lions Short-tailed bat (Pekapeka) Skinks (Otago, Grand, Chevron & Striped) Takahe Tāmure (Red Snapper) Tawaki (Fiordland Crested Penguin) Toroa (Royal Albatross) Treeferns (Ponga) Tuatara Tūī Weka Wētā Whio (Blue Duck) Downloads for Windows 10, Education Edition, MCPE and other Bedrock editions available on the Releases page. AboutMinecraft Bedrock behaviour and resource pack that adds various NZ native animals to the game.ResourcesReadmeLicenseActivityStarsWatchersForks3 forksReport repositoryReleasesPackagesContributors",
     "detailsFiltered": false,
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T03:22:49.433Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-07-01"
+    "detailsAttemptedSourceUpdatedAt": "2026-07-01",
+    "imagesAttemptedAt": "2026-11-29T04:03:47.571Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-07-01",
+    "imagesFetchedAt": "2026-11-29"
   }
 ]

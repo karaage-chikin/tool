@@ -1,10 +1,18 @@
 {
   "worker": "画像取得",
-  "scanned": 0,
-  "updated": 0,
-  "totalImages": 0,
+  "scanned": 20,
+  "updated": 20,
+  "totalImages": 198,
   "withoutImages": 0,
-  "errors": 0,
-  "durationMs": 46,
+  "missingBefore": 18,
+  "missingAfter": 0,
+  "eligibleSources": [
+    "mcpedl.com",
+    "curseforge.com",
+    "planetminecraft.com",
+    "modbay.org",
+    "github.com"
+  ],
+  "durationMs": 1747,
   "concurrency": 15
 }
