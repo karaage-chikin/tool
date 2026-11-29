@@ -8332,11 +8332,13 @@
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
     "imagesFetchedAt": "2026-11-27",
-    "fullDescription": "v1.4.3 – Texture Refresh Additions Added classic style textures for emotes UI. Added classic style textures for glyph_E0 and glyph_E1. Changes Retextured all touch control buttons. Sneak and Jump buttons now have classic style variants in the new touch controls. Tweaked the texture of emote button. Tweaked the texture of message button in Programmer Art style. Tweaked the texture of joystick frame. Changed the pack icon. Fixes Fixed a bug where mob effect icons displayed incorrectly when the Programmer Art subpack was enabled.",
+    "fullDescription": "Touch‑styled control buttons resource pack for Minecraft Bedrock. It brings Java‑like touch‑button visuals, optimizes on‑screen UI layout and offers cleaner…",
     "detailsFiltered": false,
-    "publishedAt": "2026-08-10 13:06:47Z",
-    "updatedAt": "2026-11-22 08:16:47Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-08-10",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T04:52:48.320Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-newb-x-solstice",
