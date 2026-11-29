@@ -2029,6 +2029,10 @@
       const counts = new Map();
       const strength = Number(els.ditherStrength.value) / 100;
       const grid = new Array(MAP_SIZE * MAP_SIZE);
+      const edgeWeight=(xx,yy,base,hereLuma)=>{
+        if(xx<0||xx>=MAP_SIZE||yy<0||yy>=MAP_SIZE)return 0;
+        return base*(1-.8*Math.min(1,Math.abs(hereLuma-edgeLuma[yy*MAP_SIZE+xx])/64));
+      };
       for (let y = 0; y < MAP_SIZE; y++) {
         if (y % 8 === 0 && conversionStatus && currentRun === conversionSequence) {
           conversionStatus.textContent = "画像変換中… " + Math.round(y / MAP_SIZE * 100) + "%（" + y + " / " + MAP_SIZE + " 行）";
@@ -2051,25 +2055,21 @@
           if (strength > 0 && ditherMethod !== "none") {
             const er=(r-matched.mapRgb[0])*strength,eg=(g-matched.mapRgb[1])*strength,eb=(b-matched.mapRgb[2])*strength;
             const hereLuma=edgeLuma[y*MAP_SIZE+x];
-            const edgeWeight=(xx,yy,base)=>{
-              if(xx<0||xx>=MAP_SIZE||yy<0||yy>=MAP_SIZE)return 0;
-              return base*(1-.8*Math.min(1,Math.abs(hereLuma-edgeLuma[yy*MAP_SIZE+xx])/64));
-            };
             if(ditherMethod==="ordered"){}
             else if(ditherMethod==="jarvis"){[[1,0,7/48],[2,0,5/48],[-2,1,3/48],[-1,1,5/48],[0,1,7/48],[1,1,5/48],[2,1,3/48],[-2,2,1/48],[-1,2,3/48],[0,2,5/48],[1,2,3/48],[2,2,1/48]].forEach(([dx,dy,w])=>addError(work,MAP_SIZE,x+dx,y+dy,er,eg,eb,edgeWeight(x+dx,y+dy,w)));}
             else if(ditherMethod==="sierra"){[[1,0,2/4],[-1,1,1/4],[0,1,1/4]].forEach(([dx,dy,w])=>addError(work,MAP_SIZE,x+dx,y+dy,er,eg,eb,edgeWeight(x+dx,y+dy,w)));}
             else if(ditherMethod==="atkinson"){
-              addError(work,MAP_SIZE,x+1,y,er,eg,eb,edgeWeight(x+1,y,1/8));
-              addError(work,MAP_SIZE,x+2,y,er,eg,eb,edgeWeight(x+2,y,1/8));
-              addError(work,MAP_SIZE,x-1,y+1,er,eg,eb,edgeWeight(x-1,y+1,1/8));
-              addError(work,MAP_SIZE,x,y+1,er,eg,eb,edgeWeight(x,y+1,1/8));
-              addError(work,MAP_SIZE,x+1,y+1,er,eg,eb,edgeWeight(x+1,y+1,1/8));
-              addError(work,MAP_SIZE,x,y+2,er,eg,eb,edgeWeight(x,y+2,1/8));
+              addError(work,MAP_SIZE,x+1,y,er,eg,eb,edgeWeight(x+1,y,1/8,hereLuma));
+              addError(work,MAP_SIZE,x+2,y,er,eg,eb,edgeWeight(x+2,y,1/8,hereLuma));
+              addError(work,MAP_SIZE,x-1,y+1,er,eg,eb,edgeWeight(x-1,y+1,1/8,hereLuma));
+              addError(work,MAP_SIZE,x,y+1,er,eg,eb,edgeWeight(x,y+1,1/8,hereLuma));
+              addError(work,MAP_SIZE,x+1,y+1,er,eg,eb,edgeWeight(x+1,y+1,1/8,hereLuma));
+              addError(work,MAP_SIZE,x,y+2,er,eg,eb,edgeWeight(x,y+2,1/8,hereLuma));
             }else{
-              addError(work,MAP_SIZE,x+1,y,er,eg,eb,edgeWeight(x+1,y,7/16));
-              addError(work,MAP_SIZE,x-1,y+1,er,eg,eb,edgeWeight(x-1,y+1,3/16));
-              addError(work,MAP_SIZE,x,y+1,er,eg,eb,edgeWeight(x,y+1,5/16));
-              addError(work,MAP_SIZE,x+1,y+1,er,eg,eb,edgeWeight(x+1,y+1,1/16));
+              addError(work,MAP_SIZE,x+1,y,er,eg,eb,edgeWeight(x+1,y,7/16,hereLuma));
+              addError(work,MAP_SIZE,x-1,y+1,er,eg,eb,edgeWeight(x-1,y+1,3/16,hereLuma));
+              addError(work,MAP_SIZE,x,y+1,er,eg,eb,edgeWeight(x,y+1,5/16,hereLuma));
+              addError(work,MAP_SIZE,x+1,y+1,er,eg,eb,edgeWeight(x+1,y+1,1/16,hereLuma));
             }
           }
         }
