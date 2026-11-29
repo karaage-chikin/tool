@@ -5161,9 +5161,11 @@
     "imagesFetchedAt": "2026-11-27",
     "fullDescription": "Shadow Elytra adds a dark, mysterious wing design to Minecraft, giving your character an epic shadow-powered look. 🪽",
     "detailsFiltered": false,
-    "publishedAt": "2026-05-08 08:01:37Z",
-    "updatedAt": "2026-10-31 17:16:31Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-05-08",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T14:18:10.576Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-serp-reworked",
@@ -60620,10 +60622,10 @@
     ],
     "imagesFetchedAt": "2026-11-27",
     "publishedAt": "2026-04-20",
-    "updatedAt": "2026-10-08",
+    "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
-    "detailsAttemptedAt": "2026-11-29T02:20:22.432Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-10-08"
+    "detailsAttemptedAt": "2026-11-29T14:18:10.488Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-reefys-animated-xp-bars-5edef4342625",
