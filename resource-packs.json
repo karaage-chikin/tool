@@ -151303,7 +151303,7 @@
   {
     "id": "curseforge-leovisuals-d88b546d7b5f",
     "title": "LeoVisuals",
-    "author": "",
+    "author": "GTA 6Total",
     "category": "シェーダー",
     "description": "A Minecraft Vibrant Visuals resource pack inspired by GTA 6 1 Downloads | Texture Packs",
     "sourceUrl": "https://curseforge.com/minecraft-bedrock/texture-packs/leovisuals/",
@@ -151313,6 +151313,11 @@
     "createdAt": "2026-11-28",
     "sourceUpdatedAt": "2026-11-28",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "LeoVisualsByCaperLakeA Minecraft Vibrant Visuals resource pack inspired by GTA 6DownloadDescriptionCommentsFilesGallery (9)RelationsScreenshot 2026-11-28 073857.pngScreenshot 2026-11-28 074103.pngScreenshot 2026-11-28 074547.pngScreenshot 2026-11-28 080344.pngScreenshot 2026-11-28 080409.pngScreenshot 2026-11-28 080832.pngScreenshot 2026-11-28 081216.pngDescriptionLeoVisuals brings a sunny, hazy, Leonida-style atmosphere to Minecraft Bedrock. It adds warm sunsets, soft haze, glowing lights, rich water and biome-matched colors. This is my first public release and it’s still early, so expect rough edges. Subpacks (choose one in the pack settings): [Lite] Toast Bread: The original look at low quality, for low-end PCs. [Original] Leonida’s Atmosphere: The original look, recreating Leonida. [Minecraft+] BiomeTint+: Tints sky, fog and plants to match the biome you stand in. [PBR] Rendering+: Gives blocks their own Physically Based Rendering for amazing graphics. Requirements: Minecraft Bedrock 1.21.130 or newer, with Vibrant Visuals support. A device that can handle Vibrant Visuals. The higher subpacks, especially PBR, can be heavy. If it lags, switch to Lite. How to install: Download the .mcpack file and open it. Minecraft will import it. Go to Settings > Global Resources (or World Settings > Resource Packs) and activate LeoVisuals. Open the pack’s settings and choose a subpack. Turn on Vibrant Visuals in the video settings. Screenshots: [PBR] Rendering+ Subpack: [Minecraft+] BiomeTint+ Subpack: Recommended settings (best visuals while keeping some performance): Shadow Quality: Medium-High Cloud Range: Low-Medium Volumetric Lighting: High-Ultra Reflections: Medium-High Resolution: 66-75 Bilinear(Or just max everything out, depending on your PC.) Credits: Made by CaperLake. Inspired by the GTA 6 (Rockstar Games). Disclaimer: This is a fan-made pack inspired by GTA 6. It is not affiliated with or endorsed by Rockstar Games or Mojang/Microsoft. Feedback: Tell me what looks off and how it runs on your device. Early Release means your feedback shapes the next version. LeoVisuals TeamCaperLakeOwner1Projects1DownloadsHey there Im CaperLake, A Small Minecraft Bedrock Addon Dev. Check Out My Addons (Currently Have A Shader For Now) And Dont Forget To Leave A Review :]",
+    "detailsFiltered": false,
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T14:39:51.036Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-28"
   }
 ]
