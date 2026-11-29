@@ -151220,5 +151220,20 @@
     "imagesAttemptedAt": "2026-11-29T13:18:36.484Z",
     "imagesAttemptedSourceUpdatedAt": "2026-11-28",
     "imagesFetchedAt": "2026-11-29"
+  },
+  {
+    "id": "mcpedl-click-sounds-4cdb4b87e7eb",
+    "title": "Click Sounds",
+    "author": "",
+    "category": "サウンド",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/click-sounds/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-11-29",
+    "sourceUpdatedAt": "2026-11-29",
+    "thumbnailUrl": "",
+    "galleryImages": []
   }
 ]
