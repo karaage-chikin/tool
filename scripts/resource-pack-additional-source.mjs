@@ -234,7 +234,7 @@ async function scanMcpedlRest(){
 
 async function scanGithubRepos(){
  const provider="GitHub",st=stats[provider];let added=0;
- const queryTerms=["bedrock resource pack","mcpe texture pack","minecraft bedrock texture pack"];
+ const queryTerms=["bedrock resource pack","mcpe texture pack","minecraft bedrock texture pack","bedrock mcpack","minecraft bedrock resources","bedrock texture pack manifest","mcpe resource packs","minecraft bedrock pack format","bedrock resource pack manifest"];
  const repoMap=new Map();
  const addRepo=repo=>{if(repo?.full_name&&!repoMap.has(repo.full_name.toLowerCase()))repoMap.set(repo.full_name.toLowerCase(),repo);};
  for(const term of queryTerms){
