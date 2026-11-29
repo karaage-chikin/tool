@@ -149598,7 +149598,14 @@
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "Animated Gojo main menu for Minecraft Bedrock with glowing violet buttons.",
+    "detailsFiltered": false,
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T12:37:54.580Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-faisals-evoker-legacy-totem-6b3df8edbda9",
@@ -149613,6 +149620,13 @@
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "An Evoker-inspired Totem of Undying texture that brings a fresh, vanilla-friendly look to Minecraft. Clean pixel art with custom inventory and first-person t…",
+    "detailsFiltered": false,
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T12:37:54.563Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   }
 ]
