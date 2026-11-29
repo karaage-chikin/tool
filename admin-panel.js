@@ -6,8 +6,16 @@ function clearSavedAdminToken(){
  try{localStorage.removeItem(TOKEN_KEY);localStorage.removeItem(TOKEN_EXPIRY_KEY);}catch{}
  try{sessionStorage.removeItem(TOKEN_KEY);sessionStorage.removeItem(TOKEN_EXPIRY_KEY);}catch{}
 }
-function getSavedAdminToken(){clearSavedAdminToken();return "";}
-const token="";
+function getSavedAdminToken(){
+ try{
+  const value=sessionStorage.getItem(TOKEN_KEY)||"",expires=Number(sessionStorage.getItem(TOKEN_EXPIRY_KEY)||0);
+  if(!/^[A-Za-z0-9_.-]{20,2048}$/.test(value)||!Number.isFinite(expires)||expires<=Date.now()){
+   sessionStorage.removeItem(TOKEN_KEY);sessionStorage.removeItem(TOKEN_EXPIRY_KEY);return "";
+  }
+  return value;
+ }catch{return "";}
+}
+let token=getSavedAdminToken();
 const $=id=>document.getElementById(id);
 const PAGE_SIZE=50,MAX_DATE=8640000000000000;
 const ESC_MAP={"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"};
