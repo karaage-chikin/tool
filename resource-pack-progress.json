@@ -1,15 +1,15 @@
 {
   "schema": 2,
-  "updatedAt": "2026-11-29T04:02:19.833Z",
+  "updatedAt": "2026-11-29T04:02:25.064Z",
   "status": "running",
-  "runStartedAt": "2026-11-29T04:02:19.833Z",
+  "runStartedAt": "2026-11-29T04:02:25.064Z",
   "runFinishedAt": null,
   "baselineCount": 4667,
   "currentCount": 4667,
   "stage": "収集ジョブを開始",
   "stageHistory": [
     {
-      "at": "2026-11-29T04:02:19.833Z",
+      "at": "2026-11-29T04:02:25.064Z",
       "stage": "収集ジョブを開始",
       "count": 4667
     }
