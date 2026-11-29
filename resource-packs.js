@@ -20,7 +20,7 @@ function getSavedAdminToken(){
  }catch{return sessionStorage.getItem(TOKEN_KEY)||"";}
 }
 
-let imageOffset = 0, packs = [], seedPacks = [], activeCategory = "すべて", favoritesOnly = false, currentPage = 1, pageSize = 60, searchTimer = 0, suggestionActiveIndex = -1, modalReturnFocus = null, token = getSavedAdminToken(), currentModalId = null, currentGalleryImages = [], favoriteStorageAvailable = true, galleryPollEtag = "";
+let imageOffset = 0, packs = [], seedPacks = [], deletedPackIds = new Set(), galleryPollTimer = 0, activeCategory = "すべて", favoritesOnly = false, currentPage = 1, pageSize = 60, searchTimer = 0, suggestionActiveIndex = -1, modalReturnFocus = null, token = getSavedAdminToken(), currentModalId = null, currentGalleryImages = [], favoriteStorageAvailable = true, galleryPollEtag = "";
 const volatileFavorites = new Set();
 const BASE_CATEGORIES = ["シェーダー","軽量化","UI・テーマ","UI・操作","UI・メニュー","自然・植物","ブロック・建築","ブロック・アイテム","UI・シンプル","サウンド","空・天候","水・環境","モブ・モデル","アニメーション","言語・フォント","便利・農業","便利・操作","季節・テーマ","テーマ・世界観","その他"];
 let categories = ["すべて", ...BASE_CATEGORIES];
@@ -241,26 +241,36 @@ async function loadCandidates(){
  }catch(e){box.innerHTML='<div class="empty">候補を読み込めませんでした：'+esc(e.message)+'</div>';}
 }
 function pollGalleryImages(attempt=0){
- const MAX_ATTEMPTS=36,INTERVAL_MS=10000;
- if(attempt>=MAX_ATTEMPTS)return;
- setTimeout(async()=>{
+ const MAX_ATTEMPTS=8;
+ if(attempt>=MAX_ATTEMPTS||galleryPollTimer)return;
+ const delay=Math.min(60000,10000*Math.pow(2,Math.min(attempt,3)));
+ galleryPollTimer=setTimeout(async()=>{
+  galleryPollTimer=0;
+  if(document.visibilityState==="hidden"){
+   const resumeGalleryPoll=()=>{if(document.visibilityState!=="visible")return;document.removeEventListener("visibilitychange",resumeGalleryPoll);pollGalleryImages(attempt);};
+   document.addEventListener("visibilitychange",resumeGalleryPoll);
+   return;
+  }
   try{
    const headers={Accept:"application/json"};if(galleryPollEtag)headers["If-None-Match"]=galleryPollEtag;
    const response=await fetch(API+"/api/packs",{headers,cache:"no-store"});
-   if(response.status===304){if(packs.some(p=>!p.thumbnailUrl&&!(p.galleryImages||[]).length)&&attempt+1<MAX_ATTEMPTS)pollGalleryImages(attempt+1);return;}
+   if(response.status===304){if(packs.some(p=>!p.thumbnailUrl&&!(p.galleryImages||[]).length))pollGalleryImages(attempt+1);return;}
    if(!response.ok)throw new Error("API HTTP "+response.status);
    galleryPollEtag=response.headers.get("ETag")||galleryPollEtag;
    const live=await response.json(),next=Array.isArray(live.packs)?live.packs:[];
+   deletedPackIds=new Set(Array.isArray(live.deletedIds)?live.deletedIds.map(String):[]);
    const merged=mergeLivePacks(next),oldById=new Map(packs.map(p=>[p.id,p]));
-   const changed=merged.some(p=>{const old=oldById.get(p.id);return !old||p.thumbnailUrl!==old.thumbnailUrl||JSON.stringify(p.galleryImages||[])!==JSON.stringify(old.galleryImages||[]);});
+   const changed=merged.length!==packs.length||merged.some(p=>{
+    const old=oldById.get(p.id);
+    return !old||p.thumbnailUrl!==old.thumbnailUrl||JSON.stringify(p.galleryImages||[])!==JSON.stringify(old.galleryImages||[]);
+   });
    if(changed){packs=merged;render();}
-   const pending=next.some(p=>!p.thumbnailUrl&&!(p.galleryImages||[]).length);
-   if(pending&&attempt+1<MAX_ATTEMPTS)pollGalleryImages(attempt+1);
+   if(next.some(p=>!p.thumbnailUrl&&!(p.galleryImages||[]).length))pollGalleryImages(attempt+1);
   }catch(error){
    console.info("Gallery status check failed",error.message);
    if(attempt+1<MAX_ATTEMPTS)pollGalleryImages(attempt+1);
   }
- },INTERVAL_MS);
+ },delay);
 }
 function normalizeSourceUrl(value){
  try{
@@ -276,11 +286,15 @@ function normalizeSourceUrl(value){
 }
 function mergeLivePacks(live){
  const byUrl=new Map();
- for(const p of seedPacks){const key=normalizeSourceUrl(p.sourceUrl);if(key)byUrl.set(key,p);}
+ for(const p of seedPacks){
+  if(deletedPackIds.has(String(p.id)))continue;
+  const key=normalizeSourceUrl(p.sourceUrl);if(key)byUrl.set(key,p);
+ }
  for(const p of (Array.isArray(live)?live:[])){
+  if(deletedPackIds.has(String(p.id)))continue;
   const key=normalizeSourceUrl(p.sourceUrl);if(!key)continue;
   const seed=byUrl.get(key);
-  const sourceHost=(()=>{try{return new URL(p.sourceUrl).hostname.toLowerCase();}catch{return "";}})();
+  const sourceHost=(()=>{try{return new URL(p.sourceUrl).hostname.toLowerCase();}catch{return "";} })();
   if(!seed&&(/mcpedl/i.test(String(p.source||""))||sourceHost==="mcpedl.com"))continue;
   const base=seed||{},merged={...base};
   for(const [field,value] of Object.entries(p)){
@@ -311,11 +325,11 @@ async function load(){
   let response;try{response=await fetch("resource-packs.json",{cache:"no-store",signal:controller.signal});}finally{clearTimeout(timer);}
   if(!response.ok)throw new Error("HTTP "+response.status);
   const data=await response.json();if(!Array.isArray(data))throw new Error("カタログ形式が不正です。");
-  seedPacks=data.filter(p=>p&&typeof p==="object"&&typeof p.id==="string"&&typeof p.title==="string");packs=seedPacks;
+  seedPacks=data.filter(p=>p&&typeof p==="object"&&typeof p.id==="string"&&typeof p.title==="string");packs=seedPacks.slice();
  }catch(error){seedError=error;seedPacks=[];packs=[];}
  try{
   const live=await api("/api/packs");
-  if(Array.isArray(live.packs))packs=mergeLivePacks(live.packs);
+  if(Array.isArray(live.packs)){deletedPackIds=new Set(Array.isArray(live.deletedIds)?live.deletedIds.map(String):[]);packs=mergeLivePacks(live.packs);}
   else throw new Error("公開APIのデータ形式が不正です。");
  }catch(error){liveError=error;console.info("Cloud catalogue unavailable.",error.message);}
  syncCategoryOptions();categoryNav();render();$("grid").removeAttribute("aria-busy");
@@ -405,7 +419,7 @@ $("candidateList").addEventListener("click",async e=>{
  if(d){const id=d.dataset.reject;if(!confirm("この候補を除外しますか？"))return;try{await api("/api/admin/candidates/"+encodeURIComponent(id),{method:"DELETE"});await loadCandidates();}catch(err){$("candidateStatus").textContent=err.message;}}
 });
 $("cancelEdit").addEventListener("click",clearEditor);
-async function deletePack(id){const p=packs.find(x=>x.id===id);if(!p||!confirm("「"+p.title+"」を削除しますか？"))return;try{await api("/api/admin/packs/"+encodeURIComponent(id),{method:"DELETE"});packs=packs.filter(x=>x.id!==id);render();await loadTrash();setStatus("削除履歴に保存しました。復元できます。","ok");}catch(e){setStatus(e.message,"error");}}
+async function deletePack(id){const p=packs.find(x=>x.id===id);if(!p||!confirm("「"+p.title+"」を削除しますか？"))return;try{await api("/api/admin/packs/"+encodeURIComponent(id),{method:"DELETE"});deletedPackIds.add(String(id));seedPacks=seedPacks.filter(x=>x.id!==id);packs=packs.filter(x=>x.id!==id);render();await loadTrash();setStatus("削除履歴に保存しました。復元できます。","ok");}catch(e){setStatus(e.message,"error");}}
 $("downloadLink").addEventListener("click",async e=>{
  e.preventDefault();const p=packs.find(x=>x.id===currentModalId);if(!p||!p.directDownloadAllowed)return;
  const button=$("downloadLink"),label=button.textContent;button.textContent="ダウンロード準備中…";button.classList.add("disabled");
@@ -415,16 +429,20 @@ $("downloadLink").addEventListener("click",async e=>{
   const cd=res.headers.get("Content-Disposition")||"",m=cd.match(/filename\*=UTF-8''([^;]+)/i),total=Number(res.headers.get("Content-Length")||0);
   let filename=(p.title||"resource-pack")+".mcpack";if(m){try{filename=decodeURIComponent(m[1]);}catch{}}
   const reader=res.body?.getReader();if(!reader)throw new Error("ダウンロードデータを読み取れません。");
+  const MAX_DOWNLOAD_BYTES=100*1024*1024;
+  if(total>MAX_DOWNLOAD_BYTES){await reader.cancel();throw new Error("ファイルが100MBを超えています。ダウンロードを中止しました。");}
   const chunks=[];let received=0;
   while(true){
    const part=await reader.read();if(part.done)break;
-   chunks.push(part.value);received+=part.value.byteLength;
+   received+=part.value.byteLength;
+   if(received>MAX_DOWNLOAD_BYTES){await reader.cancel();throw new Error("ファイルが100MBを超えています。ダウンロードを中止しました。");}
+   chunks.push(part.value);
    button.textContent=total>0?"ダウンロード中… "+Math.min(100,received/total*100).toFixed(0)+"%":"ダウンロード中… "+(received/1048576).toFixed(1)+" MB";
   }
   const blob=new Blob(chunks,{type:"application/octet-stream"});
-  const objectUrl=URL.createObjectURL(blob),a=document.createElement("a");a.href=objectUrl;a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(objectUrl),30000);
-  button.textContent="ダウンロードを開始しました";
- }catch(err){alert(err.message);button.textContent=label;}
+  const objectUrl=URL.createObjectURL(blob),a=document.createElement("a");a.href=objectUrl;a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(objectUrl),300000);
+    button.textContent="ダウンロードを開始しました";
+ }catch(err){catalogueNotice(err.message,"error",false);button.textContent=label;}
  finally{button.classList.remove("disabled");}
 });
 $("modalGallery").addEventListener("click",e=>{const b=e.target.closest("[data-gallery-index]");if(b)renderGallery(Number(b.dataset.galleryIndex));});
