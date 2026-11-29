@@ -217,7 +217,7 @@
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
     "imagesFetchedAt": "2026-11-27",
-    "sourceUpdatedAt": "2026-11-27",
+    "sourceUpdatedAt": "2026-11-29",
     "fullDescription": "Cinematic, anime-inspired Vibrant Visuals (Deferred PBR) shader for Minecraft Bedrock 1.21.80+. Experience soft peach-golden sunrises, volumetric god rays, c…",
     "detailsFiltered": false,
     "publishedAt": "2026-11-26 10:57:58Z",
@@ -2378,7 +2378,7 @@
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
     "imagesFetchedAt": "2026-11-27",
-    "sourceUpdatedAt": "2026-11-23",
+    "sourceUpdatedAt": "2026-11-29",
     "fullDescription": "General Changes + Fixed a bug that caused the game to crash and freeze without warning. + The bug that prevented the Nautilus effect from displaying has been fixed by adding its corresponding texture: &ldquo;breath_of_the_nautilus_effect.png&rdquo; Changes in Mode 2 + The &ldquo;terrain.material&rdquo; and &ldquo;entity.material&rdquo; files have been updated to improve performance and correct data errors.",
     "detailsFiltered": false,
     "publishedAt": "2025-08-13 12:34:51Z",
@@ -6905,7 +6905,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-24",
-    "sourceUpdatedAt": "2026-11-28",
+    "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2215/537/1003190454-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2215/537/1003190454-png.png",
@@ -9239,7 +9239,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-20",
-    "sourceUpdatedAt": "2026-11-28",
+    "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2292/422/screenshot-2026-11-28-182505-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2292/422/screenshot-2026-11-28-182505-png.png",
@@ -20311,7 +20311,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-06",
-    "sourceUpdatedAt": "2026-11-06",
+    "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2128/896/in_game_picture-jpg.jpg",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2128/896/in_game_picture-jpg.jpg",
@@ -54965,7 +54965,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-27",
-    "sourceUpdatedAt": "2026-11-27",
+    "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2155/526/mcpedl-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2155/526/mcpedl-png.png",
@@ -61202,7 +61202,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-10-08",
-    "sourceUpdatedAt": "2026-10-08",
+    "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2021/511/c6c3fa98-ab13-4f29-a35c-5715b162e9b2-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2021/511/c6c3fa98-ab13-4f29-a35c-5715b162e9b2-png.png",
@@ -66517,7 +66517,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-09-28",
-    "sourceUpdatedAt": "2026-09-28",
+    "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1420/630/1000038335-jpg.jpg",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1420/630/1000038335-jpg.jpg",
@@ -72629,7 +72629,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-09-17",
-    "sourceUpdatedAt": "2026-09-17",
+    "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1952/585/chatgpt-image-sep-17-2026-03_06_14-am-2-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1952/585/chatgpt-image-sep-17-2026-03_06_14-am-2-png.png",
@@ -107069,7 +107069,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-23",
-    "sourceUpdatedAt": "2026-11-28",
+    "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1608/793/file_00000000c014720891195a42f32c4afe-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1608/793/file_00000000c014720891195a42f32c4afe-png.png",
@@ -149271,5 +149271,35 @@
     "imagesAttemptedAt": "2026-11-29T05:35:19.574Z",
     "imagesAttemptedSourceUpdatedAt": "2026-10-14",
     "imagesFetchedAt": "2026-11-29"
+  },
+  {
+    "id": "mcpedl-prismatic-vibrant-visual-5e49ac246407",
+    "title": "Prismatic Vibrant Visual",
+    "author": "",
+    "category": "シェーダー",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/prismatic-vibrant-visual/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-11-29",
+    "sourceUpdatedAt": "2026-11-29",
+    "thumbnailUrl": "",
+    "galleryImages": []
+  },
+  {
+    "id": "mcpedl-nordic-operations-ca83ccca89db",
+    "title": "Nordic Operations",
+    "author": "",
+    "category": "その他",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/nordic-operations/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-11-29",
+    "sourceUpdatedAt": "2026-11-29",
+    "thumbnailUrl": "",
+    "galleryImages": []
   }
 ]
