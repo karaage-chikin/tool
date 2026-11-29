@@ -150300,15 +150300,25 @@
     "sourceType": "automatic",
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2285/986/1000273566-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2285/986/1000273566-png.png",
+      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://media.forgecdn.net/attachments/2203/519/1000251352-png.png",
+      "https://media.forgecdn.net/attachments/2165/432/proyek-baru-13-copy-df9811c-png.png",
+      "https://media.forgecdn.net/attachments/2252/872/1000259704-jpg.jpg",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
     "fullDescription": "Enhance your Minecraft experience with After Swing! Featuring multiple vibrant color variations, RGB effects, smooth animations, and compatibility with JA, A…",
     "detailsFiltered": false,
     "publishedAt": "2026-11-29",
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T12:55:41.711Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T12:55:45.467Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesFetchedAt": "2026-11-29"
   },
   {
     "id": "curseforge-goku-visuals-25d110c35191",
@@ -150322,13 +150332,28 @@
     "sourceType": "automatic",
     "createdAt": "2026-11-28",
     "sourceUpdatedAt": "2026-11-28",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://media.forgecdn.net/navbar-image-urls/navbar-image-url_e5ae6cb6-7689-49c3-8c81-581de040070a.webp",
+    "galleryImages": [
+      "https://media.forgecdn.net/navbar-image-urls/navbar-image-url_e5ae6cb6-7689-49c3-8c81-581de040070a.webp",
+      "https://media.forgecdn.net/navbar-image-urls/navbar-image-url_7ad3f0db-115c-42cd-86c0-6ab10978b0e9.webp",
+      "https://static-beta.curseforge.com/images/cf_legacy.png",
+      "https://static-beta.curseforge.com/images/rev/authors_70.webp",
+      "https://media.forgecdn.net/attachments/2290/986/erasio_minecraft_spruce_taiga_at_night_daea7c12.png",
+      "https://media.forgecdn.net/attachments/2291/4/erasio_cows_grazing_in_forest_clearing_d7e90b70-1.png",
+      "https://media.forgecdn.net/attachments/2291/5/screenshot_20261128104759-png.png",
+      "https://media.forgecdn.net/attachments/2291/6/screenshot_20261128104740-png.png",
+      "https://media.forgecdn.net/attachments/2291/7/erasio_glowing_ores_in_forest_clearing_27606636.png",
+      "https://media.forgecdn.net/attachments/2291/20/0ee7a1e1-c168-4c8a-a822-62fd494ab93d-2-png.png",
+      "https://media.forgecdn.net/attachments/description/1836728/description_c89a1ed9-fbd5-4814-8336-8d4f22daeae6.png"
+    ],
     "fullDescription": "Goku VisualsByUDGAMERBringing golden sunbeams, crystal-clear turquoise water, glowing ores, warm lanterns, and cinematic Nether & End atmospheres without hurting performance.DownloadDescriptionCommentsFilesGallery (7)Relationserasio_Minecraft_spruce_taiga_at_night_daea7c12.pngerasio_Cows_grazing_in_forest_clearing_d7e90b70 (1).pngScreenshot_20261128104759.pngScreenshot_20261128104740.pngerasio_Glowing_ores_in_forest_clearing_27606636.pngmcpedlDescriptionTransform your Minecraft Bedrock world into a warm, cinematic, and vibrant experience without losing the charm of vanilla blocks. UD's Goku Visuals is crafted from the ground up using Minecraft's official Vibrant Visuals deferred lighting and PBR pipeline—delivering golden sunbeams, crystal-clear turquoise water, glowing ores, and rich atmospheric depth across every dimension with smooth, playable performance. 🌟 Visual Highlights Golden God Rays & Forest Atmosphere — Warm amber light shafts pierce through tree canopies while deep, natural shadows add cinematic depth to every biome. Dreamy Sunrise & Sunset — Rich golden-peach horizons, intense sun bloom, and soft Mie scattering turn every morning and evening into a scenic moment. Crystal-Clear Turquoise Water — Balanced water optics let you see the sandy seabed, kelp, and seagrass clearly, paired with shimmering caustics and crisp surface reflections. Glowing Ores & Warm Point Lights — Overworld and Nether ores glow softly in the dark with subtle bloom, while lanterns, torches, and campfires cast warm golden-orange light. Moody Starry Nights & Rain — Dusty plum-slate night skies, crisp stars, a glowing moon halo, and atmospheric volumetric fog during rainstorms. Filmic ACES Color Grading — Carefully tuned contrast, warm highlights, and vibrant natural greens that make every screenshot pop. 🌍 Dimension Overhauls Overworld: Custom biome-tuned fogs for Plains, Forests, Taiga, Cherry Groves, and Oceans—keeping days bright and warm, nights moody, and rainstorms misty. The Nether: High-contrast crimson and cyan atmospheres across all 5 Nether biomes, paired with intense emissive lava glow and sparkling Nether ores. The End: Deep violet-purple skies, atmospheric ground haze, and high-contrast obsidian and End Stone visuals. ⚙️ Recommended In-Game Settings To get the exact look shown in the screenshots: Graphics Mode: Vibrant Visuals (must be enabled from the Main Menu) Bloom: ON Volumetric Fog Quality: Medium or High Reflections Quality: Medium or High Shadow Quality: Medium or High (use Low on older mobile devices for 60 FPS) 📥 How to Install Download and open UDsGokuVisuals.mcpack to import it into Minecraft. From the Main Menu, go to Settings → Video → Graphics Mode and select Vibrant Visuals. Activate UD's Goku Visuals under Global Resources or in your world's Resource Packs settings. Load into your world and enjoy! 📱 Compatibility & Credits Supported Versions: Minecraft Bedrock 1.21.80 and all newer updates. Supported Devices: Windows, Android, and iOS devices that support Vibrant Visuals. Author: UDGAMER — Original pack. Please do not re-upload or redistribute without permission. Goku Visuals TeamUDGAMEROwner1Followers20Projects84.4KDownloadsSHADER MAKERMore from UDGAMERView allBADY VISUALSByUDGAMER10.0KTexture PacksCinematic, anime-inspired Vibrant Visuals (Deferred PBR) shader for Minecraft Bedrock 1.21.80+. Experience soft peach-golden sunrises, volumetric god rays, crystal-clear turquoise waters, warm glowing lanterns, and ....10.0KNovember 29, 2026Texture Packs+4ViewDownloadUD's Mesosphere VISUALSByUDGAMER3.3KTexture PacksUD's Mesosphere VISUALS brings dreamy atmospheric skies, crystal-clear teal water, warm lantern nights, and vibrant ACES color grading to Minecraft Bedrock’s Vibrant Visuals (1.21.80+). Created by UDGAMER.3.3KNovember 27, 2026Texture Packs+4ViewDownloadEdge VISUALSByUDGAMER2.0KTexture PacksAnime-cinematic PBR deferred shader pack built natively for Minecraft Bedrock 1.21.80+ by UDGAMER. Experience hyper-realistic volumetric god rays, dreamy pastel sunsets, glowing neon emissives, crystal-clear reflective water, and majestic teal auroras2.0KNovember 27, 2026Texture Packs+4ViewDownloadUD's WING VISUALSByUDGAMER3.4KTexture PacksAesthetic anime vibe to Minecraft Bedrock! Enjoy purple-pink sunset skies, 3D rounded clouds, glowing circular celestial bodies, dancing Aurora nights, crystal-clear water, and warm glowing lanterns with official Vibrant Visuals PBR lighting.3.4KNovember 27, 2026Texture Packs+2ViewDownloadBADY VISUALSByUDGAMER10.0KTexture PacksCinematic, anime-inspired Vibrant Visuals (Deferred PBR) shader for Minecraft Bedrock 1.21.80+. Experience soft peach-golden sunrises, volumetric god rays, crystal-clear turquoise waters, warm glowing lanterns, and ....10.0KNovember 29, 2026Texture Packs+4ViewDownloadUD's Mesosphere VISUALSByUDGAMER3.3KTexture PacksUD's Mesosphere VISUALS brings dreamy atmospheric skies, crystal-clear teal water, warm lantern nights, and vibrant ACES color grading to Minecraft Bedrock’s Vibrant Visuals (1.21.80+). Created by UDGAMER.3.3KNovember 27, 2026Texture Packs+4ViewDownloadEdge VISUALSByUDGAMER2.0KTexture PacksAnime-cinematic PBR deferred shader pack built natively for Minecraft Bedrock 1.21.80+ by UDGAMER. Experience hyper-realistic volumetric god rays, dreamy pastel sunsets, glowing neon emissives, crystal-clear reflective water, and majestic teal auroras2.0KNovember 27, 2026Texture Packs+4ViewDownloadUD's WING VISUALSByUDGAMER3.4KTexture PacksAesthetic anime vibe to Minecraft Bedrock! Enjoy purple-pink sunset skies, 3D rounded clouds, glowing circular celestial bodies, dancing Aurora nights, crystal-clear water, and warm glowing lanterns with official Vibrant Visuals PBR lighting.3.4KNovember 27, 2026Texture Packs+2ViewDownload",
     "detailsFiltered": false,
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T12:55:41.672Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-28"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-28",
+    "imagesAttemptedAt": "2026-11-29T12:55:45.467Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-28",
+    "imagesFetchedAt": "2026-11-29"
   },
   {
     "id": "curseforge-green-world-c2c81af00b11",
@@ -150342,13 +150367,22 @@
     "sourceType": "automatic",
     "createdAt": "2026-11-28",
     "sourceUpdatedAt": "2026-11-28",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://media.forgecdn.net/navbar-image-urls/navbar-image-url_e5ae6cb6-7689-49c3-8c81-581de040070a.webp",
+    "galleryImages": [
+      "https://media.forgecdn.net/navbar-image-urls/navbar-image-url_e5ae6cb6-7689-49c3-8c81-581de040070a.webp",
+      "https://media.forgecdn.net/navbar-image-urls/navbar-image-url_7ad3f0db-115c-42cd-86c0-6ab10978b0e9.webp",
+      "https://static-beta.curseforge.com/images/cf_legacy.png",
+      "https://static-beta.curseforge.com/images/rev/authors_70.webp",
+      "https://media.forgecdn.net/attachments/2290/678/green-world-icon-png.png"
+    ],
     "fullDescription": "",
     "detailsFiltered": true,
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T12:55:41.778Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-28"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-28",
+    "imagesAttemptedAt": "2026-11-29T12:55:45.467Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-28",
+    "imagesFetchedAt": "2026-11-29"
   },
   {
     "id": "curseforge-red-everything-76b37fd8cad9",
@@ -150362,12 +150396,22 @@
     "sourceType": "automatic",
     "createdAt": "2026-11-28",
     "sourceUpdatedAt": "2026-11-28",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://media.forgecdn.net/navbar-image-urls/navbar-image-url_e5ae6cb6-7689-49c3-8c81-581de040070a.webp",
+    "galleryImages": [
+      "https://media.forgecdn.net/navbar-image-urls/navbar-image-url_e5ae6cb6-7689-49c3-8c81-581de040070a.webp",
+      "https://media.forgecdn.net/navbar-image-urls/navbar-image-url_7ad3f0db-115c-42cd-86c0-6ab10978b0e9.webp",
+      "https://static-beta.curseforge.com/images/cf_legacy.png",
+      "https://static-beta.curseforge.com/images/rev/authors_70.webp",
+      "https://media.forgecdn.net/attachments/2290/687/cover-jpg.jpg",
+      "https://media.forgecdn.net/attachments/2290/688/screenshot-png.png"
+    ],
     "fullDescription": "",
     "detailsFiltered": true,
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T12:55:41.747Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-28"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-28",
+    "imagesAttemptedAt": "2026-11-29T12:55:45.467Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-28",
+    "imagesFetchedAt": "2026-11-29"
   }
 ]
