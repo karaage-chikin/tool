@@ -151361,6 +151361,13 @@
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "",
-    "galleryImages": []
+    "galleryImages": [],
+    "fullDescription": "One simples pokémon overlay for Minecraft bedrock",
+    "detailsFiltered": false,
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T14:48:19.034Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   }
 ]
