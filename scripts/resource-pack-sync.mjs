@@ -89,7 +89,8 @@ function cardDate($,card){
   if(p.sourceType==="automatic"&&(!p.title||/^\d+(?:\.\d+)?$/.test(p.title)||/^image$/i.test(p.title)))return false;
   if(!p.sourceUpdatedAt)return p.sourceType!=="automatic";
   const d=new Date(p.sourceUpdatedAt+"T00:00:00Z");
-  return Number.isNaN(d.getTime())||d>=cutoff;
+  if(Number.isNaN(d.getTime()))return p.sourceType!=="automatic";
+  return d>=cutoff;
  });
  removed=before-retained.length;
  fs.writeFileSync(path,JSON.stringify(retained,null,2)+"\n");
