@@ -503,12 +503,17 @@ export default {
         const meta=await env.DB.prepare("SELECT COUNT(*) AS count,COALESCE(MAX(updated_at),0) AS updated FROM resource_packs").first();
         const etag='"packs-'+Number(meta?.count||0)+'-'+Number(meta?.updated||0)+'"';
         if(request.headers.get("If-None-Match")===etag)return new Response(null,{status:304,headers:{...cors(origin),ETag:etag,"Cache-Control":"no-store"}});
-        const result = await env.DB.prepare(
-          "SELECT id,title,author,category,description,source_url,compatibility,source,created_at,thumbnail_url,gallery_json,direct_download_url,direct_download_allowed FROM resource_packs ORDER BY created_at DESC, title COLLATE NOCASE"
-        ).all();
+        const requestedLimit=Number(url.searchParams.get("limit")||0),requestedOffset=Number(url.searchParams.get("offset")||0);
+        const paged=Number.isFinite(requestedLimit)&&requestedLimit>0;
+        const limit=paged?Math.max(1,Math.min(500,Math.floor(requestedLimit))):0;
+        const offset=paged?Math.max(0,Math.min(1000000,Math.floor(requestedOffset)||0)):0;
+        const sql="SELECT id,title,author,category,description,source_url,compatibility,source,created_at,thumbnail_url,gallery_json,direct_download_url,direct_download_allowed FROM resource_packs ORDER BY created_at DESC, title COLLATE NOCASE";
+        const result=paged?await env.DB.prepare(sql+" LIMIT ? OFFSET ?").bind(limit,offset).all():await env.DB.prepare(sql).all();
         await ensureDeletedTable(env);
         const deleted=await env.DB.prepare("SELECT id FROM resource_pack_deleted WHERE restored_at IS NULL").all();
-        return reply({ packs: (result.results || []).map(normalize), deletedIds:(deleted.results||[]).map(row=>row.id) }, 200, origin, {ETag:etag});
+        const payload={packs:(result.results||[]).map(normalize),deletedIds:(deleted.results||[]).map(row=>row.id)};
+        if(paged)Object.assign(payload,{total:Number(meta?.count||0),limit,offset,hasMore:offset+payload.packs.length<Number(meta?.count||0)});
+        return reply(payload, 200, origin, {ETag:etag});
       } catch (error) {
         console.error("Pack listing failed", error);
         return reply({ error: "一覧を読み込めませんでした。" }, 503, origin);
