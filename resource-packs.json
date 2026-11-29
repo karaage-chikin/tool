@@ -391,11 +391,13 @@
     ],
     "imagesFetchedAt": "2026-11-28",
     "sourceUpdatedAt": "2026-11-29",
-    "fullDescription": "texture packs for XpGames backrooms addon",
+    "fullDescription": "A texture packs for XpGames backrooms addon.",
     "detailsFiltered": false,
     "publishedAt": "2026-10-12",
-    "updatedAt": "2026-11-28",
-    "detailsFetchedAt": "2026-11-28"
+    "updatedAt": "2026-11-29",
+    "detailsFetchedAt": "2026-11-29",
+    "detailsAttemptedAt": "2026-11-29T02:29:33.631Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "seed-017",
