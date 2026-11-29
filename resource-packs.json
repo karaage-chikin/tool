@@ -126746,38 +126746,6 @@
     "detailsFetchedAt": "2026-11-27"
   },
   {
-    "id": "mcpedl-nerdux-better-netherite-pack-ce297199b1dd",
-    "title": "Nerdux's Better Netherite",
-    "author": "",
-    "category": "その他",
-    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
-    "sourceUrl": "https://mcpedl.com/nerdux-better-netherite-pack/",
-    "compatibility": "Bedrock向け（配布元でバージョン確認）",
-    "source": "MCPEDL",
-    "sourceType": "automatic",
-    "createdAt": "2025-11-29",
-    "sourceUpdatedAt": "2025-11-29",
-    "thumbnailUrl": "https://media.forgecdn.net/attachments/1406/997/newthumbnail_20251116000514-jpg.jpg",
-    "galleryImages": [
-      "https://media.forgecdn.net/attachments/1406/997/newthumbnail_20251116000514-jpg.jpg",
-      "https://cdn.mcpedl.com/web/content/logo.png",
-      "https://media.forgecdn.net/attachments/1970/941/untitled7_20260924062858-png.png",
-      "https://r2.mcpedl.com/submissions/96357/100/mcpedl20221230224624_1-520x245.png",
-      "https://r2.mcpedl.com/submissions/91775/100/thumbnail-mcpedl20220827174820_1-520x245.png",
-      "https://r2.mcpedl.com/users/1152351/31ff53e292b7d58bc3b405f5c2ca900b.png",
-      "https://r2.mcpedl.com/users/746097/e5a3e2946c1522d3cd206de4f787daee.png",
-      "https://r2.mcpedl.com/users/614992/46feeedfa2bb8366e85f55d606cf0f6f.png",
-      "https://r2.mcpedl.com/users/319499/c04dd4805b4dd1f6344c431821dc5f50.png",
-      "https://cdn.mcpedl.com/web/ow_logo.png"
-    ],
-    "imagesFetchedAt": "2026-11-27",
-    "fullDescription": "A Bedrock port for Java Edition \"Nerdux Better Netherite Pack 1.19\" by Nerdux that changes the look of netherite armor, netherite ingots, and netherite tools.",
-    "detailsFiltered": false,
-    "publishedAt": "2025-11-29",
-    "updatedAt": "2025-11-29",
-    "detailsFetchedAt": "2026-11-27"
-  },
-  {
     "id": "modbay-8064-felix-animation-reimagined-html-5eee5547d410",
     "title": "Thank you",
     "author": "",
@@ -133121,37 +133089,6 @@
     "detailsFetchedAt": "2026-11-28"
   },
   {
-    "id": "modbay-5879-minatlikha-filipino-language-html-2b2e382694a1",
-    "title": "Minat'Likha: Filipino Language Overhaul",
-    "author": "AdvanceCrafts / VanceHerschel13Version: Bedrock Edition (Mobile/Windows)Updated",
-    "category": "言語・フォント",
-    "description": "Minat'Likha fully localizes Minecraft Bedrock into formal Filipino, translating UI, items, menus, and in-game text to deep Tagalog for immersive national-language play.",
-    "sourceUrl": "https://modbay.org/textures/5879-minatlikha-filipino-language.html/",
-    "compatibility": "Bedrock向け（配布元でバージョン確認）",
-    "source": "ModBay",
-    "sourceType": "automatic",
-    "createdAt": "2025-11-29",
-    "sourceUpdatedAt": "2025-11-29",
-    "thumbnailUrl": "https://modbay.org/uploads/posts/2025-12/3e18ce63a4_minatlikha-filipino-language-cover.webp",
-    "galleryImages": [
-      "https://modbay.org/uploads/posts/2025-12/3e18ce63a4_minatlikha-filipino-language-cover.webp",
-      "https://modbay.org/templates/Modbay2/images/logo_s.png",
-      "https://modbay.org/uploads/posts/2025-11/medium/59ad6f5b29dff_minatlikha-filipino-language-screenshot.webp",
-      "https://modbay.org/uploads/posts/2025-12/medium/c5523b891b_minatlikha-filipino-language.webp",
-      "https://modbay.org/uploads/posts/2025-11/medium/f1772a44885c8_minatlikha-filipino-language-screenshot.webp",
-      "https://modbay.org/uploads/posts/2025-11/medium/33010491d023f_minatlikha-filipino-language-screenshot.webp",
-      "https://modbay.org/uploads/posts/2026-06/fde28f68d7_classic-textures-fix-cover.webp",
-      "https://modbay.org/uploads/posts/2025-05/73a66f0d36_vanilla-rtx-texture-pack-cover.webp",
-      "https://modbay.org/uploads/posts/2024-04/overgrown-a-nature-overhaul-main-cover.webp",
-      "https://modbay.org/uploads/posts/2024-12/vanilla-pbr-v2-10-cover.webp",
-      "https://modbay.org/uploads/posts/2025-01/gui-overhaul-main-cover.webp"
-    ],
-    "imagesFetchedAt": "2026-11-28",
-    "fullDescription": "",
-    "detailsFiltered": true,
-    "detailsFetchedAt": "2026-11-28"
-  },
-  {
     "id": "modbay-5994-os-one-piece-html-24b05b2f185b",
     "title": "OS's One Piece",
     "author": "the legendary Straw Hat Pirates, reimagined 1 0 61",
@@ -135643,7 +135580,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-28",
-    "sourceUpdatedAt": "2026-11-28",
+    "sourceUpdatedAt": "2026-11-29",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2294/266/thumbnail-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2294/266/thumbnail-png.png",
@@ -135661,5 +135598,20 @@
     "updatedAt": "2026-11-28",
     "detailsFetchedAt": "2026-11-28",
     "imagesFetchedAt": "2026-11-28"
+  },
+  {
+    "id": "mcpedl-ethercraft-dream-dimension-b48af24bba6e",
+    "title": "Ethercraft: Dream dimension",
+    "author": "",
+    "category": "その他",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/ethercraft-dream-dimension/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-11-28",
+    "sourceUpdatedAt": "2026-11-28",
+    "thumbnailUrl": "",
+    "galleryImages": []
   }
 ]
