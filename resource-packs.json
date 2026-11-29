@@ -211,12 +211,13 @@
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2284/14/28c0e5ab-f4da-4f5f-99c6-2cb98149e6d6-1-png.png",
       "https://cdn.mcpedl.com/web/content/logo.png",
-      "https://media.forgecdn.net/attachments/2268/429/super-jump-boots-1-png.png",
       "https://media.forgecdn.net/attachments/2021/818/84159e41-a09a-45bd-8bf5-3e76c091e131-png.png",
+      "https://media.forgecdn.net/attachments/2268/429/super-jump-boots-1-png.png",
       "https://media.forgecdn.net/attachments/2254/4/26948d6f-fd47-4d83-b5b4-2768bbfa41cb-1-png.png",
+      "https://r2.mcpedl.com/users/4459898/3ae26efc5e9f8aa32e101f110158c039.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
     "fullDescription": "Cinematic, anime-inspired Vibrant Visuals (Deferred PBR) shader for Minecraft Bedrock 1.21.80+. Experience soft peach-golden sunrises, volumetric god rays, c…",
     "detailsFiltered": false,
@@ -224,7 +225,9 @@
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T08:32:38.653Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T08:32:42.725Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "seed-011",
@@ -2366,7 +2369,7 @@
       "https://media.forgecdn.net/attachments/2259/744/thumbnail-png.png",
       "https://cdn.mcpedl.com/web/content/logo.png",
       "https://media.forgecdn.net/attachments/2259/79/thumbnail-png.png",
-      "https://media.forgecdn.net/attachments/1839/95/captura-de-pantalla-2026-08-02-150145-png.png",
+      "https://media.forgecdn.net/attachments/2294/266/thumbnail-png.png",
       "https://r2.mcpedl.com/users/972587/f7bad91dc248232cc22dd82e3a14d336.png",
       "https://r2.mcpedl.com/users/598965/7184947954ed2b1c460f9c03eaef6eb4.png",
       "https://r2.mcpedl.com/users/3737801/b2ceace79f17153c1ab0fbd136a3fc68.png",
@@ -2379,7 +2382,7 @@
       "https://r2.mcpedl.com/users/1065461/da6ea6e07b84a16751ef8d3ddaf78b8f.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
     "fullDescription": "Resource pack that adds a more interesting and mysterious style to the user interface, with extra features.",
     "detailsFiltered": false,
@@ -2387,7 +2390,9 @@
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T08:32:38.757Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T08:32:42.725Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "seed-092",
@@ -6921,14 +6926,16 @@
       "https://r2.mcpedl.com/users/5951007/a8e2e49d13bc61ea06f1f545c97d8ca9.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-28",
+    "imagesFetchedAt": "2026-11-29",
     "fullDescription": "🔴 The Red Best Tools is a custom Minecraft Bedrock texture pack featuring unique red, dark purple, and black tool designs. Give your tools a bold new look!",
     "detailsFiltered": false,
     "publishedAt": "2026-11-17",
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T08:32:38.608Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T08:32:42.725Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-garota-happy-ghast",
@@ -9257,14 +9264,16 @@
       "https://r2.mcpedl.com/users/3094329/dd5f56726ffeb822d9f6267e1f36a3c6.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-28",
+    "imagesFetchedAt": "2026-11-29",
     "fullDescription": "Newb X Manyzz - Upgrade Minecraft visuals: vibrant colors, realistic lighting, immersive effects",
     "detailsFiltered": false,
     "publishedAt": "2026-03-04",
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T08:32:38.854Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T08:32:42.725Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-baku-x-rtx-shader",
@@ -20329,14 +20338,16 @@
       "https://media.forgecdn.net/attachments/2272/137/mcpedl-jpg.jpg",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-11-29",
     "fullDescription": "Brightens dark areas so you can see at night and underground, with subpacks for normal Minecraft and patched APK.",
     "detailsFiltered": false,
     "publishedAt": "2026-11-01",
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T08:32:38.670Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T08:32:42.725Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-verity-ui-inventory",
@@ -54985,14 +54996,16 @@
       "https://media.forgecdn.net/attachments/2272/137/mcpedl-jpg.jpg",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-11-29",
     "fullDescription": "A sound pack that gives Minecraft's everyday sounds a soft hall-style echo, with custom block-break, step and hit sounds.",
     "detailsFiltered": false,
     "publishedAt": "2026-11-09",
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T08:32:38.792Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T08:32:42.725Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-partical-disabler-fps-boost-optimizer-f0082adad4e1",
@@ -61224,14 +61237,16 @@
       "https://media.forgecdn.net/attachments/2216/173/erasio_adjusting_background_blur_and_text_6a7c1970.jpg",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-11-29",
     "fullDescription": "YG SHADER brings a vivid, glowing Vibrant Visuals atmosphere to Minecraft Bedrock — pink sun rays in cherry blossom groves, green rays in forests, dramatic p…",
     "detailsFiltered": false,
     "publishedAt": "2026-10-08",
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T08:32:38.770Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T08:32:42.725Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-base-visuals-9f274477cf2b",
@@ -66549,14 +66564,16 @@
       "https://r2.mcpedl.com/users/5117049/635cab8a3f3cc691f9f99e0e2de0e8b7.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-11-29",
     "fullDescription": "A retro nostalgia pack that restores classic Minecraft textures, colors, sounds and mobs. Includes old ores, Alpha foliage, old planks, classic UI, old cloud…",
     "detailsFiltered": false,
     "publishedAt": "2025-12-03",
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T08:32:38.985Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T08:32:42.725Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-apexcraft-01df240ef7d8",
@@ -72655,14 +72672,16 @@
       "https://media.forgecdn.net/attachments/2216/173/erasio_adjusting_background_blur_and_text_6a7c1970.jpg",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-11-29",
     "fullDescription": "YG Fantasy Shader transforms Minecraft Bedrock with radiant sunrises, bold sun rays, richly colorful skies, immersive volumetric fog, and brilliant glowing o…",
     "detailsFiltered": false,
     "publishedAt": "2026-09-17",
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T08:32:38.463Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T08:32:42.725Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-ggshader-917490afb3ac",
@@ -107101,14 +107120,16 @@
       "https://r2.mcpedl.com/users/4117860/01f4cb8376c2c8b5700c5c5a36d92106.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-28",
+    "imagesFetchedAt": "2026-11-29",
     "fullDescription": "",
     "detailsFiltered": true,
     "publishedAt": "2026-04-01",
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T08:32:38.841Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T08:32:42.725Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-pink-diamond-5a15e9a59d56",
@@ -149304,15 +149325,25 @@
     "sourceType": "automatic",
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2259/996/picsart_26-11-22_11-25-29-294-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2259/996/picsart_26-11-22_11-25-29-294-png.png",
+      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://media.forgecdn.net/attachments/2202/77/video_1-9mb-gif.gif",
+      "https://media.forgecdn.net/attachments/2171/489/picsart_26-11-09_12-11-54-676-png.png",
+      "https://media.forgecdn.net/attachments/2177/191/d-png.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
     "fullDescription": "Prismatic Vibrant Visual brings Minecraft to life with bright cyan skies, soft glowing light, shimmering caustic-lit water, and a calm, dreamy atmosphere acr…",
     "detailsFiltered": false,
     "publishedAt": "2026-11-23",
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T08:32:38.801Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T08:32:42.725Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesFetchedAt": "2026-11-29"
   },
   {
     "id": "mcpedl-nordic-operations-ca83ccca89db",
@@ -149326,14 +149357,24 @@
     "sourceType": "automatic",
     "createdAt": "2026-11-29",
     "sourceUpdatedAt": "2026-11-29",
-    "thumbnailUrl": "",
-    "galleryImages": [],
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2040/245/5801-jpg.jpg",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2040/245/5801-jpg.jpg",
+      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://media.forgecdn.net/attachments/2205/397/christmashaven-jpg.jpg",
+      "https://media.forgecdn.net/attachments/2166/652/6567-png.png",
+      "https://media.forgecdn.net/attachments/2007/217/5694-png.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
     "fullDescription": "Nordic Operations has a Swedish and Nordic visual influence, with names and game mechanics tailored for Minecraft.",
     "detailsFiltered": false,
     "publishedAt": "2026-10-01",
     "updatedAt": "2026-11-29",
     "detailsFetchedAt": "2026-11-29",
     "detailsAttemptedAt": "2026-11-29T08:32:38.518Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29"
+    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesAttemptedAt": "2026-11-29T08:32:42.725Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-29",
+    "imagesFetchedAt": "2026-11-29"
   }
 ]
