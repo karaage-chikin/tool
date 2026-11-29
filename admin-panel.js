@@ -46,7 +46,7 @@ async function api(path){
 
 let liveScanLastId=0;
 function liveEventLabel(x){
- const map={page_request:"ページ取得開始",page_loaded:"ページ取得完了",listing_scan:"一覧ページ巡回",listing_result:"一覧解析完了",candidate_found:"候補を発見",candidate_skipped:"候補を除外",candidate_added:"図鑑に追加",collector_error:"収集エラー"};
+ const map={page_request:"ページ取得開始",page_loaded:"ページ取得完了",listing_scan:"一覧ページ巡回",listing_result:"一覧解析完了",candidate_filter:"候補の条件判定",candidate_found:"候補を発見",candidate_skipped:"候補を除外",candidate_added:"図鑑に追加",discovery_result:"検索結果を解析",discovery_candidates:"検索候補を取得",discovery_error:"検索取得エラー",manifest_tree_unavailable:"GitHub構成情報を取得できず",collector_error:"収集エラー"};
  return map[x.event_type]||x.event_type;
 }
 function liveScanRows(logs){
@@ -56,7 +56,7 @@ function liveScanRows(logs){
   const title=x.title?'<strong>'+esc(x.title)+'</strong>':"";
   const url=x.url?'<a href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">'+esc(x.url)+'</a>':"";
   const extra=detail.reason||detail.status||detail.page&&("ページ "+detail.page)||"";
-  const tone=x.event_type==="candidate_added"?"good":x.event_type==="candidate_skipped"?"muted":x.event_type==="collector_error"?"error":"";
+  const tone=x.event_type==="candidate_added"?"good":x.event_type==="candidate_skipped"?"muted":x.event_type==="collector_error"||x.event_type==="discovery_error"?"error":"";
   return '<article class="live-scan-row '+tone+'"><div class="live-scan-meta"><span>'+esc(when)+'</span><b>'+esc(x.provider||"")+'</b><span>'+esc(liveEventLabel(x))+'</span></div>'+title+(extra?'<div class="muted">'+esc(extra)+'</div>':"")+(url?'<div class="live-scan-url">'+url+'</div>':"")+'</article>';
  }).join("");
 }
