@@ -151860,5 +151860,37 @@
     "imagesAttemptedAt": "2026-11-30T14:44:53.947Z",
     "imagesAttemptedSourceUpdatedAt": "2026-11-30",
     "imagesFetchedAt": "2026-11-30"
+  },
+  {
+    "id": "mcpedl-valhalla-b36649e16d91",
+    "title": "Valhalla",
+    "author": "",
+    "category": "その他",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/valhalla/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-11-30",
+    "sourceUpdatedAt": "2026-11-30",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2307/433/1796060821320-jpg.jpg",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2307/433/1796060821320-jpg.jpg",
+      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://media.forgecdn.net/attachments/1884/486/img_20260821_115436-jpg.jpg",
+      "https://media.forgecdn.net/attachments/1849/844/screenshot_20260807-094119-jpg.jpg",
+      "https://media.forgecdn.net/attachments/1859/769/screenshot_20260809-163133-jpg.jpg",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "A 100% vanilla texture With superior visual quality to the default textures",
+    "detailsFiltered": false,
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-30",
+    "detailsFetchedAt": "2026-11-30",
+    "detailsAttemptedAt": "2026-11-30T17:54:58.505Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-30",
+    "imagesAttemptedAt": "2026-11-30T17:54:59.286Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-30",
+    "imagesFetchedAt": "2026-11-30"
   }
 ]
