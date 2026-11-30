@@ -151905,5 +151905,36 @@
     "imagesAttemptedAt": "2026-11-30T17:54:59.286Z",
     "imagesAttemptedSourceUpdatedAt": "2026-11-30",
     "imagesFetchedAt": "2026-11-30"
+  },
+  {
+    "id": "mcpedl-lots-of-hotbar-272ad62a78bf",
+    "title": "Lots of Hotbars",
+    "author": "",
+    "category": "その他",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/lots-of-hotbar/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-11-30",
+    "sourceUpdatedAt": "2026-11-30",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2307/690/untitled87_20261201024329-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2307/690/untitled87_20261201024329-png.png",
+      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
+      "https://r2.mcpedl.com/submissions/129006/100/file00000000d80061f6843ff3d8328177d8conversationid67f9aeb3ee4c800c855f80c9f2da6daemessageid365a926ca9a441ffadf3c5f8302bed02_1-520x245.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "10+ Hand drawn hotbar textures to make your HUD feel fancy, clean, and nice!",
+    "detailsFiltered": false,
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-30",
+    "detailsFetchedAt": "2026-11-30",
+    "detailsAttemptedAt": "2026-11-30T18:57:40.863Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-30",
+    "imagesAttemptedAt": "2026-11-30T18:57:41.843Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-30",
+    "imagesFetchedAt": "2026-11-30"
   }
 ]
