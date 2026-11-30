@@ -247,7 +247,7 @@ function exportStudioPack(preferredExtension){
     const png=new Uint8Array(await blob.arrayBuffer());
     const resourceFiles=buildResourcePackFiles(name,path,png);
     let files=resourceFiles;
-    if(includeChunkBorder) files.push(...buildChunkBorderResourceFiles());
+    if(includeChunkBorder){const chunkFiles=buildChunkBorderResourceFiles();const manifestFile=chunkFiles.find(file=>file.name==='manifest.json');files=files.filter(file=>file.name!=='manifest.json');files.unshift(manifestFile);files.push(...chunkFiles.filter(file=>file.name!=='manifest.json'));}
     downloadBlob(zipStore(files),name.replace(/[\\/:*?"<>|]/g,'_')+preferredExtension);
     $('#exportStatus').textContent=includeChunkBorder
      ?'チャンク境界表示入り .mcpack を作成しました。リソースパックを有効にし、三人称視点でオフハンドにオウムガイの殻を持つと表示、外すと非表示になります。'
