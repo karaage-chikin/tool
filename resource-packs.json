@@ -25967,22 +25967,26 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-10-29",
-    "sourceUpdatedAt": "2026-11-01",
+    "sourceUpdatedAt": "2026-11-30",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2105/933/screenshot_20261025_170247_levilauncher-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2105/933/screenshot_20261025_170247_levilauncher-png.png",
       "https://cdn.mcpedl.com/web/content/logo.png",
       "https://media.forgecdn.net/attachments/1880/583/screenshot_20260819_121659_levilauncher-png.png",
       "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
-      "https://media.forgecdn.net/attachments/1308/602/mcpedl.png",
+      "https://r2.mcpedl.com/submissions/129006/100/file00000000d80061f6843ff3d8328177d8conversationid67f9aeb3ee4c800c855f80c9f2da6daemessageid365a926ca9a441ffadf3c5f8302bed02_1-520x245.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
-    "fullDescription": "v1.0.0 &ndash; Java UI & 32x Texture Redesign Redesigned the Minecraft Bedrock Edition interface to resemble Java Edition Introduced high-resolution 32x textures for enhanced visual detail Updated the main menu and UI elements with a classic Java-inspired design Improved the overall visual experience with a clean, consistent style",
+    "imagesFetchedAt": "2026-11-30",
+    "fullDescription": "A texture pack inspired by the Minecraft Java Edition interface, adapted for Minecraft Bedrock Edition",
     "detailsFiltered": false,
-    "publishedAt": "2026-11-01 10:51:39Z",
-    "updatedAt": "2026-11-01 14:18:14Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-11-01",
+    "updatedAt": "2026-11-30",
+    "detailsFetchedAt": "2026-11-30",
+    "detailsAttemptedAt": "2026-11-30T21:57:41.004Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-30",
+    "imagesAttemptedAt": "2026-11-30T21:57:41.973Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-30"
   },
   {
     "id": "mcpedl-silvaaxc-v3",
