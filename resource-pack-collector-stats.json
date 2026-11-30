@@ -11,16 +11,16 @@
       "scanned": 0,
       "added": 0,
       "errors": 0,
-      "durationMs": 867,
+      "durationMs": 813,
       "sources": [
         "Faithful Official"
       ]
     },
     "Worker 3": {
-      "scanned": 103,
+      "scanned": 104,
       "added": 0,
       "errors": 0,
-      "durationMs": 33078,
+      "durationMs": 24862,
       "sources": [
         "CurseForge",
         "ModBay",
@@ -94,9 +94,9 @@
       "lastError": "HTTP 403 at https://www.planetminecraft.com/texture-packs/"
     },
     "CurseForge": {
-      "scanned": 66,
+      "scanned": 67,
       "added": 0,
-      "duplicates": 123,
+      "duplicates": 124,
       "tooOld": 0,
       "noDate": 0,
       "notBedrock": 0,
