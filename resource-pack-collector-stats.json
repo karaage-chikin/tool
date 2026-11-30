@@ -11,7 +11,7 @@
       "scanned": 0,
       "added": 0,
       "errors": 0,
-      "durationMs": 622,
+      "durationMs": 686,
       "sources": [
         "Faithful Official"
       ]
@@ -20,7 +20,7 @@
       "scanned": 102,
       "added": 0,
       "errors": 0,
-      "durationMs": 23158,
+      "durationMs": 23980,
       "sources": [
         "CurseForge",
         "ModBay",
@@ -41,7 +41,7 @@
   },
   "sourceStats": {
     "MCPEDL category listing": {
-      "scanned": 179,
+      "scanned": 178,
       "added": 0,
       "updated": 0,
       "removed": 0,
