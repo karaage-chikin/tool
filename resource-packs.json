@@ -151662,5 +151662,37 @@
     "imagesAttemptedAt": "2026-11-30T02:09:26.262Z",
     "imagesAttemptedSourceUpdatedAt": "2026-11-30",
     "imagesFetchedAt": "2026-11-30"
+  },
+  {
+    "id": "mcpedl-semi-realistic-exotica-s-r-e-ca160b78138b",
+    "title": "Semi-Realistic Exotica (S.R.E.)",
+    "author": "",
+    "category": "その他",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/semi-realistic-exotica-s-r-e/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-11-30",
+    "sourceUpdatedAt": "2026-11-30",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2304/538/1000176801-jpg.jpg",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2304/538/1000176801-jpg.jpg",
+      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://media.forgecdn.net/attachments/1308/602/mcpedl.png",
+      "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
+      "https://media.forgecdn.net/attachments/2254/432/1001360000-jpg.jpg",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "A semi-realistic Minecraft Bedrock resource pack featuring enhanced PBR textures, custom water, atmospheric fog, vibrant skies, biome-specific lighting, and…",
+    "detailsFiltered": false,
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-30",
+    "detailsFetchedAt": "2026-11-30",
+    "detailsAttemptedAt": "2026-11-30T06:45:58.273Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-30",
+    "imagesAttemptedAt": "2026-11-30T06:45:58.948Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-30",
+    "imagesFetchedAt": "2026-11-30"
   }
 ]
