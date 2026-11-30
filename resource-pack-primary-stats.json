@@ -1,9 +1,9 @@
 {
-  "total": 5152,
-  "added": 0,
+  "total": 5153,
+  "added": 1,
   "updated": 0,
   "removed": 0,
-  "scanned": 176,
+  "scanned": 326,
   "cutoff": "2025-11-30",
   "maxPages": 1000,
   "maxNew": 3000,

@@ -151944,5 +151944,36 @@
     "imagesAttemptedAt": "2026-11-30T18:57:41.843Z",
     "imagesAttemptedSourceUpdatedAt": "2026-11-30",
     "imagesFetchedAt": "2026-11-30"
+  },
+  {
+    "id": "mcpedl-elytra-texture-bug-fix-4f8b35a27119",
+    "title": "Elytra Texture Bug Fix",
+    "author": "",
+    "category": "ブロック・建築",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/elytra-texture-bug-fix/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-11-30",
+    "sourceUpdatedAt": "2026-11-30",
+    "thumbnailUrl": "https://cdn.mcpedl.com/web/content/logo.png",
+    "galleryImages": [
+      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://media.forgecdn.net/attachments/2307/836/elytrabugfix-png.png",
+      "https://media.forgecdn.net/attachments/2307/837/elytrabugfix_rp-png.png",
+      "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "Fixes an issue where players' Elytra incorrectly share the same cape texture.",
+    "detailsFiltered": false,
+    "publishedAt": "2026-11-26",
+    "updatedAt": "2026-11-30",
+    "detailsFetchedAt": "2026-11-30",
+    "detailsAttemptedAt": "2026-11-30T19:27:31.498Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-30",
+    "imagesAttemptedAt": "2026-11-30T19:27:32.296Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-30",
+    "imagesFetchedAt": "2026-11-30"
   }
 ]
