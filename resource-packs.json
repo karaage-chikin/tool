@@ -151815,5 +151815,41 @@
     "imagesAttemptedAt": "2026-11-30T11:03:51.467Z",
     "imagesAttemptedSourceUpdatedAt": "2026-11-30",
     "imagesFetchedAt": "2026-11-30"
+  },
+  {
+    "id": "mcpedl-gold-ui-pack-48f578eebcdc",
+    "title": "Gold UI Pack Remastered",
+    "author": "",
+    "category": "UI・テーマ",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/gold-ui-pack/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-11-30",
+    "sourceUpdatedAt": "2026-11-30",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/1322/376/thumbnail-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/1322/376/thumbnail-png.png",
+      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://media.forgecdn.net/attachments/2259/744/thumbnail-png.png",
+      "https://media.forgecdn.net/attachments/2259/79/thumbnail-png.png",
+      "https://media.forgecdn.net/attachments/2294/266/thumbnail-png.png",
+      "https://r2.mcpedl.com/users/4474999/3c7d185a8bd6e99b9cf72ed6a3d7ee98.png",
+      "https://r2.mcpedl.com/users/865211/dac609cd02fae7df43039b6ce530da85.png",
+      "https://r2.mcpedl.com/users/598965/7184947954ed2b1c460f9c03eaef6eb4.png",
+      "https://r2.mcpedl.com/users/1144768/36407e0fa76880c7be5c42caf10bc1d8.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "Resource pack that adds a more polished and colorful style to the user interface, with additional features.",
+    "detailsFiltered": false,
+    "publishedAt": "2025-09-13",
+    "updatedAt": "2026-11-30",
+    "detailsFetchedAt": "2026-11-30",
+    "detailsAttemptedAt": "2026-11-30T14:44:53.217Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-30",
+    "imagesAttemptedAt": "2026-11-30T14:44:53.947Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-30",
+    "imagesFetchedAt": "2026-11-30"
   }
 ]
