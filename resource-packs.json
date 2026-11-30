@@ -91694,13 +91694,14 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-07-27",
-    "sourceUpdatedAt": "2026-11-28",
+    "sourceUpdatedAt": "2026-11-30",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1802/261/mcpedl-jpg.jpg",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1802/261/mcpedl-jpg.jpg",
       "https://cdn.mcpedl.com/web/content/logo.png",
-      "https://media.forgecdn.net/attachments/1371/294/mcpedl-jpeg.jpeg",
-      "https://media.forgecdn.net/attachments/1392/548/mcpedl-png.png",
+      "https://r2.mcpedl.com/submissions/118532/100/semttulo1_1-520x245.png",
+      "https://media.forgecdn.net/attachments/1371/840/mcpedl-png.png",
+      "https://r2.mcpedl.com/submissions/123692/100/semtiddtulo1hjhj_1-520x245.png",
       "https://r2.mcpedl.com/users/3087306/a8edb64a505bef257f4e455268e84c13.png",
       "https://r2.mcpedl.com/users/4291450/a56da898ff697007cc1fc147c573c19b.png",
       "https://r2.mcpedl.com/users/3479886/43ad03e3bf75729caf449597f1c42f4a.png",
@@ -91712,12 +91713,16 @@
       "https://r2.mcpedl.com/users/3438683/ab279b7cb9a6df9b2eeb3b9a31af40a6.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-28",
+    "imagesFetchedAt": "2026-11-30",
     "fullDescription": "With this new texture, the details glow in the dark, creating a magical and eye-catching look. Whether exploring caves or fighting at night, your armor will…",
     "detailsFiltered": false,
     "publishedAt": "2025-10-25",
-    "updatedAt": "2026-11-28",
-    "detailsFetchedAt": "2026-11-28"
+    "updatedAt": "2026-11-30",
+    "detailsFetchedAt": "2026-11-30",
+    "detailsAttemptedAt": "2026-11-30T16:51:01.093Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-30",
+    "imagesAttemptedAt": "2026-11-30T16:51:01.768Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-30"
   },
   {
     "id": "mcpedl-reze-c665c670faca",
