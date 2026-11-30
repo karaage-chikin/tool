@@ -151738,5 +151738,38 @@
     "imagesAttemptedAt": "2026-11-30T08:26:24.616Z",
     "imagesAttemptedSourceUpdatedAt": "2026-11-30",
     "imagesFetchedAt": "2026-11-30"
+  },
+  {
+    "id": "curseforge-argon-mod-gjt-6018e604a28a",
+    "title": "Argon Mod | FPS Optimizer",
+    "author": "GAMERJOTXTUltimate Fps booster 🗿Total",
+    "category": "軽量化",
+    "description": "Ultimate Fps booster 🗿 8.9K Downloads | Texture Packs",
+    "sourceUrl": "https://curseforge.com/minecraft-bedrock/texture-packs/argon-mod-gjt/",
+    "compatibility": "Bedrock Edition（対応バージョンは配布元で確認）",
+    "source": "CurseForge",
+    "sourceType": "automatic",
+    "createdAt": "2026-11-30",
+    "sourceUpdatedAt": "2026-11-30",
+    "thumbnailUrl": "https://media.forgecdn.net/navbar-image-urls/navbar-image-url_e5ae6cb6-7689-49c3-8c81-581de040070a.webp",
+    "galleryImages": [
+      "https://media.forgecdn.net/navbar-image-urls/navbar-image-url_e5ae6cb6-7689-49c3-8c81-581de040070a.webp",
+      "https://media.forgecdn.net/navbar-image-urls/navbar-image-url_7ad3f0db-115c-42cd-86c0-6ab10978b0e9.webp",
+      "https://static-beta.curseforge.com/images/cf_legacy.png",
+      "https://static-beta.curseforge.com/images/rev/authors_70.webp",
+      "https://media.forgecdn.net/attachments/1749/459/screenshot_2026_0622_101804-png.png",
+      "https://media.forgecdn.net/attachments/1749/460/screenshot_2026_0622_101749-png.png",
+      "https://media.forgecdn.net/attachments/1749/461/screenshot_2026_0622_101730-png.png",
+      "https://media.forgecdn.net/attachments/1749/462/screenshot_2026_0622_101653-png.png",
+      "https://media.forgecdn.net/attachments/1749/463/screenshot_2026_0622_101606-png.png"
+    ],
+    "fullDescription": "",
+    "detailsFiltered": true,
+    "detailsFetchedAt": "2026-11-30",
+    "detailsAttemptedAt": "2026-11-30T11:00:58.979Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-30",
+    "imagesAttemptedAt": "2026-11-30T11:00:59.900Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-30",
+    "imagesFetchedAt": "2026-11-30"
   }
 ]
