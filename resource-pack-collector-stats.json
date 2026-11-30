@@ -11,7 +11,7 @@
       "scanned": 0,
       "added": 0,
       "errors": 0,
-      "durationMs": 798,
+      "durationMs": 992,
       "sources": [
         "Faithful Official"
       ]
@@ -20,7 +20,7 @@
       "scanned": 37,
       "added": 0,
       "errors": 0,
-      "durationMs": 11478,
+      "durationMs": 11492,
       "sources": [
         "CurseForge",
         "ModBay",
@@ -101,7 +101,8 @@
       "noDate": 0,
       "notBedrock": 0,
       "errors": 0,
-      "blocked": 0
+      "blocked": 1,
+      "lastError": "HTTP 403 at https://www.curseforge.com/minecraft-bedrock/search?categories=texture-packs&page=1&pageSize=50&sortBy=latest+update"
     },
     "Faithful Official": {
       "scanned": 0,
