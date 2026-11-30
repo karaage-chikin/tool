@@ -151975,5 +151975,36 @@
     "imagesAttemptedAt": "2026-11-30T19:27:32.296Z",
     "imagesAttemptedSourceUpdatedAt": "2026-11-30",
     "imagesFetchedAt": "2026-11-30"
+  },
+  {
+    "id": "mcpedl-elytra-animation-bug-fix-rp-ver-d93ced140dc5",
+    "title": "Elytra Animation Bug Fix (RP ver)",
+    "author": "",
+    "category": "アニメーション",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/elytra-animation-bug-fix-rp-ver/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-11-30",
+    "sourceUpdatedAt": "2026-11-30",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2307/837/elytrabugfix_rp-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2307/837/elytrabugfix_rp-png.png",
+      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://media.forgecdn.net/attachments/2307/836/elytrabugfix-png.png",
+      "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "Fixes a bug where other players appear to glide while standing upright.",
+    "detailsFiltered": false,
+    "publishedAt": "2026-09-30",
+    "updatedAt": "2026-11-30",
+    "detailsFetchedAt": "2026-11-30",
+    "detailsAttemptedAt": "2026-11-30T19:30:22.731Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-30",
+    "imagesAttemptedAt": "2026-11-30T19:30:23.510Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-30",
+    "imagesFetchedAt": "2026-11-30"
   }
 ]
