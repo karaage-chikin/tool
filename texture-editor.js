@@ -212,8 +212,120 @@ if(uiEditor){
 function crc32(bytes){let c=~0;for(const b of bytes){c^=b;for(let k=0;k<8;k++)c=(c>>>1)^((c&1)?0xedb88320:0)}return(~c)>>>0}
 function zipStore(files){const enc=new TextEncoder(),locals=[],centrals=[];let offset=0;for(const f of files){const name=enc.encode(f.name),data=f.data instanceof Uint8Array?f.data:new Uint8Array(f.data),crc=crc32(data),h=new Uint8Array(30+name.length),v=new DataView(h.buffer);v.setUint32(0,0x04034b50,true);v.setUint16(4,20,true);v.setUint32(14,crc,true);v.setUint32(18,data.length,true);v.setUint32(22,data.length,true);v.setUint16(26,name.length,true);h.set(name,30);locals.push(h,data);const ch=new Uint8Array(46+name.length),d=new DataView(ch.buffer);d.setUint32(0,0x02014b50,true);d.setUint16(4,20,true);d.setUint16(6,20,true);d.setUint32(16,crc,true);d.setUint32(20,data.length,true);d.setUint32(24,data.length,true);d.setUint16(28,name.length,true);d.setUint32(42,offset,true);ch.set(name,46);centrals.push(ch);offset+=h.length+data.length}const centralSize=centrals.reduce((n,a)=>n+a.length,0),end=new Uint8Array(22),dv=new DataView(end.buffer);dv.setUint32(0,0x06054b50,true);dv.setUint16(8,files.length,true);dv.setUint16(10,files.length,true);dv.setUint32(12,centralSize,true);dv.setUint32(16,offset,true);return new Blob([...locals,...centrals,end],{type:'application/zip'})}
 function uuid(){return'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,c=>{const r=Math.random()*16|0;return(c==='x'?r:(r&3|8)).toString(16)})}
-$('#exportPack').onclick=async()=>{try{const name=$('#packName').value.trim()||'My Texture Pack',path=$('#texturePath').value.trim()||'textures/blocks/my_texture.png';if(!/^textures\/[a-z0-9_/-]+\.png$/i.test(path))throw Error('保存先は textures/ 以下のPNGパスにしてください');const png=new Uint8Array(await(await pngBlob()).arrayBuffer()),manifest={format_version:2,header:{name,description:$('#packDescription').value||'Created with Resource Pack Studio',uuid:uuid(),version:[1,0,0],min_engine_version:[1,20,0]},modules:[{type:'resources',uuid:uuid(),version:[1,0,0]}]};const files=[{name:'manifest.json',data:new TextEncoder().encode(JSON.stringify(manifest,null,2))},{name:'pack_icon.png',data:png},{name:path,data:png}];for(const item of buildUiPackFiles()){if(!/^ui\/[a-z0-9_/-]+\.json$/i.test(item.path))throw Error('UI JSON path invalid: '+item.path);files.push({name:item.path,data:new TextEncoder().encode(item.text)})}window.__resourceUiAppendAssets?.(files);downloadBlob(zipStore(files),name.replace(/[\\/:*?"<>|]/g,'_')+'.mcpack');$('#exportStatus').textContent='mcpackを作成しました。Bedrockで開いてインポートしてください。'}catch(e){$('#exportStatus').textContent='書き出し失敗：'+e.message}};
-$('#exportZip').onclick=async()=>{try{const name=($('#packName').value.trim()||'My Texture Pack'),path=$('#texturePath').value.trim()||'textures/blocks/my_texture.png';if(!/^textures\/[a-z0-9_/-]+\.png$/i.test(path))throw Error('保存先は textures/ 以下のPNGパスにしてください');const png=new Uint8Array(await(await pngBlob()).arrayBuffer()),manifest={format_version:2,header:{name,description:$('#packDescription').value||'Created with Resource Pack Studio',uuid:uuid(),version:[1,0,0],min_engine_version:[1,20,0]},modules:[{type:'resources',uuid:uuid(),version:[1,0,0]}]};const files=[{name:'manifest.json',data:new TextEncoder().encode(JSON.stringify(manifest,null,2))},{name:'pack_icon.png',data:png},{name:path,data:png}];for(const item of buildUiPackFiles()){if(!/^ui\/[a-z0-9_/-]+\.json$/i.test(item.path))throw Error('UI JSON path invalid: '+item.path);files.push({name:item.path,data:new TextEncoder().encode(item.text)})}window.__resourceUiAppendAssets?.(files);downloadBlob(zipStore(files),name.replace(/[\\/:*?"<>|]/g,'_')+'.zip');$('#exportStatus').textContent='ZIPを作成しました。'}catch(e){$('#exportStatus').textContent='書き出し失敗：'+e.message}};
+
+function buildResourcePackFiles(name,path,png){
+ const manifest={format_version:2,header:{name,description:$('#packDescription').value||'Created with Resource Pack Studio',uuid:uuid(),version:[1,0,0],min_engine_version:[1,20,0]},modules:[{type:'resources',uuid:uuid(),version:[1,0,0]}]};
+ const files=[{name:'manifest.json',data:new TextEncoder().encode(JSON.stringify(manifest,null,2))},{name:'pack_icon.png',data:png},{name:path,data:png}];
+ for(const item of buildUiPackFiles()){if(!/^ui\/[a-z0-9_/-]+\.json$/i.test(item.path))throw Error('UI JSON path invalid: '+item.path);files.push({name:item.path,data:new TextEncoder().encode(item.text)})}
+ window.__resourceUiAppendAssets?.(files);
+ return files;
+}
+function buildChunkBorderBehaviorFiles(icon){
+ const manifest={format_version:2,header:{name:'チャンク境界表示（Behavior Pack）',description:'Script APIでチャンク境界を表示・切替するビヘイビアーパック',uuid:uuid(),version:[1,0,0],min_engine_version:[1,21,60]},modules:[{type:'data',uuid:uuid(),version:[1,0,0]},{type:'script',language:'javascript',entry:'scripts/main.js',uuid:uuid(),version:[1,0,0]}],dependencies:[{module_name:'@minecraft/server',version:'1.17.0'}]};
+ const script=`import { world, system, MolangVariableMap } from "@minecraft/server";
+
+const enabledPlayers = new Set();
+const EVENT_ID = "chunkborder:toggle";
+const PARTICLE_ID = "minecraft:colored_flame_particle";
+
+system.afterEvents.scriptEventReceive.subscribe((event) => {
+  if (event.id !== EVENT_ID) return;
+  const player = event.sourceEntity;
+  if (!player || player.typeId !== "minecraft:player") {
+    world.sendMessage("チャンク境界の切替はゲーム内のプレイヤーから実行してください。");
+    return;
+  }
+
+  const command = (event.message || "toggle").trim().toLowerCase();
+  if (command === "on") {
+    enabledPlayers.add(player.id);
+    player.sendMessage("§bチャンク境界表示：ON");
+  } else if (command === "off") {
+    enabledPlayers.delete(player.id);
+    player.sendMessage("§7チャンク境界表示：OFF");
+  } else if (command === "toggle" || command === "") {
+    if (enabledPlayers.has(player.id)) {
+      enabledPlayers.delete(player.id);
+      player.sendMessage("§7チャンク境界表示：OFF");
+    } else {
+      enabledPlayers.add(player.id);
+      player.sendMessage("§bチャンク境界表示：ON");
+    }
+  } else {
+    player.sendMessage("§e使い方：/scriptevent chunkborder:toggle toggle|on|off");
+  }
+});
+
+world.afterEvents.playerLeave.subscribe((event) => {
+  enabledPlayers.delete(event.playerId);
+});
+
+system.runInterval(() => {
+  for (const player of world.getAllPlayers()) {
+    if (!enabledPlayers.has(player.id)) continue;
+    try {
+      const location = player.location;
+      const minX = Math.floor(location.x / 16) * 16;
+      const minZ = Math.floor(location.z / 16) * 16;
+      const maxX = minX + 16;
+      const maxZ = minZ + 16;
+      const y = Math.floor(location.y) + 0.08;
+      const color = new MolangVariableMap();
+      color.setColorRGB("variable.color", { red: 0.12, green: 0.82, blue: 1.0 });
+      const spawn = (x, z) => {
+        try {
+          player.dimension.spawnParticle(PARTICLE_ID, { x, y, z }, color);
+        } catch (_) {
+          // Ignore particles in unloaded or out-of-world locations.
+        }
+      };
+
+      // Four edges of the player's current 16x16 chunk, at foot level.
+      for (let i = 0; i < 16; i++) {
+        const offset = i + 0.5;
+        spawn(minX + offset, minZ + 0.04);
+        spawn(minX + offset, maxZ - 0.04);
+        spawn(minX + 0.04, minZ + offset);
+        spawn(maxX - 0.04, minZ + offset);
+      }
+    } catch (_) {
+      // A player may change dimension or become unavailable during this tick.
+    }
+  }
+}, 10);
+`;
+ return [{name:'manifest.json',data:new TextEncoder().encode(JSON.stringify(manifest,null,2))},{name:'pack_icon.png',data:icon},{name:'scripts/main.js',data:new TextEncoder().encode(script)}];
+}
+function exportStudioPack(preferredExtension){
+ try{
+  const name=$('#packName').value.trim()||'My Texture Pack';
+  const path=$('#texturePath').value.trim()||'textures/blocks/my_texture.png';
+  if(!/^textures\/[a-z0-9_/-]+\.png$/i.test(path))throw Error('保存先は textures/ 以下のPNGパスにしてください');
+  const includeChunkBorder=$('#includeChunkBorder')?.checked===true;
+  pngBlob().then(async blob=>{
+   try{
+    const png=new Uint8Array(await blob.arrayBuffer());
+    const resourceFiles=buildResourcePackFiles(name,path,png);
+    let files=resourceFiles;
+    let extension=preferredExtension;
+    if(includeChunkBorder){
+     const behaviorFiles=buildChunkBorderBehaviorFiles(png);
+     files=[
+      ...resourceFiles.map(file=>({name:'ChunkBorder_Resource_Pack/'+file.name,data:file.data})),
+      ...behaviorFiles.map(file=>({name:'ChunkBorder_Behavior_Pack/'+file.name,data:file.data}))
+     ];
+     extension='.mcaddon';
+    }
+    downloadBlob(zipStore(files),name.replace(/[\\/:*?"<>|]/g,'_')+extension);
+    $('#exportStatus').textContent=includeChunkBorder
+     ?'チャンク境界表示入り .mcaddon を作成しました。ワールドでビヘイビアーパックとリソースパックを有効にし、スクリプト機能を使ってください。'
+     :(extension==='.mcpack'?'.mcpackを作成しました。Bedrockで開いてインポートしてください。':'.zipを作成しました。');
+   }catch(error){$('#exportStatus').textContent='書き出し失敗：'+error.message}
+  });
+ }catch(error){$('#exportStatus').textContent='書き出し失敗：'+error.message}
+}
+$('#exportPack').onclick=()=>exportStudioPack('.mcpack');
+$('#exportZip').onclick=()=>exportStudioPack('.zip');
 $('#textureCategory').onchange=()=>{const p={ブロック:'textures/blocks/',アイテム:'textures/items/',モブ:'textures/entity/',UI:'textures/ui/'}[$('#textureCategory').value];$('#texturePath').value=p+($('#textureName').value||'my_texture')+'.png';draw3d()};
 $('#textureName').oninput=()=>{const p={ブロック:'textures/blocks/',アイテム:'textures/items/',モブ:'textures/entity/',UI:'textures/ui/'}[$('#textureCategory').value];$('#texturePath').value=p+($('#textureName').value||'my_texture')+'.png'};
 try{Object.assign(ui,JSON.parse(localStorage.getItem('textureEditorUiV2')||'{}'))}catch{}applyUI();renderLayers();composite();historyButtons();
