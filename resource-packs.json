@@ -1857,12 +1857,16 @@
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
     "imagesFetchedAt": "2026-11-27",
-    "sourceUpdatedAt": "2026-11-27",
-    "fullDescription": "Christmas Haven 1.2.0: Sparkling Snowfall Winter scenes feel more magical in this update. Falling snowflakes now catch the light with a little sparkle, so snowy builds look cozier and more alive as the flakes drift down around them. This update also refreshes the snowflake effect itself, so the snowfall fits the Christmas look of your world.",
+    "sourceUpdatedAt": "2026-11-30",
+    "fullDescription": "Give minecraft a happy christmas style",
     "detailsFiltered": false,
-    "publishedAt": "2026-11-15 12:33:59Z",
-    "updatedAt": "2026-11-24 04:52:50Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-11-15",
+    "updatedAt": "2026-11-30",
+    "detailsFetchedAt": "2026-11-30",
+    "detailsAttemptedAt": "2026-11-30T19:20:49.723Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-30",
+    "imagesAttemptedAt": "2026-11-30T19:20:50.534Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-30"
   },
   {
     "id": "seed-072",
