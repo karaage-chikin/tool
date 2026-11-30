@@ -7609,22 +7609,26 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-23",
-    "sourceUpdatedAt": "2026-11-26",
+    "sourceUpdatedAt": "2026-11-30",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2235/976/chromic_collage_small-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2235/976/chromic_collage_small-png.png",
       "https://cdn.mcpedl.com/web/content/logo.png",
-      "https://media.forgecdn.net/attachments/2259/996/picsart_26-11-22_11-25-29-294-png.png",
       "https://media.forgecdn.net/attachments/2171/489/picsart_26-11-09_12-11-54-676-png.png",
+      "https://media.forgecdn.net/attachments/2202/77/video_1-9mb-gif.gif",
       "https://media.forgecdn.net/attachments/2177/191/d-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-11-30",
     "fullDescription": "Cyanora Shader is a Minecraft Bedrock Vibrant Visuals shader with bright cyan skies, glowing orange and pink sunsets, and soft light.",
     "detailsFiltered": false,
-    "publishedAt": "2026-10-16 10:47:07Z",
-    "updatedAt": "2026-11-26 07:22:45Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-10-16",
+    "updatedAt": "2026-11-30",
+    "detailsFetchedAt": "2026-11-30",
+    "detailsAttemptedAt": "2026-11-30T08:08:41.115Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-30",
+    "imagesAttemptedAt": "2026-11-30T08:08:42.124Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-30"
   },
   {
     "id": "mcpedl-small-tools",
