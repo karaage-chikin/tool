@@ -4,7 +4,7 @@
       "scanned": 0,
       "added": 0,
       "errors": 0,
-      "durationMs": 1,
+      "durationMs": 0,
       "sources": []
     },
     "Worker 2": {
@@ -20,7 +20,7 @@
       "scanned": 100,
       "added": 0,
       "errors": 0,
-      "durationMs": 32640,
+      "durationMs": 24777,
       "sources": [
         "CurseForge",
         "ModBay",
