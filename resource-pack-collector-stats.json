@@ -4,14 +4,14 @@
       "scanned": 0,
       "added": 0,
       "errors": 0,
-      "durationMs": 0,
+      "durationMs": 1,
       "sources": []
     },
     "Worker 2": {
       "scanned": 0,
       "added": 0,
       "errors": 0,
-      "durationMs": 798,
+      "durationMs": 671,
       "sources": [
         "Faithful Official"
       ]
@@ -20,7 +20,7 @@
       "scanned": 99,
       "added": 0,
       "errors": 0,
-      "durationMs": 32496,
+      "durationMs": 24230,
       "sources": [
         "CurseForge",
         "ModBay",
