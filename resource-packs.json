@@ -149552,7 +149552,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-29",
-    "sourceUpdatedAt": "2026-11-29",
+    "sourceUpdatedAt": "2026-11-30",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2274/827/mcpedl-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2274/827/mcpedl-png.png",
@@ -149565,13 +149565,13 @@
     "fullDescription": "Two optimized Bedrock shader editions in one project: Vibrant Visuals PBR (godrays, caustics, shadow-synced nature) + Universal RenderDragon (skybox, 8-phase…",
     "detailsFiltered": false,
     "publishedAt": "2026-11-29",
-    "updatedAt": "2026-11-29",
-    "detailsFetchedAt": "2026-11-29",
-    "detailsAttemptedAt": "2026-11-29T12:33:28.597Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
-    "imagesAttemptedAt": "2026-11-29T12:33:32.480Z",
-    "imagesAttemptedSourceUpdatedAt": "2026-11-29",
-    "imagesFetchedAt": "2026-11-29"
+    "updatedAt": "2026-11-30",
+    "detailsFetchedAt": "2026-11-30",
+    "detailsAttemptedAt": "2026-11-30T07:04:01.310Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-30",
+    "imagesAttemptedAt": "2026-11-30T07:04:02.254Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-30",
+    "imagesFetchedAt": "2026-11-30"
   },
   {
     "id": "mcpedl-white-pink-ui-22fa6d253616",
