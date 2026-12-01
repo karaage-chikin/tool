@@ -11,7 +11,7 @@
       "scanned": 0,
       "added": 0,
       "errors": 0,
-      "durationMs": 1175,
+      "durationMs": 940,
       "sources": [
         "Faithful Official"
       ]
@@ -20,7 +20,7 @@
       "scanned": 37,
       "added": 0,
       "errors": 0,
-      "durationMs": 10586,
+      "durationMs": 10528,
       "sources": [
         "CurseForge",
         "ModBay",
@@ -116,7 +116,7 @@
     }
   },
   "total": 5154,
-  "cutoff": "2025-11-30",
+  "cutoff": "2025-12-01",
   "maxPages": 1000,
   "maxNew": 3000,
   "staleLimit": 12
