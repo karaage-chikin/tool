@@ -67659,11 +67659,11 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-09-26",
-    "sourceUpdatedAt": "2026-09-26",
+    "sourceUpdatedAt": "2026-12-01",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1772/503/mcpedl-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1772/503/mcpedl-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1788/165/mcpedl-png.png",
       "https://media.forgecdn.net/attachments/1704/932/mcpedl-v2-png.png",
       "https://media.forgecdn.net/attachments/2080/51/mcpedl-jpg.jpg",
@@ -67672,12 +67672,16 @@
       "https://r2.mcpedl.com/users/5602514/28e1d13117feaa20e725cc4f1e0a5bec.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-01",
     "fullDescription": "Clear distance, weather, and underwater fog with lighter particles and calmer animated textures.",
     "detailsFiltered": false,
     "publishedAt": "2026-07-05",
-    "updatedAt": "2026-09-26",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-12-01",
+    "detailsFetchedAt": "2026-12-01",
+    "detailsAttemptedAt": "2026-12-01T20:34:39.445Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-01",
+    "imagesAttemptedAt": "2026-12-01T20:34:40.261Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-01"
   },
   {
     "id": "mcpedl-xiao-reimagined-shader-775e65d086f7",
