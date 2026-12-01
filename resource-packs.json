@@ -93658,22 +93658,26 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-08",
-    "sourceUpdatedAt": "2026-11-08",
+    "sourceUpdatedAt": "2026-12-01",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1808/733/1000067480-jpg.jpg",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1808/733/1000067480-jpg.jpg",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1421/153/1000038355-jpg.jpg",
-      "https://media.forgecdn.net/attachments/1771/833/1000062921-png.png",
-      "https://media.forgecdn.net/attachments/1420/630/1000038335-jpg.jpg",
+      "https://media.forgecdn.net/attachments/1786/54/1000065746-jpg.jpg",
+      "https://media.forgecdn.net/attachments/1773/857/1000064930-jpg.jpg",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-01",
     "fullDescription": "Upgrade your Minecraft Bedrock experience with Realistic Block, a resource pack that transforms vanilla block textures into high-quality realistic versions w…",
     "detailsFiltered": false,
     "publishedAt": "2026-07-21",
-    "updatedAt": "2026-11-08",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-12-01",
+    "detailsFetchedAt": "2026-12-01",
+    "detailsAttemptedAt": "2026-12-01T07:50:58.127Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-01",
+    "imagesAttemptedAt": "2026-12-01T07:50:59.302Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-01"
   },
   {
     "id": "mcpedl-srkulss-custom-totems-0ee794b704e8",
