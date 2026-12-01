@@ -30261,22 +30261,26 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-10-19",
-    "sourceUpdatedAt": "2026-10-20",
+    "sourceUpdatedAt": "2026-12-01",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2076/882/1000123716-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2076/882/1000123716-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/2076/429/1000123694-png.png",
       "https://media.forgecdn.net/attachments/2076/620/1000123707-png.png",
-      "https://media.forgecdn.net/attachments/2071/213/1000123222-png.png",
+      "https://media.forgecdn.net/attachments/2077/560/megatorch_cover_720x340-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-01",
     "fullDescription": "30 sun and moon designs in one pack: planets, eclipse, Halloween, Earth, black hole, cute faces and more. Moon phases included. Pick one in the pack settings.",
     "detailsFiltered": false,
-    "publishedAt": "2026-10-20 12:48:09Z",
-    "updatedAt": "2026-10-20 12:49:20Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-10-20",
+    "updatedAt": "2026-12-01",
+    "detailsFetchedAt": "2026-12-01",
+    "detailsAttemptedAt": "2026-12-01T23:10:26.065Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-01",
+    "imagesAttemptedAt": "2026-12-01T23:10:27.093Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-01"
   },
   {
     "id": "mcpedl-nepot",
