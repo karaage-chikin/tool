@@ -152155,5 +152155,37 @@
     "imagesAttemptedAt": "2026-12-01T12:59:01.234Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-01",
     "imagesFetchedAt": "2026-12-01"
+  },
+  {
+    "id": "mcpedl-ore-ui-remover-settings-screen-64eb3d97b435",
+    "title": "ORE UI REMOVER (Settings Screen)",
+    "author": "Adding A Custom Button",
+    "category": "UI・テーマ",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/ore-ui-remover-settings-screen/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-01",
+    "sourceUpdatedAt": "2026-12-01",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2299/910/img_20261129_194203-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2299/910/img_20261129_194203-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/2172/807/screenshot_2026-11-09-18-02-48-602_com-mojang.jpg",
+      "https://media.forgecdn.net/attachments/2052/212/screenshot_2026-10-14-11-00-34-867_com-mojang.jpg",
+      "https://media.forgecdn.net/attachments/1849/513/screenshot_2026-08-07-16-57-16-236_com-mojang.jpg",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "[1.21+] This Pack Reverts The Settings Screen Back To Json UI (sort of)",
+    "detailsFiltered": false,
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "detailsFetchedAt": "2026-12-01",
+    "detailsAttemptedAt": "2026-12-01T12:59:48.190Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-01",
+    "imagesAttemptedAt": "2026-12-01T12:59:49.100Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-01",
+    "imagesFetchedAt": "2026-12-01"
   }
 ]
