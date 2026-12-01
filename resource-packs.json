@@ -1862,23 +1862,23 @@
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2205/397/christmashaven-jpg.jpg",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2205/397/christmashaven-jpg.jpg",
-      "https://cdn.mcpedl.com/web/content/logo.png",
-      "https://media.forgecdn.net/attachments/2166/652/6567-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/2040/245/5801-jpg.jpg",
+      "https://media.forgecdn.net/attachments/2166/652/6567-png.png",
       "https://media.forgecdn.net/attachments/2007/217/5694-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
-    "sourceUpdatedAt": "2026-11-30",
+    "imagesFetchedAt": "2026-12-01",
+    "sourceUpdatedAt": "2026-12-01",
     "fullDescription": "Give minecraft a happy christmas style",
     "detailsFiltered": false,
     "publishedAt": "2026-11-15",
-    "updatedAt": "2026-11-30",
-    "detailsFetchedAt": "2026-11-30",
-    "detailsAttemptedAt": "2026-11-30T19:20:49.723Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-30",
-    "imagesAttemptedAt": "2026-11-30T19:20:50.534Z",
-    "imagesAttemptedSourceUpdatedAt": "2026-11-30"
+    "updatedAt": "2026-12-01",
+    "detailsFetchedAt": "2026-12-01",
+    "detailsAttemptedAt": "2026-12-01T11:25:20.210Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-01",
+    "imagesAttemptedAt": "2026-12-01T11:25:20.863Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-01"
   },
   {
     "id": "seed-072",
