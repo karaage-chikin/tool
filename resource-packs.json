@@ -63951,22 +63951,26 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-10-02",
-    "sourceUpdatedAt": "2026-10-02",
+    "sourceUpdatedAt": "2026-12-01",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1785/993/mcpedl-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1785/993/mcpedl-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1788/165/mcpedl-png.png",
-      "https://media.forgecdn.net/attachments/1704/932/mcpedl-v2-png.png",
+      "https://media.forgecdn.net/attachments/1930/74/mcpedl-png.png",
       "https://media.forgecdn.net/attachments/2080/51/mcpedl-jpg.jpg",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-01",
     "fullDescription": "Glowing Ores is a lightweight Minecraft Bedrock visual pack that makes all vanilla ores and valuable blocks easy to spot: brightened ore pixels on classic gr…",
     "detailsFiltered": false,
     "publishedAt": "2026-07-11",
-    "updatedAt": "2026-10-02",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-12-01",
+    "detailsFetchedAt": "2026-12-01",
+    "detailsAttemptedAt": "2026-12-01T13:33:03.954Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-01",
+    "imagesAttemptedAt": "2026-12-01T13:33:04.786Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-01"
   },
   {
     "id": "mcpedl-mahiro-oyama-totem-5d496438aaf3",
