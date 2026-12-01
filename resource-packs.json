@@ -935,19 +935,23 @@
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2274/819/mcpedl-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2274/819/mcpedl-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/2274/827/mcpedl-png.png",
+      "https://media.forgecdn.net/attachments/2285/696/mcpedl-png.png",
       "https://media.forgecdn.net/attachments/2251/547/mcpedl-png.png",
-      "https://media.forgecdn.net/attachments/2255/153/mcpedl-png.png",
-      "https://media.forgecdn.net/attachments/2248/33/mcpedl-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-28",
-    "sourceUpdatedAt": "2026-11-28",
+    "imagesFetchedAt": "2026-12-01",
+    "sourceUpdatedAt": "2026-12-01",
     "fullDescription": "The only real MCPE FPS booster. Strip particles, mob animations and texture flicker to cut lag and heat, hold smooth gameplay on 1.21+, and beat every other…",
     "detailsFiltered": false,
     "publishedAt": "2026-10-12",
-    "updatedAt": "2026-11-28",
-    "detailsFetchedAt": "2026-11-28"
+    "updatedAt": "2026-12-01",
+    "detailsFetchedAt": "2026-12-01",
+    "detailsAttemptedAt": "2026-12-01T07:14:54.909Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-01",
+    "imagesAttemptedAt": "2026-12-01T07:14:55.869Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-01"
   },
   {
     "id": "seed-037",
