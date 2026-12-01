@@ -151882,5 +151882,31 @@
     "imagesAttemptedAt": "2026-12-01T06:16:37.438Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-01",
     "imagesFetchedAt": "2026-12-01"
+  },
+  {
+    "id": "modbay-8110-fluit-shaders-html-9224940f7d2d",
+    "title": "fluit shaders extreme edition",
+    "author": "Java] {Public Beta} Mods 1 Sep 2026 VanillAnimals Upda",
+    "category": "シェーダー",
+    "description": "Fluit Shaders Extreme Edition delivers ultra-realistic lighting, water reflections, dynamic shadows, and cinematic atmosphere for mid to high-end Minecraft Bedrock devices.",
+    "sourceUrl": "https://modbay.org/textures/8110-fluit-shaders.html",
+    "compatibility": "Bedrock Edition（対応バージョンは配布元で確認）",
+    "source": "ModBay",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-01",
+    "sourceUpdatedAt": "2026-12-01",
+    "thumbnailUrl": "https://modbay.org/uploads/posts/2026-11/5e897cde9f_fluit-shaders-extreme-edition-cover.webp",
+    "galleryImages": [
+      "https://modbay.org/uploads/posts/2026-11/5e897cde9f_fluit-shaders-extreme-edition-cover.webp",
+      "https://modbay.org/templates/Modbay2/images/logo_s.png"
+    ],
+    "fullDescription": "Komam12 Today, 23:26 Textures Copy link fluit shaders extreme edition Go to files About This ShaderFluit Shaders Extreme Edition is the flagship, high-detail version of Fluit Shaders designed for Minecraft Bedrock Edition (MCPE). Built to push visual realism to the next level, this edition features enhanced dynamic lighting, deep shadows, crystal-clear water reflections, and rich atmospheric colors for mid-range to high-end devices.Key Features Ultra-Realistic Lighting: Bright, warm sunlight, dramatic sunset/sunrise tones, and rich ambient lighting. Advanced Water Effects: Detailed water surfaces with realistic waves, transparency, and crisp sky reflections. Deep Shadows & Contrast: Enhanced shadow depth and realistic shading across blocks, terrain, and foliage. Vibrant Atmosphere: Improved sky colors, volumetric-style clouds, and immersive fog effects. Compatibility & Requirements Supported Platform: Minecraft Bedrock Edition (Android / iOS / Windows). Recommended Devices: Mid-range to high-end devices for smooth FPS performance. (For low-end phones, please check out Fluit Shaders Lite). Tested Version: Minecraft PE / Bedrock v1.26.66.1. Note on RenderDragon: Depending on your Minecraft version, you may need a compatible RenderDragon-supported build or a patched Minecraft APK to load custom shaders properly. How to Install (MCPE) Download the .mcpack (or .zip) file from the download section. Open the file using your file manager and select Minecraft to import it automatically. Open Minecraft, go to Settings > Global Resources > My Packs, and activate Fluit Shaders Extreme Edition. Restart the game if necessary to ensure all high-detail shader effects load properly. Download links fluit-shaders-extreme-edition.mcpack[mcpack, 648.54 Kb] / Downloads: 0 Supported versions 26.50 26.10 1.21.132 Tags Shaders 0 2",
+    "detailsFiltered": false,
+    "detailsFetchedAt": "2026-12-01",
+    "detailsAttemptedAt": "2026-12-01T07:27:03.104Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-01",
+    "imagesAttemptedAt": "2026-12-01T07:27:04.102Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-01",
+    "imagesFetchedAt": "2026-12-01"
   }
 ]
