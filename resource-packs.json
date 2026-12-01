@@ -24496,13 +24496,13 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-10-31",
-    "sourceUpdatedAt": "2026-11-24",
+    "sourceUpdatedAt": "2026-12-01",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1746/824/1000028119-jpg.jpg",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1746/824/1000028119-jpg.jpg",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/2202/911/1000131669-png.png",
-      "https://media.forgecdn.net/attachments/1832/335/thumnnail-png.png",
+      "https://media.forgecdn.net/attachments/2038/154/thumbnail-png.png",
       "https://r2.mcpedl.com/users/205058/9592e68ca385a967779f8d52a7ddd04e.png",
       "https://r2.mcpedl.com/users/5103096/e8602c3c9e1b3ce3cf1bf448b0009275.png",
       "https://r2.mcpedl.com/users/1119213/f6e3dbe469d1840ef33da35016a90192.png",
@@ -24510,12 +24510,16 @@
       "https://r2.mcpedl.com/users/1115371/0c4b12d9a7f05badf19855aaaed41d90.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-01",
     "fullDescription": "Makes your trimmed armors shine in the dark. (Glowing armor Trims)",
     "detailsFiltered": false,
-    "publishedAt": "2026-03-17 09:35:10Z",
-    "updatedAt": "2026-11-24 09:17:40Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-03-17",
+    "updatedAt": "2026-12-01",
+    "detailsFetchedAt": "2026-12-01",
+    "detailsAttemptedAt": "2026-12-01T20:30:08.961Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-01",
+    "imagesAttemptedAt": "2026-12-01T20:30:09.879Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-01"
   },
   {
     "id": "mcpedl-sodium-refined",
