@@ -67396,23 +67396,27 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-09-26",
-    "sourceUpdatedAt": "2026-09-26",
+    "sourceUpdatedAt": "2026-12-01",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1979/239/mcpedl-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1979/239/mcpedl-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1788/165/mcpedl-png.png",
       "https://media.forgecdn.net/attachments/1704/932/mcpedl-v2-png.png",
       "https://media.forgecdn.net/attachments/2080/51/mcpedl-jpg.jpg",
       "https://r2.mcpedl.com/users/3101571/99d007685cd2aed2dec2139f3496f67f.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-01",
     "fullDescription": "Clear Water FPS Booster is a lightweight Minecraft Bedrock visual pack that makes water easier to see through, calms busy water effects, and slows fluid anim…",
     "detailsFiltered": false,
     "publishedAt": "2026-05-28",
-    "updatedAt": "2026-09-26",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-12-01",
+    "detailsFetchedAt": "2026-12-01",
+    "detailsAttemptedAt": "2026-12-01T23:23:48.523Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-01",
+    "imagesAttemptedAt": "2026-12-01T23:23:49.380Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-01"
   },
   {
     "id": "mcpedl-newb-aetheris-compatible-with-minecraft-26-71ce53b92e6e",
