@@ -11,16 +11,16 @@
       "scanned": 0,
       "added": 0,
       "errors": 0,
-      "durationMs": 852,
+      "durationMs": 944,
       "sources": [
         "Faithful Official"
       ]
     },
     "Worker 3": {
-      "scanned": 38,
+      "scanned": 39,
       "added": 0,
       "errors": 0,
-      "durationMs": 10527,
+      "durationMs": 11957,
       "sources": [
         "CurseForge",
         "ModBay",
@@ -73,7 +73,7 @@
       "reason": "収録候補がほぼないため自動収集対象から除外"
     },
     "ModBay": {
-      "scanned": 38,
+      "scanned": 39,
       "added": 0,
       "duplicates": 104,
       "tooOld": 24,
