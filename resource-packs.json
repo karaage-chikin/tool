@@ -75114,23 +75114,25 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-09-11",
-    "sourceUpdatedAt": "2026-09-11",
+    "sourceUpdatedAt": "2026-11-30",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1938/850/1000043674-jpg.jpg",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1938/850/1000043674-jpg.jpg",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/1889/247/1000042553-jpg.jpg",
       "https://media.forgecdn.net/attachments/1999/341/1000061605-png.png",
-      "https://media.forgecdn.net/attachments/1872/640/1000039480-png.png",
       "https://media.forgecdn.net/attachments/2171/256/1000064567-png.png",
       "https://r2.mcpedl.com/users/3879859/0713ce86b9da8d1616203fa68e5ee533.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-01",
     "publishedAt": "2026-08-10",
-    "updatedAt": "2026-09-11",
-    "detailsFetchedAt": "2026-11-29",
-    "detailsAttemptedAt": "2026-11-29T02:20:24.838Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-09-11"
+    "updatedAt": "2026-11-30",
+    "detailsFetchedAt": "2026-12-01",
+    "detailsAttemptedAt": "2026-12-01T10:14:08.075Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-30",
+    "imagesAttemptedAt": "2026-12-01T10:14:08.978Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-30"
   },
   {
     "id": "mcpedl-crops-growth-marker-a77f6ad1e7cd",
