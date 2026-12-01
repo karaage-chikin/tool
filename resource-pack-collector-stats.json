@@ -11,16 +11,16 @@
       "scanned": 0,
       "added": 0,
       "errors": 0,
-      "durationMs": 861,
+      "durationMs": 852,
       "sources": [
         "Faithful Official"
       ]
     },
     "Worker 3": {
-      "scanned": 9,
+      "scanned": 38,
       "added": 0,
       "errors": 0,
-      "durationMs": 4209,
+      "durationMs": 10822,
       "sources": [
         "CurseForge",
         "ModBay",
@@ -41,7 +41,7 @@
   },
   "sourceStats": {
     "MCPEDL category listing": {
-      "scanned": 175,
+      "scanned": 177,
       "added": 0,
       "updated": 0,
       "removed": 0,
@@ -73,10 +73,10 @@
       "reason": "収録候補がほぼないため自動収集対象から除外"
     },
     "ModBay": {
-      "scanned": 9,
+      "scanned": 38,
       "added": 0,
-      "duplicates": 44,
-      "tooOld": 4,
+      "duplicates": 104,
+      "tooOld": 24,
       "noDate": 0,
       "notBedrock": 0,
       "errors": 0,
