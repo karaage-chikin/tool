@@ -1728,21 +1728,24 @@
     "source": "MCPEDL",
     "sourceType": "curated",
     "createdAt": "2026-11-27",
-    "thumbnailUrl": "https://cdn.mcpedl.com/web/content/logo.png",
+    "thumbnailUrl": "https://cdn.mcpedl.com/web/content/logo-xmas.png",
     "galleryImages": [
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/2244/501/new-project-1-png.png",
       "https://media.forgecdn.net/attachments/2134/407/autumn-minecraft-forest-at-golden-hour-urs-png.png",
-      "https://media.forgecdn.net/attachments/2282/100/serene-blocky-lakeside-landscape-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
-    "sourceUpdatedAt": "2026-11-24",
+    "imagesFetchedAt": "2026-12-01",
+    "sourceUpdatedAt": "2026-12-01",
     "fullDescription": "Novalim Shader - clear azure days, rose-lavender twilight, deep indigo nights. A Vibrant Visuals pack with soft shadows, light shafts, rich water and cool-sh…",
     "detailsFiltered": false,
-    "publishedAt": "2026-11-15 12:17:07Z",
-    "updatedAt": "2026-11-24 10:10:04Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-11-15",
+    "updatedAt": "2026-12-01",
+    "detailsFetchedAt": "2026-12-01",
+    "detailsAttemptedAt": "2026-12-01T18:53:04.794Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-01",
+    "imagesAttemptedAt": "2026-12-01T18:53:05.755Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-01"
   },
   {
     "id": "seed-067",
