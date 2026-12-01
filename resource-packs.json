@@ -90478,22 +90478,26 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-10-02",
-    "sourceUpdatedAt": "2026-10-02",
+    "sourceUpdatedAt": "2026-12-01",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1767/205/11504-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1767/205/11504-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1725/607/4748-png.png",
       "https://media.forgecdn.net/attachments/1818/835/12664-png.png",
       "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-01",
     "fullDescription": "This texture pack removed armor and make helmets look like crown",
     "detailsFiltered": false,
     "publishedAt": "2026-06-03",
-    "updatedAt": "2026-10-02",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-12-01",
+    "detailsFetchedAt": "2026-12-01",
+    "detailsAttemptedAt": "2026-12-01T18:33:50.330Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-01",
+    "imagesAttemptedAt": "2026-12-01T18:33:51.146Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-01"
   },
   {
     "id": "mcpedl-unicode-emojis-chat-symbols-474579377949",
