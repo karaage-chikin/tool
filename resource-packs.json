@@ -152123,5 +152123,37 @@
     "imagesAttemptedAt": "2026-12-01T12:58:12.849Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-01",
     "imagesFetchedAt": "2026-12-01"
+  },
+  {
+    "id": "mcpedl-noparticlesvm-47ea12259e25",
+    "title": "NoParticlesVM",
+    "author": "MartCosmicv for Bedrock. Description",
+    "category": "その他",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/noparticlesvm/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-01",
+    "sourceUpdatedAt": "2026-12-01",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2290/431/199206-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2290/431/199206-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/1887/251/163896-png.png",
+      "https://media.forgecdn.net/attachments/2145/883/184877-png.png",
+      "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "NoParticlesVM reduces unnecessary visual particles in Minecraft Bedrock for a cleaner experience while preserving important effects tied to gameplay, mechani…",
+    "detailsFiltered": false,
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "detailsFetchedAt": "2026-12-01",
+    "detailsAttemptedAt": "2026-12-01T12:59:00.306Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-01",
+    "imagesAttemptedAt": "2026-12-01T12:59:01.234Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-01",
+    "imagesFetchedAt": "2026-12-01"
   }
 ]
