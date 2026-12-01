@@ -88922,24 +88922,28 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-09-12",
-    "sourceUpdatedAt": "2026-11-28",
+    "sourceUpdatedAt": "2026-11-30",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1744/218/image_2026-06-19_145317658-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1744/218/image_2026-06-19_145317658-png.png",
       "https://cdn.mcpedl.com/web/content/logo.png",
-      "https://media.forgecdn.net/attachments/1784/874/pack_icon-x25-png.png",
       "https://media.forgecdn.net/attachments/1411/516/pack_icon-png.png",
       "https://media.forgecdn.net/attachments/1398/533/pack_icon-png.png",
+      "https://media.forgecdn.net/attachments/1397/349/pack_icon-x20-png.png",
       "https://r2.mcpedl.com/users/5651924/fcf0e7cc3e95eb3593565edef517071f.png",
       "https://r2.mcpedl.com/users/3292674/4bc33e00b4caab556c9abcf08e623eec.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-28",
+    "imagesFetchedAt": "2026-12-01",
     "fullDescription": "General Improvements to GUI and various things, intended (but not limited) for improving the experience of the Hive multiplayer server.",
     "detailsFiltered": false,
     "publishedAt": "2026-06-19",
-    "updatedAt": "2026-11-28",
-    "detailsFetchedAt": "2026-11-28"
+    "updatedAt": "2026-11-30",
+    "detailsFetchedAt": "2026-12-01",
+    "detailsAttemptedAt": "2026-12-01T00:28:47.103Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-11-30",
+    "imagesAttemptedAt": "2026-12-01T00:28:47.756Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-11-30"
   },
   {
     "id": "mcpedl-cream-the-rabbit-4d-skin-cff0e343de23",
