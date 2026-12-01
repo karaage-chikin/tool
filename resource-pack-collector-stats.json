@@ -11,16 +11,16 @@
       "scanned": 0,
       "added": 0,
       "errors": 0,
-      "durationMs": 824,
+      "durationMs": 584,
       "sources": [
         "Faithful Official"
       ]
     },
     "Worker 3": {
-      "scanned": 45,
-      "added": 1,
+      "scanned": 38,
+      "added": 0,
       "errors": 0,
-      "durationMs": 11542,
+      "durationMs": 9911,
       "sources": [
         "CurseForge",
         "ModBay",
@@ -28,20 +28,20 @@
       ]
     }
   },
-  "addedFromAdditionalSource": 2,
-  "totalNewAdded": 2,
+  "addedFromAdditionalSource": 0,
+  "totalNewAdded": 0,
   "addedBySource": {
     "MCPEDL category listing": 0,
     "MCPEDL REST API": 0,
     "GitHub": 0,
     "CurseForge": 0,
     "Faithful Official": 0,
-    "ModBay": 2,
+    "ModBay": 0,
     "Planet Minecraft": 0
   },
   "sourceStats": {
     "MCPEDL category listing": {
-      "scanned": 178,
+      "scanned": 179,
       "added": 0,
       "updated": 0,
       "removed": 0,
@@ -73,10 +73,10 @@
       "reason": "収録候補がほぼないため自動収集対象から除外"
     },
     "ModBay": {
-      "scanned": 45,
-      "added": 1,
-      "duplicates": 111,
-      "tooOld": 26,
+      "scanned": 38,
+      "added": 0,
+      "duplicates": 104,
+      "tooOld": 24,
       "noDate": 0,
       "notBedrock": 0,
       "errors": 0,
