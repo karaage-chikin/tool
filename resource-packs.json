@@ -56429,23 +56429,27 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-02",
-    "sourceUpdatedAt": "2026-11-02",
+    "sourceUpdatedAt": "2026-12-01",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2027/393/videocapture_20260930-164337-1-jpg.jpg",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2027/393/videocapture_20260930-164337-1-jpg.jpg",
-      "https://cdn.mcpedl.com/web/content/logo.png",
-      "https://media.forgecdn.net/attachments/2257/131/v-0-0-4-beta-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1795/217/v-0-0-4-beta-_20260715_145058_0000-jpg.jpg",
       "https://media.forgecdn.net/attachments/2073/743/1000417428-jpg.jpg",
+      "https://media.forgecdn.net/attachments/1571/89/s-v-0-0-4-beta-_20260201_183038_0000-jpg.jpg",
       "https://r2.mcpedl.com/users/902111/f0f889e2d65b641a1b68556d748afc58.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-01",
     "fullDescription": "Welcome to a revolutionary visual experience tailored for Minecraft Bedrock!",
     "detailsFiltered": false,
     "publishedAt": "2026-10-09",
-    "updatedAt": "2026-11-02",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-12-01",
+    "detailsFetchedAt": "2026-12-01",
+    "detailsAttemptedAt": "2026-12-01T14:56:33.400Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-01",
+    "imagesAttemptedAt": "2026-12-01T14:56:34.287Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-01"
   },
   {
     "id": "mcpedl-pumpkin-totem-fps-2b25f436b143",
