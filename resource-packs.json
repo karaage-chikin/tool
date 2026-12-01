@@ -67880,22 +67880,26 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-09-25",
-    "sourceUpdatedAt": "2026-09-25",
+    "sourceUpdatedAt": "2026-12-01",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1704/932/mcpedl-v2-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1704/932/mcpedl-v2-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1788/165/mcpedl-png.png",
       "https://media.forgecdn.net/attachments/2080/51/mcpedl-jpg.jpg",
       "https://media.forgecdn.net/attachments/1930/74/mcpedl-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-01",
     "fullDescription": "Potato Shader is a lightweight Minecraft Bedrock visual pack for low-end devices. It reduces visual noise, calms heavy particles, softens fog, and slows dist…",
     "detailsFiltered": false,
     "publishedAt": "2026-04-23",
-    "updatedAt": "2026-09-25",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-12-01",
+    "detailsFetchedAt": "2026-12-01",
+    "detailsAttemptedAt": "2026-12-01T11:18:14.216Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-01",
+    "imagesAttemptedAt": "2026-12-01T11:18:15.300Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-01"
   },
   {
     "id": "mcpedl-ores-outlined-ores-more-b7ec5fcce409",
