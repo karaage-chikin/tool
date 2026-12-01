@@ -64035,22 +64035,26 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-10-02",
-    "sourceUpdatedAt": "2026-10-02",
+    "sourceUpdatedAt": "2026-12-01",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1773/85/mcpedl-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1773/85/mcpedl-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1788/165/mcpedl-png.png",
       "https://media.forgecdn.net/attachments/1704/932/mcpedl-v2-png.png",
       "https://media.forgecdn.net/attachments/2080/51/mcpedl-jpg.jpg",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-01",
     "fullDescription": "Invisible Item Frames is a clean, lightweight Minecraft Bedrock resource pack that makes standard and glow item frames completely invisible, letting items fl…",
     "detailsFiltered": false,
     "publishedAt": "2026-07-05",
-    "updatedAt": "2026-10-02",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-12-01",
+    "detailsFetchedAt": "2026-12-01",
+    "detailsAttemptedAt": "2026-12-01T18:41:54.050Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-01",
+    "imagesAttemptedAt": "2026-12-01T18:41:54.792Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-01"
   },
   {
     "id": "mcpedl-happy-striders-c19ad53698d3",
