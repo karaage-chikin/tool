@@ -3091,22 +3091,26 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-25",
-    "sourceUpdatedAt": "2026-11-25",
+    "sourceUpdatedAt": "2026-12-01",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1817/972/291-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1817/972/291-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1261/567/1000019323-png.png",
-      "https://media.forgecdn.net/attachments/1319/319/1000028257-png.png",
       "https://media.forgecdn.net/attachments/1358/826/41537-png.png",
+      "https://media.forgecdn.net/attachments/1319/319/1000028257-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-01",
     "fullDescription": "Diablo Visuals is a vibrant, high-energy graphics pack designed to ignite your content. Packed with bold colors, dynamic motion overlays, and intense visual…",
     "detailsFiltered": false,
-    "publishedAt": "2026-07-25 08:27:52Z",
-    "updatedAt": "2026-11-25 16:29:51Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-07-25",
+    "updatedAt": "2026-12-01",
+    "detailsFetchedAt": "2026-12-01",
+    "detailsAttemptedAt": "2026-12-01T13:46:07.582Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-01",
+    "imagesAttemptedAt": "2026-12-01T13:46:08.445Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-01"
   },
   {
     "id": "mcpedl-clear-sight",
