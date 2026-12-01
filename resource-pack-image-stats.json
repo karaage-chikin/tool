@@ -1,10 +1,10 @@
 {
   "worker": "画像取得",
-  "scanned": 0,
-  "updated": 0,
-  "totalImages": 0,
+  "scanned": 15,
+  "updated": 15,
+  "totalImages": 96,
   "withoutImages": 0,
-  "missingBefore": 0,
+  "missingBefore": 5,
   "missingAfter": 0,
   "eligibleSources": [
     "mcpedl.com",
@@ -13,6 +13,6 @@
     "modbay.org",
     "github.com"
   ],
-  "durationMs": 78,
+  "durationMs": 502,
   "concurrency": 15
 }
