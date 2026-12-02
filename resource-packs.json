@@ -14796,21 +14796,25 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-14",
-    "sourceUpdatedAt": "2026-11-14",
-    "thumbnailUrl": "https://cdn.mcpedl.com/web/content/logo.png",
+    "sourceUpdatedAt": "2026-12-02",
+    "thumbnailUrl": "https://cdn.mcpedl.com/web/content/logo-xmas.png",
     "galleryImages": [
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1908/521/chatgpt-image-aug-31-2026-02_54_28-am-png.png",
+      "https://media.forgecdn.net/attachments/1904/710/new-project-2-png.png",
       "https://media.forgecdn.net/attachments/2035/610/lumina-realism-minecraft-scenic-collage-png.png",
-      "https://media.forgecdn.net/attachments/1874/211/new-project-1-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-02",
     "fullDescription": "A resource pack that adds a soft glow to all ore blocks (including Deepslate variants, Nether Gold Ore, and Ancient Debris) using PBR/emissive textures, maki…",
     "detailsFiltered": false,
-    "publishedAt": "2026-09-14 12:54:52Z",
-    "updatedAt": "2026-11-14 07:30:40Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-09-14",
+    "updatedAt": "2026-12-02",
+    "detailsFetchedAt": "2026-12-02",
+    "detailsAttemptedAt": "2026-12-02T18:54:26.569Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-02",
+    "imagesAttemptedAt": "2026-12-02T18:54:27.421Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-02"
   },
   {
     "id": "mcpedl-better-bushy-leaves",
