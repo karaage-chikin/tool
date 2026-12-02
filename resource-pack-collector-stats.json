@@ -11,7 +11,7 @@
       "scanned": 0,
       "added": 0,
       "errors": 0,
-      "durationMs": 691,
+      "durationMs": 1369,
       "sources": [
         "Faithful Official"
       ]
@@ -20,7 +20,7 @@
       "scanned": 39,
       "added": 0,
       "errors": 0,
-      "durationMs": 11480,
+      "durationMs": 14728,
       "sources": [
         "CurseForge",
         "ModBay",
@@ -75,7 +75,7 @@
     "ModBay": {
       "scanned": 39,
       "added": 0,
-      "duplicates": 104,
+      "duplicates": 105,
       "tooOld": 24,
       "noDate": 0,
       "notBedrock": 0,
