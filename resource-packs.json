@@ -60027,22 +60027,26 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-10-10",
-    "sourceUpdatedAt": "2026-10-10",
-    "thumbnailUrl": "https://cdn.mcpedl.com/web/content/logo.png",
+    "sourceUpdatedAt": "2026-12-02",
+    "thumbnailUrl": "https://cdn.mcpedl.com/web/content/logo-xmas.png",
     "galleryImages": [
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/2128/844/mcpedl-png.png",
       "https://media.forgecdn.net/attachments/2107/775/mcpedl-png.png",
       "https://media.forgecdn.net/attachments/1864/584/mcpedl-jpg.jpg",
       "https://r2.mcpedl.com/users/5064545/c7c42feef46c574da687a6e170f1b649.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-02",
     "fullDescription": "Lowers fire overlay on your screen, reduces fire transparency and removes all lava and nether fog. Compatible with Vibrant Visuals, HIVE and RTX.",
     "detailsFiltered": false,
     "publishedAt": "2025-06-22",
-    "updatedAt": "2026-10-10",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-12-02",
+    "detailsFetchedAt": "2026-12-02",
+    "detailsAttemptedAt": "2026-12-02T20:52:31.331Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-02",
+    "imagesAttemptedAt": "2026-12-02T20:52:32.136Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-02"
   },
   {
     "id": "mcpedl-unique-dark-gui-3e9474e05246",
