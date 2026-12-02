@@ -11,7 +11,7 @@
       "scanned": 0,
       "added": 0,
       "errors": 0,
-      "durationMs": 589,
+      "durationMs": 767,
       "sources": [
         "Faithful Official"
       ]
@@ -20,7 +20,7 @@
       "scanned": 39,
       "added": 0,
       "errors": 0,
-      "durationMs": 11034,
+      "durationMs": 37145,
       "sources": [
         "CurseForge",
         "ModBay",
@@ -34,8 +34,8 @@
     "MCPEDL category listing": 0,
     "MCPEDL REST API": 0,
     "GitHub": 0,
-    "CurseForge": 0,
     "Faithful Official": 0,
+    "CurseForge": 0,
     "ModBay": 0,
     "Planet Minecraft": 0
   },
