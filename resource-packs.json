@@ -25062,10 +25062,10 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-14",
-    "sourceUpdatedAt": "2026-11-29",
-    "thumbnailUrl": "https://cdn.mcpedl.com/web/content/logo.png",
+    "sourceUpdatedAt": "2026-12-02",
+    "thumbnailUrl": "https://cdn.mcpedl.com/web/content/logo-xmas.png",
     "galleryImages": [
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/2128/844/mcpedl-png.png",
       "https://media.forgecdn.net/attachments/2107/775/mcpedl-png.png",
       "https://media.forgecdn.net/attachments/1864/584/mcpedl-jpg.jpg",
@@ -25073,16 +25073,16 @@
       "https://r2.mcpedl.com/users/5177910/9700de3212639874ad7fe258ae0a6c7d.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-29",
+    "imagesFetchedAt": "2026-12-02",
     "fullDescription": "Makes all Ores glow in dark, works on Simple, Fancy and Vibrant Visuals! Supports Android, IOS, Windows.",
     "detailsFiltered": false,
     "publishedAt": "2026-07-09",
-    "updatedAt": "2026-11-29",
-    "detailsFetchedAt": "2026-11-29",
-    "detailsAttemptedAt": "2026-11-29T20:36:41.336Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
-    "imagesAttemptedAt": "2026-11-29T20:36:42.237Z",
-    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
+    "updatedAt": "2026-12-02",
+    "detailsFetchedAt": "2026-12-02",
+    "detailsAttemptedAt": "2026-12-02T08:52:22.383Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-02",
+    "imagesAttemptedAt": "2026-12-02T08:52:23.287Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-02"
   },
   {
     "id": "mcpedl-pandamines-3d-skin-layer",
