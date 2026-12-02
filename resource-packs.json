@@ -105974,14 +105974,14 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-08",
-    "sourceUpdatedAt": "2026-11-08",
+    "sourceUpdatedAt": "2026-12-02",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1658/379/1000052627-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1658/379/1000052627-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1421/153/1000038355-jpg.jpg",
-      "https://media.forgecdn.net/attachments/1771/833/1000062921-png.png",
-      "https://media.forgecdn.net/attachments/1420/630/1000038335-jpg.jpg",
+      "https://media.forgecdn.net/attachments/1808/733/1000067480-jpg.jpg",
+      "https://media.forgecdn.net/attachments/1786/54/1000065746-jpg.jpg",
       "https://r2.mcpedl.com/users/4006755/7c1bd4343feb2ce568809e7c6c4278b3.png",
       "https://r2.mcpedl.com/users/5664432/de70b308fe5a980f97fbbd868fbd5bb9.png",
       "https://r2.mcpedl.com/users/3342582/89c92f853c15921495d5bccf2b67d634.png",
@@ -105989,12 +105989,16 @@
       "https://r2.mcpedl.com/users/4923998/0616c5244110a1e117d5d353983ba018.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-02",
     "fullDescription": "",
     "detailsFiltered": true,
     "publishedAt": "2026-05-01",
-    "updatedAt": "2026-11-08",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-12-02",
+    "detailsFetchedAt": "2026-12-02",
+    "detailsAttemptedAt": "2026-12-02T11:44:50.954Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-02",
+    "imagesAttemptedAt": "2026-12-02T11:44:52.185Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-02"
   },
   {
     "id": "mcpedl-pochacco-4d-skin-31b92300d6ef",
