@@ -152533,5 +152533,37 @@
     "imagesAttemptedAt": "2026-12-01T22:40:22.630Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-01",
     "imagesFetchedAt": "2026-12-01"
+  },
+  {
+    "id": "mcpedl-stablemon-95e0b53bf03e",
+    "title": "Support only stablemon",
+    "author": "",
+    "category": "その他",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/stablemon/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-02",
+    "sourceUpdatedAt": "2026-12-02",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2316/548/62449c6c-7780-427b-948d-da8896edc193.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2316/548/62449c6c-7780-427b-948d-da8896edc193.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
+      "https://r2.mcpedl.com/submissions/129006/100/file00000000d80061f6843ff3d8328177d8conversationid67f9aeb3ee4c800c855f80c9f2da6daemessageid365a926ca9a441ffadf3c5f8302bed02_1-520x245.png",
+      "https://st2.mcpedl.com/submissions/97999/100/imgfeatured_1-520x245.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "Stablemon Berry Expansion v1.0.0 adds 17 Berry types, 3D bushes, 4 growth stages, and new structures. Includes Vietnamese localization for 928 move names and…",
+    "detailsFiltered": false,
+    "publishedAt": "2026-11-15",
+    "updatedAt": "2026-12-02",
+    "detailsFetchedAt": "2026-12-02",
+    "detailsAttemptedAt": "2026-12-02T03:44:43.321Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-02",
+    "imagesAttemptedAt": "2026-12-02T03:44:44.219Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-02",
+    "imagesFetchedAt": "2026-12-02"
   }
 ]
