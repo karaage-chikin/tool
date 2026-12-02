@@ -55716,22 +55716,26 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-15",
-    "sourceUpdatedAt": "2026-11-15",
+    "sourceUpdatedAt": "2026-12-02",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2048/244/72582-jpg.jpg",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2048/244/72582-jpg.jpg",
-      "https://cdn.mcpedl.com/web/content/logo.png",
-      "https://media.forgecdn.net/attachments/1789/522/1000157789-jpg.jpg",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1864/425/1000167742-jpg.jpg",
       "https://media.forgecdn.net/attachments/1785/93/1000157185-jpg.jpg",
+      "https://media.forgecdn.net/attachments/1943/612/40593-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-02",
     "fullDescription": "Glowing Ores is a Minecraft Bedrock resource pack that adds glowing outlines to ores, making them easier to spot with Vibrant Visuals.",
     "detailsFiltered": false,
     "publishedAt": "2026-10-13",
-    "updatedAt": "2026-11-15",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-12-02",
+    "detailsFetchedAt": "2026-12-02",
+    "detailsAttemptedAt": "2026-12-02T15:31:13.117Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-02",
+    "imagesAttemptedAt": "2026-12-02T15:31:14.005Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-02"
   },
   {
     "id": "mcpedl-clean-glass-beautiful-glass-8958860147f3",
