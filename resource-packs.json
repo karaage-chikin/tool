@@ -135463,11 +135463,11 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-25",
-    "sourceUpdatedAt": "2026-11-25",
+    "sourceUpdatedAt": "2026-12-02",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1866/52/mcpedl_-1-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1866/52/mcpedl_-1-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1797/395/mcpedl-png.png",
       "https://media.forgecdn.net/attachments/1777/735/mcpedl-4-jpg.jpg",
       "https://media.forgecdn.net/attachments/2184/585/zenxveda-reimagined-shaders-png.png",
@@ -135478,9 +135478,13 @@
     "fullDescription": "A highly optimized, performance-friendly Deferred Renderer pack with radiant glowing ores, crystal-clear water, and vibrant lighting.",
     "detailsFiltered": false,
     "publishedAt": "2026-08-14",
-    "updatedAt": "2026-11-25",
-    "detailsFetchedAt": "2026-11-28",
-    "imagesFetchedAt": "2026-11-28"
+    "updatedAt": "2026-12-02",
+    "detailsFetchedAt": "2026-12-02",
+    "imagesFetchedAt": "2026-12-02",
+    "detailsAttemptedAt": "2026-12-02T15:26:31.160Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-02",
+    "imagesAttemptedAt": "2026-12-02T15:26:32.057Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-02"
   },
   {
     "id": "mcpedl-barely-drops-5924f419aa2b",
