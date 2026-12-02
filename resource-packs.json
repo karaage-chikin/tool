@@ -152581,5 +152581,37 @@
     "imagesAttemptedAt": "2026-12-02T03:44:44.219Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-02",
     "imagesFetchedAt": "2026-12-02"
+  },
+  {
+    "id": "mcpedl-newb-x-realism-shaders-e97000759abc",
+    "title": "Newb X Realism Shaders",
+    "author": "",
+    "category": "シェーダー",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/newb-x-realism-shaders/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-02",
+    "sourceUpdatedAt": "2026-12-02",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2318/509/1000048663-jpg.jpg",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2318/509/1000048663-jpg.jpg",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/1952/791/1000019819-jpg.jpg",
+      "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
+      "https://r2.mcpedl.com/submissions/129006/100/file00000000d80061f6843ff3d8328177d8conversationid67f9aeb3ee4c800c855f80c9f2da6daemessageid365a926ca9a441ffadf3c5f8302bed02_1-520x245.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "A realistic visual enhancement shader for Minecraft Bedrock Edition.",
+    "detailsFiltered": false,
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-12-02",
+    "detailsFetchedAt": "2026-12-02",
+    "detailsAttemptedAt": "2026-12-02T13:46:37.659Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-02",
+    "imagesAttemptedAt": "2026-12-02T13:46:38.395Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-02",
+    "imagesFetchedAt": "2026-12-02"
   }
 ]
