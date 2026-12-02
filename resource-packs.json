@@ -151961,7 +151961,7 @@
   },
   {
     "id": "mcpedl-argencraft-br-e39100603064",
-    "title": "ArgenCraft BR",
+    "title": "ArgenCraft",
     "author": "",
     "category": "その他",
     "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
@@ -151970,7 +151970,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-12-01",
-    "sourceUpdatedAt": "2026-12-01",
+    "sourceUpdatedAt": "2026-12-02",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2256/588/2024-04-10_16-52-05-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2256/588/2024-04-10_16-52-05-png.png",
@@ -151983,13 +151983,13 @@
     "fullDescription": "ArgenCraft is a resource pack that gives Minecraft Bedrock Edition an Argentine flair with custom textures and interface graphics.",
     "detailsFiltered": false,
     "publishedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
-    "detailsFetchedAt": "2026-12-01",
-    "detailsAttemptedAt": "2026-12-01T12:58:11.408Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-12-01",
-    "imagesAttemptedAt": "2026-12-01T12:58:12.849Z",
-    "imagesAttemptedSourceUpdatedAt": "2026-12-01",
-    "imagesFetchedAt": "2026-12-01"
+    "updatedAt": "2026-12-02",
+    "detailsFetchedAt": "2026-12-02",
+    "detailsAttemptedAt": "2026-12-02T01:51:25.333Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-02",
+    "imagesAttemptedAt": "2026-12-02T01:51:26.277Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-02",
+    "imagesFetchedAt": "2026-12-02"
   },
   {
     "id": "mcpedl-victorian-civil-war-7f58880a048a",
