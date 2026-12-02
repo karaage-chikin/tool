@@ -12616,22 +12616,26 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-16",
-    "sourceUpdatedAt": "2026-11-28",
+    "sourceUpdatedAt": "2026-12-02",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2061/913/watermark-removed-gemini_generat-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2061/913/watermark-removed-gemini_generat-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
-      "https://media.forgecdn.net/attachments/2272/165/instant-structures_-palace-cast-png.png",
-      "https://media.forgecdn.net/attachments/2260/441/solva-visuals-in-a-glowing-oak-f-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/2305/1/orbital-god-strike_-runefall-imp-png.png",
       "https://media.forgecdn.net/attachments/2089/5/watermark-removed.png",
+      "https://media.forgecdn.net/attachments/2272/165/instant-structures_-palace-cast-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-28",
+    "imagesFetchedAt": "2026-12-02",
     "fullDescription": "Glowing Ores makes every ore glow so you never miss a vein again. Vibrant, eye-catching textures that light up the dark and make caving a whole new experience.",
     "detailsFiltered": false,
     "publishedAt": "2026-10-16",
-    "updatedAt": "2026-11-28",
-    "detailsFetchedAt": "2026-11-28"
+    "updatedAt": "2026-12-02",
+    "detailsFetchedAt": "2026-12-02",
+    "detailsAttemptedAt": "2026-12-02T10:45:12.015Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-02",
+    "imagesAttemptedAt": "2026-12-02T10:45:12.795Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-02"
   },
   {
     "id": "mcpedl-raptorgam3r4058",
