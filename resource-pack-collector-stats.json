@@ -11,7 +11,7 @@
       "scanned": 0,
       "added": 0,
       "errors": 0,
-      "durationMs": 678,
+      "durationMs": 784,
       "sources": [
         "Faithful Official"
       ]
@@ -20,7 +20,7 @@
       "scanned": 39,
       "added": 0,
       "errors": 0,
-      "durationMs": 10463,
+      "durationMs": 11288,
       "sources": [
         "CurseForge",
         "ModBay",
@@ -44,7 +44,7 @@
       "scanned": 178,
       "added": 0,
       "updated": 0,
-      "removed": 0,
+      "removed": 6,
       "noDate": 0,
       "tooOld": 0
     },
@@ -115,8 +115,8 @@
       "blocked": 0
     }
   },
-  "total": 5171,
-  "cutoff": "2025-12-01",
+  "total": 5165,
+  "cutoff": "2025-12-02",
   "maxPages": 1000,
   "maxNew": 3000,
   "staleLimit": 12
