@@ -28884,7 +28884,7 @@
   {
     "id": "mcpedl-vanilla-atmosphere-vibrant-visuals-shader",
     "title": "Vanilla Atmosphere | Vibrant Visuals Shader",
-    "author": "",
+    "author": "this pack. Frame-rate results still depend",
     "category": "シェーダー",
     "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
     "sourceUrl": "https://mcpedl.com/vanilla-atmosphere-vibrant-visuals-shader/",
@@ -28892,22 +28892,26 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-10-23",
-    "sourceUpdatedAt": "2026-10-22",
+    "sourceUpdatedAt": "2026-12-01",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1917/871/mcpedl-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1917/871/mcpedl-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1788/165/mcpedl-png.png",
       "https://media.forgecdn.net/attachments/1704/932/mcpedl-v2-png.png",
       "https://media.forgecdn.net/attachments/2080/51/mcpedl-jpg.jpg",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
-    "fullDescription": "Changed Updates compatibility to Minecraft Bedrock 26.50. Adds matching lighting, skies, color grading, and water to Dappled Forest across the Natural, Cinematic, and Performance profiles. Preserves the new biome's vanilla colors, sounds, and fog.",
+    "imagesFetchedAt": "2026-12-02",
+    "fullDescription": "Transform Minecraft Bedrock with biome-aware cinematic lighting, atmospheric skies, colored lights, soft shadows, and natural water while keeping the vanilla…",
     "detailsFiltered": false,
-    "publishedAt": "2026-09-03 07:17:35Z",
-    "updatedAt": "2026-10-22 08:42:09Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-09-03",
+    "updatedAt": "2026-12-01",
+    "detailsFetchedAt": "2026-12-02",
+    "detailsAttemptedAt": "2026-12-02T04:28:01.226Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-01",
+    "imagesAttemptedAt": "2026-12-02T04:28:02.071Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-01"
   },
   {
     "id": "mcpedl-fox-totem-fps",
