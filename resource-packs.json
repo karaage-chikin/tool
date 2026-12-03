@@ -16396,7 +16396,7 @@
   {
     "id": "mcpedl-la-nature-by-carrot",
     "title": "La Nature by Carrot",
-    "author": "",
+    "author": "Carrot - Alpha 1.0.93 (19.31 MB) Added 3 Dec 2026 Download Show all",
     "category": "自然・植物",
     "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
     "sourceUrl": "https://mcpedl.com/la-nature-by-carrot/",
@@ -16404,13 +16404,13 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-12",
-    "sourceUpdatedAt": "2026-11-11",
+    "sourceUpdatedAt": "2026-12-03",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1444/52/1000008413-gif.gif",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1444/52/1000008413-gif.gif",
-      "https://cdn.mcpedl.com/web/content/logo.png",
-      "https://media.forgecdn.net/attachments/2238/810/pack_icon-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1154/655/packicon-copie-2-png.png",
+      "https://media.forgecdn.net/attachments/1201/768/1000005395-gif.gif",
       "https://r2.mcpedl.com/users/3794939/3d9bf0967405b02236a4239da0abde51.png",
       "https://r2.mcpedl.com/users/3659979/c4006794a0c22c36d8c2cc3ed087e752.png",
       "https://r2.mcpedl.com/users/4627763/ac6c6886e13ac2403fe78a3f4698b52c.png",
@@ -16420,12 +16420,16 @@
       "https://r2.mcpedl.com/users/1059582/37abd1e76e89f2a80d49af7a7d928078.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
-    "fullDescription": "La Nature - 1.0.92 NEW FEATURES &bull;Added water waves. They spawn at sea level Y=62 . Larger waves only spawn in Beaches and Oceans, emitting a wave sound effect. Not compatible with the Particles Only subpack &bull;Added a wave multiselect, allowing you to disable small and large waves &bull;Added Seagull sound effects in Beaches and Oceans that have shores. They can be heard at daytime &bull;Added an option to activate Seagull sounds in the multiselect \"Ambient Sounds Parameters\". People who previously had La Nature will have to activate it manually &bull;Added new baby models for Cows, Pigs and Sheeps &bull;The option for Legacy vanilla baby mob models is now complete &bull;Added splash texts &bull;Added a loading tip CHANGES &bull;Retextured the End Crystal FIXES &bull;Fixed memory leak that would happen when holding a Copper Torch in third person &bull;Fixed issues with some particles playing when they shouldn't &bull;Fixed a life-long bug that would cause entity or item water splashes to not play everytime it enters water &bull;Fixed block destruction particles not behaving the same as vanilla",
+    "imagesFetchedAt": "2026-12-03",
+    "fullDescription": "Better, realistic rain / rain splash, ambient sounds, insects, flowers, lilypad, 3D lantern, 3D sapling, fog and way more, while staying faithful to Minecraf…",
     "detailsFiltered": false,
-    "publishedAt": "2025-03-27 14:28:02Z",
-    "updatedAt": "2026-11-11 22:35:52Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2025-03-27",
+    "updatedAt": "2026-12-03",
+    "detailsFetchedAt": "2026-12-03",
+    "detailsAttemptedAt": "2026-12-03T23:26:56.123Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-03",
+    "imagesAttemptedAt": "2026-12-03T23:26:57.084Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-03"
   },
   {
     "id": "mcpedl-xnova-settings-ui",
