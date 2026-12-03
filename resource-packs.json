@@ -152764,5 +152764,37 @@
     "imagesAttemptedAt": "2026-12-03T11:34:33.027Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-03",
     "imagesFetchedAt": "2026-12-03"
+  },
+  {
+    "id": "mcpedl-bright-ores-visible-ores-c6c67cf2a283",
+    "title": "BRIGHT ORES | VISIBLE ORES",
+    "author": "",
+    "category": "ブロック・建築",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/bright-ores-visible-ores/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-02",
+    "sourceUpdatedAt": "2026-12-02",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2312/889/1000099446-jpg.jpg",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2312/889/1000099446-jpg.jpg",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/2147/861/1000052912-jpg.jpg",
+      "https://media.forgecdn.net/attachments/2099/648/1000051591-jpg.jpg",
+      "https://media.forgecdn.net/attachments/2022/555/1000049692-jpg.jpg",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "Struggling to find ores in caves? This resource pack will make ores clearly visible.",
+    "detailsFiltered": false,
+    "publishedAt": "2026-12-03",
+    "updatedAt": "2026-12-02",
+    "detailsFetchedAt": "2026-12-03",
+    "detailsAttemptedAt": "2026-12-03T11:35:20.296Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-02",
+    "imagesAttemptedAt": "2026-12-03T11:35:21.170Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-02",
+    "imagesFetchedAt": "2026-12-03"
   }
 ]
