@@ -152632,5 +152632,37 @@
     "imagesAttemptedAt": "2026-12-03T11:23:59.656Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-03",
     "imagesFetchedAt": "2026-12-03"
+  },
+  {
+    "id": "mcpedl-blubbunny-529e45701a30",
+    "title": "BlubBunny",
+    "author": "",
+    "category": "その他",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/blubbunny/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-03",
+    "sourceUpdatedAt": "2026-12-03",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2294/646/326-sin-tatulo_20261125160825-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2294/646/326-sin-tatulo_20261125160825-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/1313/256/pack_icon-png.png",
+      "https://media.forgecdn.net/attachments/2061/42/326-sin-tatulo_20261015221213-png.png",
+      "https://media.forgecdn.net/attachments/1894/980/326-sin-tatulo_20260825184413-png.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "Replace the Allay with a Blub Bunny",
+    "detailsFiltered": false,
+    "publishedAt": "2026-12-03",
+    "updatedAt": "2026-12-03",
+    "detailsFetchedAt": "2026-12-03",
+    "detailsAttemptedAt": "2026-12-03T11:27:51.437Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-03",
+    "imagesAttemptedAt": "2026-12-03T11:27:52.808Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-03",
+    "imagesFetchedAt": "2026-12-03"
   }
 ]
