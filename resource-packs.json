@@ -153500,5 +153500,37 @@
     "imagesAttemptedAt": "2026-12-03T14:23:41.890Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-03",
     "imagesFetchedAt": "2026-12-03"
+  },
+  {
+    "id": "mcpedl-quick-actions-anas-5b00db1dfb5f",
+    "title": "Quick Actions",
+    "author": "",
+    "category": "その他",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/quick-actions-anas/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-03",
+    "sourceUpdatedAt": "2026-12-03",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2293/251/1000005705-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2293/251/1000005705-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/2196/956/1000066880-png.png",
+      "https://media.forgecdn.net/attachments/2272/901/1000005325-png.png",
+      "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "One-tap quick move for your containers, plus a fast craft button. Works with Project Chest, Barrel Expansion, Better Containers and UtilityCraft Digital Storage",
+    "detailsFiltered": false,
+    "publishedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
+    "detailsFetchedAt": "2026-12-03",
+    "detailsAttemptedAt": "2026-12-03T15:21:18.447Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-03",
+    "imagesAttemptedAt": "2026-12-03T15:21:19.188Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-03",
+    "imagesFetchedAt": "2026-12-03"
   }
 ]
