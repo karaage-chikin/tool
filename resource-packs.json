@@ -4491,22 +4491,26 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-08",
-    "sourceUpdatedAt": "2026-11-08",
+    "sourceUpdatedAt": "2026-12-03",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2131/942/mcpedl-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2131/942/mcpedl-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/2154/630/mcpedl-png.png",
+      "https://media.forgecdn.net/attachments/2311/48/mcpedl_1920x1080-jpg.jpg",
       "https://media.forgecdn.net/attachments/2172/381/mcpedl-png.png",
-      "https://media.forgecdn.net/attachments/2272/137/mcpedl-jpg.jpg",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-03",
     "fullDescription": "Boosts FPS and smooths performance on low-end devices by cutting particles and offering a no-mob-animation mode.",
     "detailsFiltered": false,
-    "publishedAt": "2026-11-01 11:02:05Z",
-    "updatedAt": "2026-11-08 17:02:37Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-11-01",
+    "updatedAt": "2026-12-03",
+    "detailsFetchedAt": "2026-12-03",
+    "detailsAttemptedAt": "2026-12-03T22:53:00.686Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-03",
+    "imagesAttemptedAt": "2026-12-03T22:53:01.658Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-03"
   },
   {
     "id": "mcpedl-crosshair-pack-100-crosshairs",
