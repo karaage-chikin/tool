@@ -152543,5 +152543,42 @@
     "imagesAttemptedAt": "2026-12-02T15:47:12.305Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-02",
     "imagesFetchedAt": "2026-12-02"
+  },
+  {
+    "id": "mcpedl-redstone-ui-pack-c7889801b9a9",
+    "title": "Redstone UI Pack v2.1.0",
+    "author": "",
+    "category": "UI・テーマ",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/redstone-ui-pack/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-03",
+    "sourceUpdatedAt": "2026-12-03",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2322/918/20261202_193511-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2322/918/20261202_193511-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/2306/295/thumbnail-png.png",
+      "https://media.forgecdn.net/attachments/2145/701/thumbnail-png.png",
+      "https://media.forgecdn.net/attachments/1839/95/captura-de-pantalla-2026-08-02-150145-png.png",
+      "https://r2.mcpedl.com/users/4455254/593723b9affd5c47e6d91e7bf0f35cc5.png",
+      "https://r2.mcpedl.com/users/598965/7184947954ed2b1c460f9c03eaef6eb4.png",
+      "https://r2.mcpedl.com/users/4647886/131c1a695c8544c9a31824beaf23f513.png",
+      "https://r2.mcpedl.com/users/793147/bddb2809f963e7f7bd47d97a11056ae6.png",
+      "https://r2.mcpedl.com/users/1065461/da6ea6e07b84a16751ef8d3ddaf78b8f.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "Resource pack that adds a more interesting and minimalist style to the user interface, with additional features.",
+    "detailsFiltered": false,
+    "publishedAt": "2025-08-29",
+    "updatedAt": "2026-12-03",
+    "detailsFetchedAt": "2026-12-03",
+    "detailsAttemptedAt": "2026-12-03T01:44:27.262Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-03",
+    "imagesAttemptedAt": "2026-12-03T01:44:27.911Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-03",
+    "imagesFetchedAt": "2026-12-03"
   }
 ]
