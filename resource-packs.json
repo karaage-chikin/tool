@@ -9727,22 +9727,26 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-20",
-    "sourceUpdatedAt": "2026-11-20",
+    "sourceUpdatedAt": "2026-12-03",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1794/180/1000038675-jpg.jpg",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1794/180/1000038675-jpg.jpg",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1793/67/1000038502-png.png",
       "https://media.forgecdn.net/attachments/1784/725/1000038202-png.png",
       "https://media.forgecdn.net/attachments/1953/919/1000044561-jpg.jpg",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
-    "fullDescription": "✨ New 1.7.8 Update: 🔨 Changes: The GUI &mdash;and especially the progress indicators &mdash;have been redesigned to provide an even more &ldquo;vanilla&rdquo; look without compromising readability.",
+    "imagesFetchedAt": "2026-12-03",
+    "fullDescription": "With this texture pack you get ore outlines, effect outlines and much more",
     "detailsFiltered": false,
-    "publishedAt": "2024-03-11 12:28:25Z",
-    "updatedAt": "2026-11-20 10:11:57Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2024-03-11",
+    "updatedAt": "2026-12-03",
+    "detailsFetchedAt": "2026-12-03",
+    "detailsAttemptedAt": "2026-12-03T20:40:09.407Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-03",
+    "imagesAttemptedAt": "2026-12-03T20:40:10.042Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-03"
   },
   {
     "id": "mcpedl-seafoam-16x-private",
