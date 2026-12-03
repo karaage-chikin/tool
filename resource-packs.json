@@ -152828,5 +152828,37 @@
     "imagesAttemptedAt": "2026-12-03T11:39:14.501Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-03",
     "imagesFetchedAt": "2026-12-03"
+  },
+  {
+    "id": "mcpedl-enchant-glint-pack-e81cb3b2532a",
+    "title": "Enchant Glint Pack",
+    "author": "",
+    "category": "その他",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/enchant-glint-pack/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-03",
+    "sourceUpdatedAt": "2026-12-03",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2314/563/cover_720x340-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2314/563/cover_720x340-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/2076/429/1000123694-png.png",
+      "https://media.forgecdn.net/attachments/2076/882/1000123716-png.png",
+      "https://media.forgecdn.net/attachments/2076/620/1000123707-png.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "10 enchant glint styles in one pack. Pick the one you like from the pack settings.",
+    "detailsFiltered": false,
+    "publishedAt": "2026-12-03",
+    "updatedAt": "2026-12-03",
+    "detailsFetchedAt": "2026-12-03",
+    "detailsAttemptedAt": "2026-12-03T11:40:50.487Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-03",
+    "imagesAttemptedAt": "2026-12-03T11:40:51.364Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-03",
+    "imagesFetchedAt": "2026-12-03"
   }
 ]
