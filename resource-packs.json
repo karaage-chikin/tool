@@ -503,8 +503,8 @@
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2286/747/img_2920-png.png",
       "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/2304/179/img_2927-png.png",
       "https://media.forgecdn.net/attachments/1327/967/img_1174-jpeg.jpeg",
-      "https://media.forgecdn.net/attachments/1340/508/img_1231-png.png",
       "https://media.forgecdn.net/attachments/2217/514/21db3a37-26f1-4d07-a639-27f179291de9-jpeg.jpeg",
       "https://r2.mcpedl.com/users/5378002/c2b8cbd07983323fed1dcb09f5e6ebf9.png",
       "https://r2.mcpedl.com/users/4458673/b3c32df6c81dfe4854b5e98cda4facac.png",
@@ -515,17 +515,17 @@
       "https://r2.mcpedl.com/users/4447847/f003436f5e97b5e4490cff2bec9d51a3.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-12-02",
+    "imagesFetchedAt": "2026-12-03",
     "fullDescription": "Add Arabic language in Minecraft !! and add t97e7 for arabic language",
     "detailsFiltered": false,
     "publishedAt": "2025-09-30",
-    "updatedAt": "2026-12-02",
-    "detailsFetchedAt": "2026-12-02",
-    "sourceUpdatedAt": "2026-12-02",
-    "detailsAttemptedAt": "2026-12-02T16:21:43.972Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-12-02",
-    "imagesAttemptedAt": "2026-12-02T16:21:44.691Z",
-    "imagesAttemptedSourceUpdatedAt": "2026-12-02"
+    "updatedAt": "2026-12-03",
+    "detailsFetchedAt": "2026-12-03",
+    "sourceUpdatedAt": "2026-12-03",
+    "detailsAttemptedAt": "2026-12-03T23:02:37.887Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-03",
+    "imagesAttemptedAt": "2026-12-03T23:02:39.072Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-03"
   },
   {
     "id": "seed-020",
