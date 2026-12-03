@@ -152796,5 +152796,37 @@
     "imagesAttemptedAt": "2026-12-03T11:35:21.170Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-02",
     "imagesFetchedAt": "2026-12-03"
+  },
+  {
+    "id": "mcpedl-vanilla-cinema-3033332a2a13",
+    "title": "Vanilla Cinema",
+    "author": "",
+    "category": "その他",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/vanilla-cinema/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-03",
+    "sourceUpdatedAt": "2026-12-03",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2314/998/mcpedl-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2314/998/mcpedl-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/2308/690/mcpedl-png.png",
+      "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
+      "https://r2.mcpedl.com/submissions/129006/100/file00000000d80061f6843ff3d8328177d8conversationid67f9aeb3ee4c800c855f80c9f2da6daemessageid365a926ca9a441ffadf3c5f8302bed02_1-520x245.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "Minecraft's familiar look with cinematic lighting, natural colors, calm water and subtly glowing ores. Made for Bedrock Vibrant Visuals.",
+    "detailsFiltered": false,
+    "publishedAt": "2026-12-03",
+    "updatedAt": "2026-12-03",
+    "detailsFetchedAt": "2026-12-03",
+    "detailsAttemptedAt": "2026-12-03T11:39:13.716Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-03",
+    "imagesAttemptedAt": "2026-12-03T11:39:14.501Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-03",
+    "imagesFetchedAt": "2026-12-03"
   }
 ]
