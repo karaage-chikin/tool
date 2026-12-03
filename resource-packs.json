@@ -153436,5 +153436,37 @@
     "imagesAttemptedAt": "2026-12-03T11:55:39.153Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-03",
     "imagesFetchedAt": "2026-12-03"
+  },
+  {
+    "id": "mcpedl-newb-x-feathered-v1-1-4f43ac0e59cb",
+    "title": "Newb x Feathered v1.1",
+    "author": "",
+    "category": "その他",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/newb-x-feathered-v1-1/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-03",
+    "sourceUpdatedAt": "2026-12-03",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2322/629/96237-jpg.jpg",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2322/629/96237-jpg.jpg",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
+      "https://r2.mcpedl.com/submissions/129006/100/file00000000d80061f6843ff3d8328177d8conversationid67f9aeb3ee4c800c855f80c9f2da6daemessageid365a926ca9a441ffadf3c5f8302bed02_1-520x245.png",
+      "https://st2.mcpedl.com/submissions/97999/100/imgfeatured_1-520x245.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "A stylized, lightweight visual overhaul shader for Minecraft!!",
+    "detailsFiltered": false,
+    "publishedAt": "2026-12-03",
+    "updatedAt": "2026-12-03",
+    "detailsFetchedAt": "2026-12-03",
+    "detailsAttemptedAt": "2026-12-03T13:30:57.793Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-03",
+    "imagesAttemptedAt": "2026-12-03T13:30:58.677Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-03",
+    "imagesFetchedAt": "2026-12-03"
   }
 ]
