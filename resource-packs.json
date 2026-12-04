@@ -7620,7 +7620,7 @@
   {
     "id": "mcpedl-zenxveda-unbound-shaders",
     "title": "ZenXveda: Unbound Shaders",
-    "author": "",
+    "author": "your device) or Fancy Graphics for maximum performance.",
     "category": "シェーダー",
     "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
     "sourceUrl": "https://mcpedl.com/zenxveda-unbound-shaders/",
@@ -7628,22 +7628,26 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-22",
-    "sourceUpdatedAt": "2026-11-27",
+    "sourceUpdatedAt": "2026-12-04",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2255/15/unbound-shaders-1-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2255/15/unbound-shaders-1-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1797/395/mcpedl-png.png",
-      "https://media.forgecdn.net/attachments/2184/585/zenxveda-reimagined-shaders-png.png",
       "https://media.forgecdn.net/attachments/1777/735/mcpedl-4-jpg.jpg",
+      "https://media.forgecdn.net/attachments/2184/585/zenxveda-reimagined-shaders-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
-    "fullDescription": "ZenXveda: Unbound Shaders — v1.0.0 Initial Release The Premier Cinematic PBR Shader Experience for Minecraft Bedrock Edition (1.20+ / 26.60+) Welcome to the official v1.0.0 Initial Release of ZenXveda: Unbound Shaders . Engineered from the ground up for Minecraft Bedrock, this release introduces cinematic lighting, volumetric cloudscapes, glowing ores, and photorealistic celestial bodies with high-performance 60+ FPS stability and 100% achievement compatibility. Release Highlights Photorealistic HD Round Sun Full Round Geometry : Replaced the vanilla pixelated square sun with a smooth, high-definition celestial solar sphere. Vibrant Visuals Dual-Pipeline : Native support for both standard Render Dragon ( sun.png ) and Bedrock Deferred Technical Preview ( sun_vv.png ), ensuring round rendering on every graphics mode. Rich Solar Details : Features a brilliant incandescent white core, multi-scale solar convective currents, warm golden plasma filaments, and a soft anti-aliased corona. Crystal-Clear HD Round Moon Full 8-Phase High-Resolution Map : Realistic lunar surface topography featuring crisp lunar maria (seas) and impact craters. Zero Blue Ring Artifacts : Tightly calibrated anti-aliased lunar rim with strictly zero stray alpha, completely eliminating the oversized blue halo bug caused by Bedrock's ACES tonemapper. Balanced Celestial Scale : Tuned disc radius for natural, elegant proportions in the night sky. Volumetric Skybox & Horizon Overhaul Volumetric Daytime Clouds : Realistic, multi-layered Unbound cloudscapes integrated with Bedrock's atmospheric light scattering. Seamless Horizon Transition : Applied smoothstep vertical feathering across the equatorial cubemap faces, eliminating harsh horizon seams and curved void bowl artifacts. Pure Dark Night Skies : Re-tuned ambient cubemap lighting curves to transition naturally from warm sunset twilight into a deep, star-filled night sky. Vanilla Cloud Occlusion : Fully occluded vanilla 2D block clouds to prevent visual clipping through custom volumetric clouds. Cinematic PBR Materials & Glowing Ores Sub-Surface Bioluminescent Ores : High-definition PBR emissive maps for Diamond, Gold, Iron, Redstone, Emerald, Lapis, Copper, and Nether Quartz ores. Crystal Dynamic Waters : Refractive water surfaces featuring realistic normal maps, sun/moon specular highlights, and gentle wave motion. Atmospheric Star Field : Immersive twinkling stars powered by custom vertex-lit star materials. Engine Optimization & Stability CurseForge & Bedrock 1.20+ Ready : Validated against strict Bedrock schema specifications ( min_engine_version: [1, 20, 0] ). 100% Clean Content Log : Fixed missing particle hooks, resolved particle schema definitions, and purged invalid material bindings. Zero Bloatware : Stripped redundant legacy files, duplicate update assets, and unused texture directories, achieving an ultra-compact package size (~26.9 MB). Strict JSON Compliance : All 85 internal JSON files verified with zero syntax errors, comments, or trailing commas. Compatibility & System Requirements Feature Specification Minecraft Edition Minecraft Bedrock Edition (Windows 10/11, Android, iOS, Xbox, PlayStation) Engine Version 1.20.0 through 26.60+ (Fully forward-compatible) Render Pipelines Standard Render Dragon & Deferred Technical Preview (Vibrant Visuals) Achievements 100% Safe (Does not disable Xbox / PSN achievements) Quick Installation Guide Download ZenXveda_Unbound_Shaders_v1.0.0.mcpack . Double-click or tap the file to automatically import it into Minecraft. In Minecraft, navigate to Settings &gt; Global Resources &gt; My Packs . Select ZenXveda: Unbound Shaders and click Activate . Set your in-game Graphics Mode to Deferred Technical Preview (if supported by your device) or standard Fancy Graphics for maximum performance.",
+    "imagesFetchedAt": "2026-12-04",
+    "fullDescription": "Experience cinematic Bedrock visuals with full PBR glowing ores, HD round celestial skies, crystal-clear waving water, and guaranteed 60+ FPS.",
     "detailsFiltered": false,
-    "publishedAt": "2026-11-23 09:52:55Z",
-    "updatedAt": "2026-11-24 11:24:51Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-11-23",
+    "updatedAt": "2026-12-04",
+    "detailsFetchedAt": "2026-12-04",
+    "detailsAttemptedAt": "2026-12-04T14:57:55.213Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-04",
+    "imagesAttemptedAt": "2026-12-04T14:57:56.021Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-04"
   },
   {
     "id": "mcpedl-crimson-vibrant-visual-zephyr",
