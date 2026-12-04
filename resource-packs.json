@@ -6054,11 +6054,11 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-27",
-    "sourceUpdatedAt": "2026-11-27",
+    "sourceUpdatedAt": "2026-12-04",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1992/147/mcpedl-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1992/147/mcpedl-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
       "https://r2.mcpedl.com/submissions/121174/129/picsart250424065328527_1-520x245.png",
       "https://r2.mcpedl.com/submissions/117635/106/picsart241219061754750_1-520x245.png",
@@ -6072,12 +6072,16 @@
       "https://r2.mcpedl.com/users/4318826/2409425e31093988ef8229026a3e4a90.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-04",
     "fullDescription": "After quite some time, a new update for this shader has arrived, featuring an improved look and new characteristics that are sure to delight and best of all,…",
     "detailsFiltered": false,
-    "publishedAt": "2025-04-20 13:42:35Z",
-    "updatedAt": "2026-11-27 07:43:17Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2025-04-20",
+    "updatedAt": "2026-12-04",
+    "detailsFetchedAt": "2026-12-04",
+    "detailsAttemptedAt": "2026-12-04T15:20:47.617Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-04",
+    "imagesAttemptedAt": "2026-12-04T15:20:48.462Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-04"
   },
   {
     "id": "mcpedl-newb-x-dawn",
