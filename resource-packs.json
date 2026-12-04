@@ -28972,13 +28972,12 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-10-23",
-    "sourceUpdatedAt": "2026-10-22",
+    "sourceUpdatedAt": "2026-12-04",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1615/156/picsart_26-03-27_01-06-55-512-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1615/156/picsart_26-03-27_01-06-55-512-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1600/253/picsart_26-03-27_02-34-40-009-png.png",
-      "https://media.forgecdn.net/attachments/2259/828/picsart_26-11-23_01-04-29-204-png.png",
       "https://media.forgecdn.net/attachments/1757/373/ezgif-73aa6d62b66f9a6d-gif.gif",
       "https://r2.mcpedl.com/users/5041443/f4db35e949003acb7fc63ef0745ba19c.png",
       "https://r2.mcpedl.com/users/4519817/4c56f0d6d665195f91dc91f7976ea232.png",
@@ -28988,12 +28987,16 @@
       "https://r2.mcpedl.com/users/5011580/cc7ae2f28c4182e929d96182ced9a2d8.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-04",
     "fullDescription": "See every valuable block instantly with Ultimate X-Ray, featuring clearly outlined and glowing ores for maximum visibility. Mine smarter, locate resources fa…",
     "detailsFiltered": false,
-    "publishedAt": "2026-03-17 09:39:14Z",
-    "updatedAt": "2026-10-22 13:58:06Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-03-17",
+    "updatedAt": "2026-12-04",
+    "detailsFetchedAt": "2026-12-04",
+    "detailsAttemptedAt": "2026-12-04T13:37:02.541Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-04",
+    "imagesAttemptedAt": "2026-12-04T13:37:03.512Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-04"
   },
   {
     "id": "mcpedl-beyond-visuals",
