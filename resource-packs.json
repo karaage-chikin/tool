@@ -8557,7 +8557,7 @@
   {
     "id": "mcpedl-rem-ui-re-zero-anime-girl-animated-menu",
     "title": "Rem UI Re Zero | Anime Girl Animated Menu",
-    "author": "",
+    "author": "YashGameplay",
     "category": "UI・テーマ",
     "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
     "sourceUrl": "https://mcpedl.com/rem-ui-re-zero-anime-girl-animated-menu/",
@@ -8565,14 +8565,14 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-21",
-    "sourceUpdatedAt": "2026-11-25",
+    "sourceUpdatedAt": "2026-12-04",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2080/476/rem-jpeg.jpeg",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2080/476/rem-jpeg.jpeg",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/2189/958/night_vision_thumbnail-jpeg.jpeg",
-      "https://media.forgecdn.net/attachments/1995/719/mcpedl_fps_boost-jpeg.jpeg",
       "https://media.forgecdn.net/attachments/2030/294/xray_thumbnail-jpg.jpg",
+      "https://media.forgecdn.net/attachments/2310/326/neon-feather-client-minecraft-ui-showcase-jpg.jpg",
       "https://r2.mcpedl.com/users/4124926/53086bb96f25eff49bfefbc3b3950a7e.png",
       "https://r2.mcpedl.com/users/5873495/bbdfd1d47171eb1e0262b0e2d8a6f350.png",
       "https://r2.mcpedl.com/users/3632765/2f11602ac7ba9300068e60d0aa42145d.png",
@@ -8580,12 +8580,16 @@
       "https://r2.mcpedl.com/users/4338162/8c3b4d6a0daaa9e8ef21e5575d11cceb.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
-    "fullDescription": "Rem Animated UI v1.6: Fixed button clickability, 1080p 120-FPS animated main menu, modern Nunito anime font, aesthetic sky-blue theme & zero-lag static potato subpack for 1.21!",
+    "imagesFetchedAt": "2026-12-04",
+    "fullDescription": "Transform Minecraft Bedrock with Rem UI inspired by Re:Zero, featuring an animated anime menu, HD Rem artwork, custom GUI screens, soft blue visuals, clean n…",
     "detailsFiltered": false,
-    "publishedAt": "2026-10-08 08:43:15Z",
-    "updatedAt": "2026-11-25 04:54:38Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-10-08",
+    "updatedAt": "2026-12-04",
+    "detailsFetchedAt": "2026-12-04",
+    "detailsAttemptedAt": "2026-12-04T07:18:13.542Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-04",
+    "imagesAttemptedAt": "2026-12-04T07:18:14.488Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-04"
   },
   {
     "id": "mcpedl-boss-bar",
