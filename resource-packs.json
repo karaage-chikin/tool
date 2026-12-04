@@ -152302,24 +152302,24 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-12-01",
-    "sourceUpdatedAt": "2026-12-01",
+    "sourceUpdatedAt": "2026-12-04",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2311/712/1000456187-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2311/712/1000456187-png.png",
       "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/2286/355/1000455131-png.png",
-      "https://media.forgecdn.net/attachments/2219/956/1000449945-png.png",
+      "https://media.forgecdn.net/attachments/2330/60/1000457366-png.png",
       "https://media.forgecdn.net/attachments/2254/642/1000453073-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
     "publishedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
-    "detailsFetchedAt": "2026-12-01",
-    "detailsAttemptedAt": "2026-12-01T13:11:36.875Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-12-01",
-    "imagesAttemptedAt": "2026-12-01T13:11:37.555Z",
-    "imagesAttemptedSourceUpdatedAt": "2026-12-01",
-    "imagesFetchedAt": "2026-12-01"
+    "updatedAt": "2026-12-04",
+    "detailsFetchedAt": "2026-12-04",
+    "detailsAttemptedAt": "2026-12-04T12:27:41.981Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-04",
+    "imagesAttemptedAt": "2026-12-04T12:27:42.917Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-04",
+    "imagesFetchedAt": "2026-12-04"
   },
   {
     "id": "mcpedl-dr-doom-shield-393df95e224d",
