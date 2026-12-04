@@ -7013,7 +7013,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-24",
-    "sourceUpdatedAt": "2026-12-02",
+    "sourceUpdatedAt": "2026-12-04",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2278/813/images-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2278/813/images-png.png",
@@ -7023,16 +7023,16 @@
       "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-12-03",
+    "imagesFetchedAt": "2026-12-04",
     "fullDescription": "Upgrade your Bedrock PvP and survival gameplay with customizable UI themes, live health bars, dark-mode menus, and clean, server-safe visuals. Created by Cal…",
     "detailsFiltered": false,
     "publishedAt": "2026-09-27",
-    "updatedAt": "2026-12-02",
-    "detailsFetchedAt": "2026-12-03",
-    "detailsAttemptedAt": "2026-12-03T06:06:30.370Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-12-02",
-    "imagesAttemptedAt": "2026-12-03T06:06:31.286Z",
-    "imagesAttemptedSourceUpdatedAt": "2026-12-02"
+    "updatedAt": "2026-12-04",
+    "detailsFetchedAt": "2026-12-04",
+    "detailsAttemptedAt": "2026-12-04T06:47:47.827Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-04",
+    "imagesAttemptedAt": "2026-12-04T06:47:48.708Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-04"
   },
   {
     "id": "mcpedl-faisals-custom-totem-pvp-survival",
