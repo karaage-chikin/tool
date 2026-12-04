@@ -4147,22 +4147,26 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-11",
-    "sourceUpdatedAt": "2026-11-11",
+    "sourceUpdatedAt": "2026-12-04",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1572/321/mcpedl-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1572/321/mcpedl-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
-      "https://media.forgecdn.net/attachments/1609/75/mcpedl-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1564/445/mcpedl-png.png",
+      "https://media.forgecdn.net/attachments/1609/75/mcpedl-png.png",
       "https://media.forgecdn.net/attachments/1588/973/mcpedl-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-04",
     "fullDescription": "Dusk Dawn Shade makes your world feel warmer, calmer, and more atmospheric. This shader focuses on the beauty of sunrise and sunset, creating soft golden lig…",
     "detailsFiltered": false,
-    "publishedAt": "2026-03-10 10:04:35Z",
-    "updatedAt": "2026-11-11 16:16:49Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-03-10",
+    "updatedAt": "2026-12-04",
+    "detailsFetchedAt": "2026-12-04",
+    "detailsAttemptedAt": "2026-12-04T19:44:33.796Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-04",
+    "imagesAttemptedAt": "2026-12-04T19:44:34.727Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-04"
   },
   {
     "id": "mcpedl-end-visual-dimension",
