@@ -76537,13 +76537,13 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-09-09",
-    "sourceUpdatedAt": "2026-09-09",
+    "sourceUpdatedAt": "2026-12-04",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1822/691/20260727_121632-jpg.jpg",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1822/691/20260727_121632-jpg.jpg",
-      "https://cdn.mcpedl.com/web/content/logo.png",
-      "https://media.forgecdn.net/attachments/1557/217/screenshot_20260228-095130-jpg.jpg",
-      "https://media.forgecdn.net/attachments/1596/436/20260324_133433-jpg.jpg",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/1539/934/screenshot_20260218-093319-jpg.jpg",
+      "https://media.forgecdn.net/attachments/1532/916/screenshot_20260214-111057-jpg.jpg",
       "https://media.forgecdn.net/attachments/1622/517/file_000000008ad871fab3c5a2c2db5a9c92-png.png",
       "https://r2.mcpedl.com/users/4869115/bf0df6f7d5352bbed8531b0f7c1cfd2a.png",
       "https://r2.mcpedl.com/users/4866835/f0fbfb5b988e280a32857e43924d67e5.png",
@@ -76554,12 +76554,16 @@
       "https://r2.mcpedl.com/users/4918265/fc2d008bd6ffe8cb48fc76e6512123cd.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-04",
     "fullDescription": "My Music Player is a resource pack that lets you play your own custom songs from an in-game music menu. No songs are included—just add your own .OGG files, r…",
     "detailsFiltered": false,
     "publishedAt": "2026-07-19",
-    "updatedAt": "2026-09-09",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-12-04",
+    "detailsFetchedAt": "2026-12-04",
+    "detailsAttemptedAt": "2026-12-04T13:30:21.665Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-04",
+    "imagesAttemptedAt": "2026-12-04T13:30:22.641Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-04"
   },
   {
     "id": "mcpedl-crosshairindicator-8e18219f1cb6",
