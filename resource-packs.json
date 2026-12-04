@@ -153616,5 +153616,37 @@
     "imagesAttemptedAt": "2026-12-04T02:03:11.713Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-04",
     "imagesFetchedAt": "2026-12-04"
+  },
+  {
+    "id": "mcpedl-no-more-deepslate-acf4567b2261",
+    "title": "No More Deepslate",
+    "author": "",
+    "category": "ブロック・建築",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/no-more-deepslate/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-03",
+    "sourceUpdatedAt": "2026-12-03",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2304/992/no-more-deepslate-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2304/992/no-more-deepslate-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/2296/882/pack_icon-png.png",
+      "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
+      "https://r2.mcpedl.com/submissions/129006/100/file00000000d80061f6843ff3d8328177d8conversationid67f9aeb3ee4c800c855f80c9f2da6daemessageid365a926ca9a441ffadf3c5f8302bed02_1-520x245.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "Adds bedrock & ore & underground world generation like beta / legacy console",
+    "detailsFiltered": false,
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-03",
+    "detailsFetchedAt": "2026-12-04",
+    "detailsAttemptedAt": "2026-12-04T02:30:49.221Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-03",
+    "imagesAttemptedAt": "2026-12-04T02:30:49.871Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-03",
+    "imagesFetchedAt": "2026-12-04"
   }
 ]
