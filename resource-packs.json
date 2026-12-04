@@ -153954,5 +153954,37 @@
     "imagesAttemptedAt": "2026-12-04T19:37:35.692Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-04",
     "imagesFetchedAt": "2026-12-04"
+  },
+  {
+    "id": "mcpedl-creeper-client-bedrock-pvp-survival-b26737955a37",
+    "title": "Creeper Client: Bedrock PvP & Survival Pack",
+    "author": "CaleYo-dot & RufRufDoggo.\",\"feedback\",\"resolution\",\"light\"));",
+    "category": "その他",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/creeper-client-bedrock-pvp-survival/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-04",
+    "sourceUpdatedAt": "2026-12-04",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2278/813/images-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2278/813/images-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/2240/723/img_1056-png.png",
+      "https://media.forgecdn.net/attachments/2093/686/img_1042-png.png",
+      "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "Upgrade your Bedrock PvP and survival gameplay with customizable UI themes, live health bars, dark-mode menus, and clean, server-safe visuals. Created by Cal…",
+    "detailsFiltered": false,
+    "publishedAt": "2026-09-27",
+    "updatedAt": "2026-12-04",
+    "detailsFetchedAt": "2026-12-04",
+    "detailsAttemptedAt": "2026-12-04T22:45:17.853Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-04",
+    "imagesAttemptedAt": "2026-12-04T22:45:18.635Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-04",
+    "imagesFetchedAt": "2026-12-04"
   }
 ]
