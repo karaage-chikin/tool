@@ -4838,11 +4838,11 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-05",
-    "sourceUpdatedAt": "2026-11-05",
+    "sourceUpdatedAt": "2026-12-04",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2039/80/69140-jpg.jpg",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2039/80/69140-jpg.jpg",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/2272/205/130840-jpg.jpg",
       "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
       "https://media.forgecdn.net/attachments/1308/602/mcpedl.png",
@@ -4851,12 +4851,16 @@
       "https://r2.mcpedl.com/users/761589/df854cd3227b7b655a27e629edae2e2b.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-04",
     "fullDescription": "A Newb shader variant with a simple enhancement.",
     "detailsFiltered": false,
-    "publishedAt": "2026-10-12 08:45:22Z",
-    "updatedAt": "2026-11-05 23:38:55Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-10-12",
+    "updatedAt": "2026-12-04",
+    "detailsFetchedAt": "2026-12-04",
+    "detailsAttemptedAt": "2026-12-04T05:17:01.342Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-04",
+    "imagesAttemptedAt": "2026-12-04T05:17:02.149Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-04"
   },
   {
     "id": "mcpedl-reze-animated-ui-pack",
