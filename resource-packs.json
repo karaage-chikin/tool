@@ -3992,7 +3992,7 @@
   {
     "id": "mcpedl-bs-shader-zephyr",
     "title": "🔥 BS Shader (Zephyr)",
-    "author": "",
+    "author": "Monster Hunter Shader Description Latest Changes enhance visual",
     "category": "シェーダー",
     "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
     "sourceUrl": "https://mcpedl.com/bs-shader-zephyr/",
@@ -4000,22 +4000,26 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-13",
-    "sourceUpdatedAt": "2026-11-13",
+    "sourceUpdatedAt": "2026-12-04",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1540/530/mcpedl-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1540/530/mcpedl-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
-      "https://media.forgecdn.net/attachments/1673/613/mcpedl-png.png",
-      "https://media.forgecdn.net/attachments/1745/635/mcpedl-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/1557/758/mcpedl-png.png",
       "https://media.forgecdn.net/attachments/1542/358/mcpedl-png.png",
+      "https://media.forgecdn.net/attachments/1673/613/mcpedl-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-04",
     "fullDescription": "BS Shader (Zephyr) makes your world look realistic, rpg-look like, dynamic, and epic.., inspired by Monster Hunter Shader",
     "detailsFiltered": false,
-    "publishedAt": "2026-02-18 14:38:56Z",
-    "updatedAt": "2026-11-13 07:22:53Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-02-18",
+    "updatedAt": "2026-12-04",
+    "detailsFetchedAt": "2026-12-04",
+    "detailsAttemptedAt": "2026-12-04T23:09:01.662Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-04",
+    "imagesAttemptedAt": "2026-12-04T23:09:02.392Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-04"
   },
   {
     "id": "mcpedl-upside-down-visual",
