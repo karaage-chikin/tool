@@ -153749,5 +153749,37 @@
     "imagesAttemptedAt": "2026-12-04T03:08:25.126Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-03",
     "imagesFetchedAt": "2026-12-04"
+  },
+  {
+    "id": "mcpedl-brightlite-16x-f1b3819ec182",
+    "title": "BrightLite 16x",
+    "author": "Sampadcraft.\",\"feedback\",\"resolution\",\"light\"));",
+    "category": "その他",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/brightlite-16x/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-04",
+    "sourceUpdatedAt": "2026-12-04",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2331/79/68434-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2331/79/68434-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/2263/315/67075-png.png",
+      "https://media.forgecdn.net/attachments/1959/898/54621-jpg.jpg",
+      "https://media.forgecdn.net/attachments/2298/631/67806-jpg.jpg",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "Bright, vivid and lag-free 16x texture pack for Minecraft Bedrock. 3 style options in one pack: Classic, Plus and Plus Bright. Made for low-end devices. By S…",
+    "detailsFiltered": false,
+    "publishedAt": "2026-12-03",
+    "updatedAt": "2026-12-04",
+    "detailsFetchedAt": "2026-12-04",
+    "detailsAttemptedAt": "2026-12-04T08:48:49.072Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-04",
+    "imagesAttemptedAt": "2026-12-04T08:48:49.777Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-04",
+    "imagesFetchedAt": "2026-12-04"
   }
 ]
