@@ -126910,34 +126910,6 @@
     "detailsFetchedAt": "2026-11-27"
   },
   {
-    "id": "mcpedl-dragon-elytras-21a4fb5a69dc",
-    "title": "Dragon Elytras",
-    "author": "",
-    "category": "その他",
-    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
-    "sourceUrl": "https://mcpedl.com/dragon-elytras/",
-    "compatibility": "Bedrock向け（配布元でバージョン確認）",
-    "source": "MCPEDL",
-    "sourceType": "automatic",
-    "createdAt": "2025-12-04",
-    "sourceUpdatedAt": "2025-12-04",
-    "thumbnailUrl": "https://media.forgecdn.net/attachments/1412/615/texture-pack-logo-2025-12-03t163324-829-png.png",
-    "galleryImages": [
-      "https://media.forgecdn.net/attachments/1412/615/texture-pack-logo-2025-12-03t163324-829-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
-      "https://media.forgecdn.net/attachments/1831/409/texture-pack-logo-2026-07-30t214920-916-png.png",
-      "https://media.forgecdn.net/attachments/1457/636/imagen_2026-01-08_180429699-png.png",
-      "https://media.forgecdn.net/attachments/1838/766/imagen_2026-08-02_215331396-png.png",
-      "https://cdn.mcpedl.com/web/ow_logo.png"
-    ],
-    "imagesFetchedAt": "2026-11-27",
-    "fullDescription": "The Dragon Elytra resource pack transforms Minecraft's Elytra wings into stunning, dragon-themed wings, providing a more immersive flight experience with int…",
-    "detailsFiltered": false,
-    "publishedAt": "2025-12-04",
-    "updatedAt": "2025-12-04",
-    "detailsFetchedAt": "2026-11-27"
-  },
-  {
     "id": "mcpedl-better-moon-c99cce44c9a9",
     "title": "BETTER MOON",
     "author": "",
@@ -127032,34 +127004,6 @@
     "detailsFiltered": false,
     "publishedAt": "2025-11-19",
     "updatedAt": "2026-10-22",
-    "detailsFetchedAt": "2026-11-27"
-  },
-  {
-    "id": "mcpedl-hidden-missing-texture-png-1f984e4dcbb8",
-    "title": "hidden 'missing_texture.png'",
-    "author": "",
-    "category": "ブロック・建築",
-    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
-    "sourceUrl": "https://mcpedl.com/hidden-missing-texture-png/",
-    "compatibility": "Bedrock向け（配布元でバージョン確認）",
-    "source": "MCPEDL",
-    "sourceType": "automatic",
-    "createdAt": "2025-12-04",
-    "sourceUpdatedAt": "2025-12-04",
-    "thumbnailUrl": "https://media.forgecdn.net/attachments/1412/646/inshot_20251203_073821131-jpg.jpg",
-    "galleryImages": [
-      "https://media.forgecdn.net/attachments/1412/646/inshot_20251203_073821131-jpg.jpg",
-      "https://cdn.mcpedl.com/web/content/logo.png",
-      "https://media.forgecdn.net/attachments/2218/33/70433-png.png",
-      "https://media.forgecdn.net/attachments/1279/289/screenshot_20250805-073539-png.png",
-      "https://media.forgecdn.net/attachments/1939/158/1000105182-png.png",
-      "https://cdn.mcpedl.com/web/ow_logo.png"
-    ],
-    "imagesFetchedAt": "2026-11-27",
-    "fullDescription": "retextures the annoying black and pink square that commonly shows on older packs.",
-    "detailsFiltered": false,
-    "publishedAt": "2025-12-04",
-    "updatedAt": "2025-12-04",
     "detailsFetchedAt": "2026-11-27"
   },
   {
