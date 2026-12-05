@@ -55629,23 +55629,27 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-20",
-    "sourceUpdatedAt": "2026-11-28",
+    "sourceUpdatedAt": "2026-12-05",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1939/123/vanilla-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1939/123/vanilla-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1797/395/mcpedl-png.png",
-      "https://media.forgecdn.net/attachments/1777/735/mcpedl-4-jpg.jpg",
       "https://media.forgecdn.net/attachments/2184/585/zenxveda-reimagined-shaders-png.png",
+      "https://media.forgecdn.net/attachments/1777/735/mcpedl-4-jpg.jpg",
       "https://r2.mcpedl.com/users/5246956/d062d554fe3cbc699927a323c2e00a0c.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-28",
+    "imagesFetchedAt": "2026-12-05",
     "fullDescription": "Real Shader Visuals on pure Vanilla Bedrock — NO Vibrant Visuals, NO DLL Patches! 3D terrain, glowing ores & cinematic fog at 60+ FPS.",
     "detailsFiltered": false,
     "publishedAt": "2026-09-12",
-    "updatedAt": "2026-11-28",
-    "detailsFetchedAt": "2026-11-28"
+    "updatedAt": "2026-12-05",
+    "detailsFetchedAt": "2026-12-05",
+    "detailsAttemptedAt": "2026-12-05T16:55:15.327Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-05",
+    "imagesAttemptedAt": "2026-12-05T16:55:16.145Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-05"
   },
   {
     "id": "mcpedl-rainbow-shader-5e35680fc354",
