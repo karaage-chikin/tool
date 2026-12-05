@@ -4868,7 +4868,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-05",
-    "sourceUpdatedAt": "2026-12-04",
+    "sourceUpdatedAt": "2026-12-05",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2039/80/69140-jpg.jpg",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2039/80/69140-jpg.jpg",
@@ -4881,16 +4881,16 @@
       "https://r2.mcpedl.com/users/761589/df854cd3227b7b655a27e629edae2e2b.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-12-04",
+    "imagesFetchedAt": "2026-12-05",
     "fullDescription": "A Newb shader variant with a simple enhancement.",
     "detailsFiltered": false,
     "publishedAt": "2026-10-12",
-    "updatedAt": "2026-12-04",
-    "detailsFetchedAt": "2026-12-04",
-    "detailsAttemptedAt": "2026-12-04T05:17:01.342Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-12-04",
-    "imagesAttemptedAt": "2026-12-04T05:17:02.149Z",
-    "imagesAttemptedSourceUpdatedAt": "2026-12-04"
+    "updatedAt": "2026-12-05",
+    "detailsFetchedAt": "2026-12-05",
+    "detailsAttemptedAt": "2026-12-05T03:07:54.779Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-05",
+    "imagesAttemptedAt": "2026-12-05T03:07:55.681Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-05"
   },
   {
     "id": "mcpedl-reze-animated-ui-pack",
