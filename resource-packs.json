@@ -24516,22 +24516,26 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-01",
-    "sourceUpdatedAt": "2026-11-01",
+    "sourceUpdatedAt": "2026-12-05",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2062/557/72973-jpg.jpg",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2062/557/72973-jpg.jpg",
-      "https://cdn.mcpedl.com/web/content/logo.png",
-      "https://media.forgecdn.net/attachments/1789/522/1000157789-jpg.jpg",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1864/425/1000167742-jpg.jpg",
+      "https://media.forgecdn.net/attachments/1789/522/1000157789-jpg.jpg",
       "https://media.forgecdn.net/attachments/1785/93/1000157185-jpg.jpg",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-05",
     "fullDescription": "X-Ray + Glowing Ores is a lightweight Minecraft Bedrock resource pack that hides common blocks across all three dimensions and adds glowing ore outlines for…",
     "detailsFiltered": false,
-    "publishedAt": "2026-10-16 11:51:44Z",
-    "updatedAt": "2026-11-01 04:27:33Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-10-16",
+    "updatedAt": "2026-12-05",
+    "detailsFetchedAt": "2026-12-05",
+    "detailsAttemptedAt": "2026-12-05T11:47:00.972Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-05",
+    "imagesAttemptedAt": "2026-12-05T11:47:01.858Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-05"
   },
   {
     "id": "mcpedl-newb-x-golden-legacy",
