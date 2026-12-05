@@ -1439,17 +1439,17 @@
       "https://r2.mcpedl.com/users/4504340/f0760bc8de1dd45f8d24ae60d4cca5b8.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-12-04",
-    "sourceUpdatedAt": "2026-12-04",
+    "imagesFetchedAt": "2026-12-05",
+    "sourceUpdatedAt": "2026-12-05",
     "fullDescription": "Hyper Visuals is a bold and realistic resource pack designed to make your Minecraft world pop with energy. Featuring enhanced lighting, realistic colors, and…",
     "detailsFiltered": false,
     "publishedAt": "2025-09-20",
-    "updatedAt": "2026-12-04",
-    "detailsFetchedAt": "2026-12-04",
-    "detailsAttemptedAt": "2026-12-04T03:19:01.911Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-12-04",
-    "imagesAttemptedAt": "2026-12-04T03:19:02.813Z",
-    "imagesAttemptedSourceUpdatedAt": "2026-12-04"
+    "updatedAt": "2026-12-05",
+    "detailsFetchedAt": "2026-12-05",
+    "detailsAttemptedAt": "2026-12-05T18:58:09.775Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-05",
+    "imagesAttemptedAt": "2026-12-05T18:58:10.882Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-05"
   },
   {
     "id": "seed-055",
@@ -135666,22 +135666,26 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-10-28",
-    "sourceUpdatedAt": "2026-10-28",
+    "sourceUpdatedAt": "2026-12-05",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2082/677/ezgif-com-video-to-gif-converter-4-gif.gif",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2082/677/ezgif-com-video-to-gif-converter-4-gif.gif",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1956/4/screenshot_2026-09-18-13-48-35.jpg",
-      "https://media.forgecdn.net/attachments/1955/729/screenshot_2026-09-18-11-57-20.jpg",
       "https://media.forgecdn.net/attachments/2016/820/screenshot_2026-09-30-22-44-42.jpg",
+      "https://media.forgecdn.net/attachments/1955/729/screenshot_2026-09-18-11-57-20.jpg",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
     "fullDescription": "",
     "detailsFiltered": true,
     "publishedAt": "2026-10-21",
-    "updatedAt": "2026-10-28",
-    "detailsFetchedAt": "2026-11-28",
-    "imagesFetchedAt": "2026-11-28"
+    "updatedAt": "2026-12-05",
+    "detailsFetchedAt": "2026-12-05",
+    "imagesFetchedAt": "2026-12-05",
+    "detailsAttemptedAt": "2026-12-05T18:58:09.870Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-05",
+    "imagesAttemptedAt": "2026-12-05T18:58:10.882Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-05"
   },
   {
     "id": "mcpedl-longarrowpath-02cb67c408ae",
