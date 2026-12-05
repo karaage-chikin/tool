@@ -7,24 +7,24 @@
       "durationMs": 0,
       "sources": []
     },
-    "Worker 2": {
-      "scanned": 0,
-      "added": 0,
-      "errors": 0,
-      "durationMs": 856,
-      "sources": [
-        "Faithful Official"
-      ]
-    },
     "Worker 3": {
       "scanned": 40,
       "added": 0,
       "errors": 0,
-      "durationMs": 11838,
+      "durationMs": 10985,
       "sources": [
         "CurseForge",
         "ModBay",
         "Planet Minecraft"
+      ]
+    },
+    "Worker 2": {
+      "scanned": 0,
+      "added": 0,
+      "errors": 0,
+      "durationMs": 11735,
+      "sources": [
+        "Faithful Official"
       ]
     }
   },
@@ -35,9 +35,9 @@
     "MCPEDL REST API": 0,
     "GitHub": 0,
     "CurseForge": 0,
-    "Faithful Official": 0,
     "ModBay": 0,
-    "Planet Minecraft": 0
+    "Planet Minecraft": 0,
+    "Faithful Official": 0
   },
   "sourceStats": {
     "MCPEDL category listing": {
