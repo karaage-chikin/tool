@@ -56559,22 +56559,25 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-05",
-    "sourceUpdatedAt": "2026-11-05",
+    "sourceUpdatedAt": "2026-12-05",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1968/708/chatgpt-image-22-de-set-de-2026-23_53_10-2-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1968/708/chatgpt-image-22-de-set-de-2026-23_53_10-2-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/2186/864/auto_machines_mcpedl_estilo_minecraft-jpg.jpg",
-      "https://media.forgecdn.net/attachments/2216/929/c45954af-2b78-4a52-8a0a-1e76a501cc2d-jpeg.jpeg",
       "https://media.forgecdn.net/attachments/2027/484/item_upgrader_mcpedl_720x340-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-05",
     "fullDescription": "A Vibrant Visuals pack for Minecraft Bedrock featuring crystal-clear Caribbean water, animated ripples, and sunlight filtering through trees.",
     "detailsFiltered": false,
     "publishedAt": "2026-09-24",
-    "updatedAt": "2026-11-05",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-12-05",
+    "detailsFetchedAt": "2026-12-05",
+    "detailsAttemptedAt": "2026-12-05T12:51:54.758Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-05",
+    "imagesAttemptedAt": "2026-12-05T12:51:55.629Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-05"
   },
   {
     "id": "mcpedl-x-ray-outline-best-xray-a2db61b29b0b",
