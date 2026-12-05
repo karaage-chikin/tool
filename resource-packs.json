@@ -70524,11 +70524,11 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-09-20",
-    "sourceUpdatedAt": "2026-09-20",
+    "sourceUpdatedAt": "2026-12-05",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1550/323/mcpedl.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1550/323/mcpedl.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1546/707/mcpedl.png",
       "https://media.forgecdn.net/attachments/1733/96/mcpedl-png.png",
       "https://media.forgecdn.net/attachments/1761/260/mcpedl-png.png",
@@ -70536,12 +70536,16 @@
       "https://r2.mcpedl.com/users/202484/27305f3921f81ee53f579a66af8ba27f.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-05",
     "fullDescription": "Turns the sun and moon into cute cat shaped designs",
     "detailsFiltered": false,
     "publishedAt": "2026-02-24",
-    "updatedAt": "2026-09-20",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-12-05",
+    "detailsFetchedAt": "2026-12-05",
+    "detailsAttemptedAt": "2026-12-05T03:21:35.881Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-05",
+    "imagesAttemptedAt": "2026-12-05T03:21:37.106Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-05"
   },
   {
     "id": "mcpedl-animated-gojo-totem-76beb25f0c48",
@@ -70554,11 +70558,11 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-09-20",
-    "sourceUpdatedAt": "2026-09-20",
+    "sourceUpdatedAt": "2026-12-05",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1622/952/mcpedl.gif",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1622/952/mcpedl.gif",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1546/707/mcpedl.png",
       "https://media.forgecdn.net/attachments/1733/96/mcpedl-png.png",
       "https://media.forgecdn.net/attachments/1761/260/mcpedl-png.png",
@@ -70566,12 +70570,16 @@
       "https://r2.mcpedl.com/users/3560792/f44006e1cd23cb1901f9ed07bc02e4b8.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-05",
     "fullDescription": "Replaces the Totem of Undying with an Anime Animated Gojo Totem",
     "detailsFiltered": false,
     "publishedAt": "2026-04-09",
-    "updatedAt": "2026-09-20",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-12-05",
+    "detailsFetchedAt": "2026-12-05",
+    "detailsAttemptedAt": "2026-12-05T03:21:35.791Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-05",
+    "imagesAttemptedAt": "2026-12-05T03:21:37.106Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-05"
   },
   {
     "id": "mcpedl-alya-totem-b81c171f5356",
@@ -70584,23 +70592,27 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-09-20",
-    "sourceUpdatedAt": "2026-09-20",
+    "sourceUpdatedAt": "2026-12-05",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1598/425/mcpedl.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1598/425/mcpedl.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1546/707/mcpedl.png",
       "https://media.forgecdn.net/attachments/1733/96/mcpedl-png.png",
       "https://media.forgecdn.net/attachments/1761/260/mcpedl-png.png",
       "https://r2.mcpedl.com/users/4945711/20fafa43363fbfbc2bf544f717933646.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-05",
     "fullDescription": "Replaces the Totem of Undying with an Anime Alya Totem",
     "detailsFiltered": false,
     "publishedAt": "2026-03-25",
-    "updatedAt": "2026-09-20",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-12-05",
+    "detailsFetchedAt": "2026-12-05",
+    "detailsAttemptedAt": "2026-12-05T03:21:35.847Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-05",
+    "imagesAttemptedAt": "2026-12-05T03:21:37.106Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-05"
   },
   {
     "id": "mcpedl-froggy-hotbar-9297a7e6a81e",
@@ -71400,11 +71412,11 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-09-19",
-    "sourceUpdatedAt": "2026-09-19",
+    "sourceUpdatedAt": "2026-12-05",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1546/707/mcpedl.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1546/707/mcpedl.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1733/96/mcpedl-png.png",
       "https://media.forgecdn.net/attachments/1761/260/mcpedl-png.png",
       "https://media.forgecdn.net/attachments/1574/383/mcpedl.png",
@@ -71421,12 +71433,16 @@
       "https://r2.mcpedl.com/users/1218596/27345166aef4f334245c9cf9cf614f46.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-05",
     "fullDescription": "Redesigns all 16 beds with anime waifu artwork",
     "detailsFiltered": false,
     "publishedAt": "2026-02-23",
-    "updatedAt": "2026-09-19",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-12-05",
+    "detailsFetchedAt": "2026-12-05",
+    "detailsAttemptedAt": "2026-12-05T03:21:35.942Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-05",
+    "imagesAttemptedAt": "2026-12-05T03:21:37.106Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-05"
   },
   {
     "id": "mcpedl-my-ticket-c15789991c6c",
@@ -71523,11 +71539,11 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-09-19",
-    "sourceUpdatedAt": "2026-09-19",
+    "sourceUpdatedAt": "2026-12-05",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1550/326/mcpedl.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1550/326/mcpedl.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1546/707/mcpedl.png",
       "https://media.forgecdn.net/attachments/1733/96/mcpedl-png.png",
       "https://media.forgecdn.net/attachments/1761/260/mcpedl-png.png",
@@ -71535,12 +71551,16 @@
       "https://r2.mcpedl.com/users/3597175/8a12a8b15cc3432d545550c3ba3872c2.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-05",
     "fullDescription": "Gives the hotbar a teddy bear themed redesign",
     "detailsFiltered": false,
     "publishedAt": "2026-02-24",
-    "updatedAt": "2026-09-19",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-12-05",
+    "detailsFetchedAt": "2026-12-05",
+    "detailsAttemptedAt": "2026-12-05T03:21:35.539Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-05",
+    "imagesAttemptedAt": "2026-12-05T03:21:37.106Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-05"
   },
   {
     "id": "mcpedl-gurjar-x-cartoon-shader-ccccb9dd9607",
