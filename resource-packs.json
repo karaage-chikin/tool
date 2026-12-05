@@ -83797,14 +83797,14 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-08-23",
-    "sourceUpdatedAt": "2026-08-23",
+    "sourceUpdatedAt": "2026-12-05",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1579/110/mcpedl.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1579/110/mcpedl.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1546/707/mcpedl.png",
       "https://media.forgecdn.net/attachments/1733/96/mcpedl-png.png",
-      "https://media.forgecdn.net/attachments/1761/260/mcpedl-png.png",
+      "https://media.forgecdn.net/attachments/1574/383/mcpedl.png",
       "https://r2.mcpedl.com/users/5168256/f1eb30465525791a9800ece9780d965e.png",
       "https://r2.mcpedl.com/users/1218596/27345166aef4f334245c9cf9cf614f46.png",
       "https://r2.mcpedl.com/users/4421719/4380d9a92f2e4f4155faadafe9631b3b.png",
@@ -83812,12 +83812,16 @@
       "https://r2.mcpedl.com/users/4951559/2e8ec1e4ecf1cf886d2ab6a7853fea1b.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-05",
     "fullDescription": "Replaces the Totem of Undying with an Anime Reze Totem",
     "detailsFiltered": false,
     "publishedAt": "2026-03-13",
-    "updatedAt": "2026-08-23",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-12-05",
+    "detailsFetchedAt": "2026-12-05",
+    "detailsAttemptedAt": "2026-12-05T20:09:17.587Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-05",
+    "imagesAttemptedAt": "2026-12-05T20:09:18.486Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-05"
   },
   {
     "id": "mcpedl-bunny-girl-senpai-totem-a11593edd9f8",
