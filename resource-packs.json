@@ -12435,7 +12435,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-20",
-    "sourceUpdatedAt": "2026-12-04",
+    "sourceUpdatedAt": "2026-12-05",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2323/279/fon-thumbnail-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2323/279/fon-thumbnail-png.png",
@@ -12445,16 +12445,16 @@
       "https://media.forgecdn.net/attachments/2240/503/drui-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-12-04",
+    "imagesFetchedAt": "2026-12-05",
     "fullDescription": "Make your world feel alive with a beautiful nature overhaul!",
     "detailsFiltered": false,
     "publishedAt": "2026-11-15",
-    "updatedAt": "2026-12-03",
-    "detailsFetchedAt": "2026-12-04",
-    "detailsAttemptedAt": "2026-12-04T09:22:46.445Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-12-03",
-    "imagesAttemptedAt": "2026-12-04T09:22:47.683Z",
-    "imagesAttemptedSourceUpdatedAt": "2026-12-03"
+    "updatedAt": "2026-12-05",
+    "detailsFetchedAt": "2026-12-05",
+    "detailsAttemptedAt": "2026-12-05T01:50:10.985Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-05",
+    "imagesAttemptedAt": "2026-12-05T01:50:11.887Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-05"
   },
   {
     "id": "mcpedl-animated-yuji-ui",
