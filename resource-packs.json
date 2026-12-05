@@ -8246,22 +8246,26 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-21",
-    "sourceUpdatedAt": "2026-11-21",
-    "thumbnailUrl": "https://cdn.mcpedl.com/web/content/logo.png",
+    "sourceUpdatedAt": "2026-12-05",
+    "thumbnailUrl": "https://cdn.mcpedl.com/web/content/logo-xmas.png",
     "galleryImages": [
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/2128/844/mcpedl-png.png",
       "https://media.forgecdn.net/attachments/2107/775/mcpedl-png.png",
       "https://media.forgecdn.net/attachments/1864/584/mcpedl-jpg.jpg",
       "https://r2.mcpedl.com/users/5064545/c7c42feef46c574da687a6e170f1b649.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-05",
     "fullDescription": "The best Clear Water pack - removes water fog, adds Lighter, Java, A&S water variations, gives Night Vision-like visibility.",
     "detailsFiltered": false,
-    "publishedAt": "2025-06-25 07:54:20Z",
-    "updatedAt": "2026-11-21 18:09:44Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2025-06-25",
+    "updatedAt": "2026-12-05",
+    "detailsFetchedAt": "2026-12-05",
+    "detailsAttemptedAt": "2026-12-05T17:17:31.740Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-05",
+    "imagesAttemptedAt": "2026-12-05T17:17:32.596Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-05"
   },
   {
     "id": "mcpedl-ultra-realistic-shader",
