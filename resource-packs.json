@@ -153889,5 +153889,37 @@
     "imagesAttemptedAt": "2026-12-04T22:45:18.635Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-04",
     "imagesFetchedAt": "2026-12-04"
+  },
+  {
+    "id": "mcpedl-lumberjacks-gamble-achievement-friendly-su-dec339952452",
+    "title": "LumberJack's Gamble [Achievement Friendly] Survival Fun",
+    "author": "",
+    "category": "その他",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/lumberjacks-gamble-achievement-friendly-survival/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-05",
+    "sourceUpdatedAt": "2026-12-05",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/1646/146/img_20260424_111809-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/1646/146/img_20260424_111809-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/2150/451/picsart_26-11-05_09-54-40-624-jpg.jpg",
+      "https://media.forgecdn.net/attachments/2037/251/picsart_26-08-16_11-01-46-240-jpg.jpg",
+      "https://media.forgecdn.net/attachments/2189/677/img-20261112-wa0003-jpg.jpg",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "Lumberjack’s Gamble transforms the most basic Minecraft chore into a high-stakes mini-game. Every time you swing your axe, you aren't just gathering wood—you…",
+    "detailsFiltered": false,
+    "publishedAt": "2026-04-24",
+    "updatedAt": "2026-12-05",
+    "detailsFetchedAt": "2026-12-05",
+    "detailsAttemptedAt": "2026-12-05T07:26:51.746Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-05",
+    "imagesAttemptedAt": "2026-12-05T07:26:52.619Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-05",
+    "imagesFetchedAt": "2026-12-05"
   }
 ]
