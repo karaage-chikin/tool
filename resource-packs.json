@@ -7399,7 +7399,7 @@
   },
   {
     "id": "mcpedl-x-ray-works-in-original-patch-everywhere",
-    "title": "X-Ray Glow | Best X ray Outline",
+    "title": "X-Ray Glow | X ray Outline",
     "author": "",
     "category": "その他",
     "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
@@ -7408,11 +7408,11 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-22",
-    "sourceUpdatedAt": "2026-11-22",
+    "sourceUpdatedAt": "2026-12-05",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2254/432/1001360000-jpg.jpg",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2254/432/1001360000-jpg.jpg",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/2038/514/1001294118-jpg.jpg",
       "https://media.forgecdn.net/attachments/1557/626/1000981274-gif.gif",
       "https://media.forgecdn.net/attachments/1653/342/1001084548-gif.gif",
@@ -7424,12 +7424,16 @@
       "https://r2.mcpedl.com/users/5064545/c7c42feef46c574da687a6e170f1b649.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-05",
     "fullDescription": "🏅 The Best X Ray Pack For MCPE / Bedrock Edition . it outlines & glows all ores & doesn't disable achievements & can be used in Servers.",
     "detailsFiltered": false,
-    "publishedAt": "2025-07-10 12:43:17Z",
-    "updatedAt": "2026-11-22 17:01:52Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2025-07-10",
+    "updatedAt": "2026-12-05",
+    "detailsFetchedAt": "2026-12-05",
+    "detailsAttemptedAt": "2026-12-05T04:59:36.461Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-05",
+    "imagesAttemptedAt": "2026-12-05T04:59:37.222Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-05"
   },
   {
     "id": "mcpedl-newb-x-manyzz-lite",
