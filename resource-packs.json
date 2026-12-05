@@ -7299,22 +7299,26 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-23",
-    "sourceUpdatedAt": "2026-11-22",
+    "sourceUpdatedAt": "2026-12-05",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1947/694/portada-mcpedl-1280-x-720-px-10-gif.gif",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1947/694/portada-mcpedl-1280-x-720-px-10-gif.gif",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/2259/308/christmas_skins_250_loop_perfecto_1080p_60fps_5s.webp",
       "https://media.forgecdn.net/attachments/1985/622/portada-mcpedl-720p-5-gif.gif",
       "https://media.forgecdn.net/attachments/1948/157/portada-mcpedl-1280-x-720-px-26-gif.gif",
-      "https://media.forgecdn.net/attachments/2226/586/portadamcpedl720p19-ezgif-com-optimize-gif.gif",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-05",
     "fullDescription": "Better Hearts lets you change your vanilla health bar to your favorite color! 15 unique variants included. ❤️",
     "detailsFiltered": false,
-    "publishedAt": "2026-05-24 11:31:52Z",
-    "updatedAt": "2026-11-22 21:56:51Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-05-24",
+    "updatedAt": "2026-12-05",
+    "detailsFetchedAt": "2026-12-05",
+    "detailsAttemptedAt": "2026-12-05T20:51:59.675Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-05",
+    "imagesAttemptedAt": "2026-12-05T20:52:00.716Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-05"
   },
   {
     "id": "mcpedl-glowing-ores-texture-pack",
