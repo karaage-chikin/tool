@@ -62934,23 +62934,27 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-10-16",
-    "sourceUpdatedAt": "2026-10-16",
+    "sourceUpdatedAt": "2026-12-05",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2059/786/thumbnailcgs-10d53e0-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2059/786/thumbnailcgs-10d53e0-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1937/93/thumbnailcgs-6569df6-png.png",
       "https://media.forgecdn.net/attachments/1750/187/20260621_142251-png.png",
       "https://media.forgecdn.net/attachments/1890/942/20260824_154208-jpg.jpg",
       "https://r2.mcpedl.com/users/5127173/c1b247dfde953881de72e32dbf37ad55.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-05",
     "fullDescription": "port version of acid shader on MCBE render dragon shader",
     "detailsFiltered": false,
     "publishedAt": "2026-10-15",
-    "updatedAt": "2026-10-16",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-12-05",
+    "detailsFetchedAt": "2026-12-05",
+    "detailsAttemptedAt": "2026-12-05T07:13:04.114Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-05",
+    "imagesAttemptedAt": "2026-12-05T07:13:05.356Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-05"
   },
   {
     "id": "mcpedl-hyperest-graphic-pack-a1d64b001cb5",
@@ -134312,7 +134316,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-15",
-    "sourceUpdatedAt": "2026-12-02",
+    "sourceUpdatedAt": "2026-12-05",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2208/196/14612-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2208/196/14612-png.png",
@@ -134325,13 +134329,13 @@
     "fullDescription": "",
     "detailsFiltered": true,
     "publishedAt": "2026-11-15",
-    "updatedAt": "2026-12-02",
-    "detailsFetchedAt": "2026-12-04",
-    "imagesFetchedAt": "2026-12-04",
-    "detailsAttemptedAt": "2026-12-04T09:22:46.489Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-12-02",
-    "imagesAttemptedAt": "2026-12-04T09:22:47.683Z",
-    "imagesAttemptedSourceUpdatedAt": "2026-12-02"
+    "updatedAt": "2026-12-05",
+    "detailsFetchedAt": "2026-12-05",
+    "imagesFetchedAt": "2026-12-05",
+    "detailsAttemptedAt": "2026-12-05T07:13:04.379Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-05",
+    "imagesAttemptedAt": "2026-12-05T07:13:05.356Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-05"
   },
   {
     "id": "mcpedl-cozy-world-vibrant-visuals-shader-d11a192456b3",
