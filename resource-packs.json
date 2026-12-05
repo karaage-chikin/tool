@@ -58232,7 +58232,7 @@
   },
   {
     "id": "mcpedl-rise-fps-render-distance-editor-fps-boost--13d75b02cc92",
-    "title": "Rise FPS | Render Distance editor | FPS BOOST | FPS Optimizer | Feather Client Requirements | lunar client | Extreme FPS Boost",
+    "title": "Rise FPS | Render Distance editor | FPS optimizer",
     "author": "",
     "category": "軽量化",
     "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
@@ -58241,22 +58241,26 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-10-23",
-    "sourceUpdatedAt": "2026-10-23",
+    "sourceUpdatedAt": "2026-12-05",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2057/904/file_000000004d6481f4ad5e4abdbe1c35d9-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2057/904/file_000000004d6481f4ad5e4abdbe1c35d9-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/2053/166/file_000000007e70821198a71bdfbbf4f07a-png.png",
       "https://media.forgecdn.net/attachments/2138/121/9364-png.png",
-      "https://media.forgecdn.net/attachments/2208/196/14612-png.png",
+      "https://media.forgecdn.net/attachments/2298/103/30803-jpg.jpg",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-05",
     "fullDescription": "",
     "detailsFiltered": true,
     "publishedAt": "2026-10-15",
-    "updatedAt": "2026-10-23",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-12-05",
+    "detailsFetchedAt": "2026-12-05",
+    "detailsAttemptedAt": "2026-12-05T03:47:01.914Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-05",
+    "imagesAttemptedAt": "2026-12-05T03:47:02.559Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-05"
   },
   {
     "id": "mcpedl-revolt-visuals-a9e7b21bbca8",
