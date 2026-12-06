@@ -154708,5 +154708,37 @@
     "imagesAttemptedAt": "2026-12-06T11:01:50.227Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-06",
     "imagesFetchedAt": "2026-12-06"
+  },
+  {
+    "id": "mcpedl-my-visual-novel-npc-dialogue-366d2302f202",
+    "title": "My Visual Novel NPC Dialogue",
+    "author": "",
+    "category": "シェーダー",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/my-visual-novel-npc-dialogue/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-06",
+    "sourceUpdatedAt": "2026-12-06",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2325/931/1000497805-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2325/931/1000497805-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://r2.mcpedl.com/submissions/84102/103/screenshot20221204185822_1-520x245.png",
+      "https://media.forgecdn.net/attachments/1230/279/screenshot_20250624-190826-png.png",
+      "https://r2.mcpedl.com/submissions/109796/100/screenshot20231029155922_1-520x245.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "Simple visual novel style npc dialogue you may or may not need but I do though.",
+    "detailsFiltered": false,
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "detailsFetchedAt": "2026-12-06",
+    "detailsAttemptedAt": "2026-12-06T12:24:23.146Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesAttemptedAt": "2026-12-06T12:24:23.910Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesFetchedAt": "2026-12-06"
   }
 ]
