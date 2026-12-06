@@ -6010,7 +6010,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-27",
-    "sourceUpdatedAt": "2026-12-04",
+    "sourceUpdatedAt": "2026-12-06",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2255/153/mcpedl-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2255/153/mcpedl-png.png",
@@ -6020,16 +6020,16 @@
       "https://media.forgecdn.net/attachments/2285/696/mcpedl-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-12-04",
+    "imagesFetchedAt": "2026-12-06",
     "fullDescription": "See every ore instantly with glowing color-coded borders! Achievement-friendly Bedrock X-Ray with 4 modes (Full X-Ray, Safe Mining, Nether Debris, Glowing Or…",
     "detailsFiltered": false,
     "publishedAt": "2026-11-23",
-    "updatedAt": "2026-12-04",
-    "detailsFetchedAt": "2026-12-04",
-    "detailsAttemptedAt": "2026-12-04T17:52:21.784Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-12-04",
-    "imagesAttemptedAt": "2026-12-04T17:52:22.753Z",
-    "imagesAttemptedSourceUpdatedAt": "2026-12-04"
+    "updatedAt": "2026-12-06",
+    "detailsFetchedAt": "2026-12-06",
+    "detailsAttemptedAt": "2026-12-06T06:12:35.899Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesAttemptedAt": "2026-12-06T06:12:36.674Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-06"
   },
   {
     "id": "mcpedl-newb-complementary",
