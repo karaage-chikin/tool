@@ -71770,23 +71770,27 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-09-19",
-    "sourceUpdatedAt": "2026-09-19",
+    "sourceUpdatedAt": "2026-12-06",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1650/292/mcpedl.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1650/292/mcpedl.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1546/707/mcpedl.png",
+      "https://media.forgecdn.net/attachments/1574/383/mcpedl.png",
       "https://media.forgecdn.net/attachments/1733/96/mcpedl-png.png",
-      "https://media.forgecdn.net/attachments/1761/260/mcpedl-png.png",
       "https://r2.mcpedl.com/users/5278270/5954b3031fcc209f34239e37e88b294d.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-06",
     "fullDescription": "A texture pack that replaces Netherite armor with a dark Warden inspired design.",
     "detailsFiltered": false,
     "publishedAt": "2026-04-26",
-    "updatedAt": "2026-09-19",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-12-06",
+    "detailsFetchedAt": "2026-12-06",
+    "detailsAttemptedAt": "2026-12-06T19:16:39.436Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesAttemptedAt": "2026-12-06T19:16:40.314Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-06"
   },
   {
     "id": "mcpedl-better-nether-fortress-d940635f4677",
