@@ -154890,5 +154890,37 @@
     "imagesAttemptedAt": "2026-12-06T22:22:52.977Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-06",
     "imagesFetchedAt": "2026-12-06"
+  },
+  {
+    "id": "mcpedl-jein-ui-2d775e8570c4",
+    "title": "JEIN_UI",
+    "author": "Just Enough Items (JEI), JEIN_UI started as a project focused",
+    "category": "その他",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/jein-ui/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-06",
+    "sourceUpdatedAt": "2026-12-06",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2348/87/1-sem-tatulo_20261206161107-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2348/87/1-sem-tatulo_20261206161107-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/1308/602/mcpedl.png",
+      "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
+      "https://media.forgecdn.net/attachments/2161/549/screenshot_20261107_102022_minecraft-jpg.jpg",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "improved interface and additional useful features",
+    "detailsFiltered": false,
+    "publishedAt": "2026-06-03",
+    "updatedAt": "2026-12-06",
+    "detailsFetchedAt": "2026-12-06",
+    "detailsAttemptedAt": "2026-12-06T23:43:37.893Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesAttemptedAt": "2026-12-06T23:43:38.671Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesFetchedAt": "2026-12-06"
   }
 ]
