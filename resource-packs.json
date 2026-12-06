@@ -295,19 +295,23 @@
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1346/159/94536-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1346/159/94536-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1330/315/7486-png.png",
-      "https://media.forgecdn.net/attachments/1996/87/572537-clean-png.png",
       "https://media.forgecdn.net/attachments/1821/337/15397-png.png",
+      "https://media.forgecdn.net/attachments/1996/87/572537-clean-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
-    "sourceUpdatedAt": "2026-11-26",
+    "imagesFetchedAt": "2026-12-06",
+    "sourceUpdatedAt": "2026-12-06",
     "fullDescription": "Sypher Visuals is a vibrant Minecraft visuals pack that enhances the default aesthetic with improved colors, balanced contrast, soft dynamic shadows, PBR-bas…",
     "detailsFiltered": false,
-    "publishedAt": "2025-10-02 07:58:40Z",
-    "updatedAt": "2026-11-26 06:06:49Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2025-10-02",
+    "updatedAt": "2026-12-06",
+    "detailsFetchedAt": "2026-12-06",
+    "detailsAttemptedAt": "2026-12-06T02:34:12.293Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesAttemptedAt": "2026-12-06T02:34:13.059Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-06"
   },
   {
     "id": "seed-013",
