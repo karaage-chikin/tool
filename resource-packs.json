@@ -61497,22 +61497,24 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-10-07",
-    "sourceUpdatedAt": "2026-10-07",
+    "sourceUpdatedAt": "2026-12-06",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1546/720/mcpedl.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1546/720/mcpedl.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1546/707/mcpedl.png",
+      "https://media.forgecdn.net/attachments/1574/383/mcpedl.png",
       "https://media.forgecdn.net/attachments/1733/96/mcpedl-png.png",
-      "https://media.forgecdn.net/attachments/1761/260/mcpedl-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-06",
     "publishedAt": "2026-02-22",
-    "updatedAt": "2026-10-07",
-    "detailsFetchedAt": "2026-11-29",
-    "detailsAttemptedAt": "2026-11-29T02:20:22.335Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-10-07"
+    "updatedAt": "2026-12-06",
+    "detailsFetchedAt": "2026-12-06",
+    "detailsAttemptedAt": "2026-12-06T17:08:18.010Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesAttemptedAt": "2026-12-06T17:08:18.867Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-06"
   },
   {
     "id": "mcpedl-copper-hotbar-580d5bab0da6",
