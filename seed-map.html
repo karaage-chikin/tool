@@ -9,7 +9,7 @@
 <aside class="side">
 <section class="panel"><h2>ワールド設定</h2>
 <div class="field"><label for="seed">シード値（数値）</label><input id="seed" inputmode="numeric" value="12345" placeholder="ワールドのシード値"></div>
-<div class="field"><label for="version">Bedrockバージョン</label><select id="version"><option>26.60</option><option>26.50</option><option>26.30</option><option>1.21.120</option><option>1.21.100</option><option>1.21.90</option><option>1.21.80</option><option>1.21.60</option><option>1.21.50</option><option>1.21</option><option>1.20</option><option>1.19</option><option>1.18</option></select></div>
+<p class="small">対象：Bedrock 1.18以降のバイオーム配置。構造物APIはバージョン指定に対応していないため、位置は予測として確認してください。</p>
 <div class="row"><div class="field"><label for="cx">中心 X</label><input id="cx" type="number" value="0"></div><div class="field"><label for="cz">中心 Z</label><input id="cz" type="number" value="0"></div></div>
 <div class="row"><div class="field"><label for="scale">地図の縮尺</label><select id="scale"><option value="4">細かい</option><option value="8">標準</option><option value="16" selected>広域</option></select></div><div class="field"><label for="radius">構造物検索半径</label><select id="radius"><option value="25">25チャンク</option><option value="50">50チャンク</option><option value="100" selected>100チャンク</option><option value="250">250チャンク</option><option value="500">500チャンク</option></select></div></div>
 <button id="generate" class="primary" style="width:100%">このシードで地図を生成</button><div id="status" class="status" role="status">シード値を入力して地図を生成してください。</div></section>
@@ -30,7 +30,8 @@ const API='https://api.mineseedfinder.com',canvas=document.getElementById('map')
 const colors={A:'#2876a8',B:'#91b75a',C:'#d9bd62',D:'#8b927c',E:'#4f9651',F:'#71894b',G:'#6b9270',H:'#4d9bb0',I:'#b7dce8',J:'#83c5d5',K:'#e6e9e2',L:'#b18bb9',M:'#d6c58e',N:'#397a36',O:'#63904a',P:'#28658c',Q:'#a6a69b',R:'#e6d6c2',S:'#6ca15b',T:'#315b42',U:'#8c9d85',V:'#718d78',W:'#72946b',X:'#c3b76b',Y:'#a8a05b',Z:'#b68c50',a:'#a27d49',b:'#3e9eaa',c:'#4eaaa0',d:'#4d829f',e:'#4b8b9d',f:'#3d7891',g:'#416c91',h:'#8daeb9',i:'#b0c95d',j:'#929b85',k:'#8fc26c',l:'#d8e6e2',m:'#6f9a62',n:'#536f43',o:'#c0a34e',p:'#a77d42',q:'#54894a',r:'#967a60',s:'#74a86b',t:'#a3b67b',u:'#879c80',v:'#b3c5bd',w:'#a5a99b',x:'#c5c9c4',y:'#9da99b',z:'#555b54','0':'#526d48','1':'#e0a3b0','2':'#9d9e8e'};
 const names={A:'海洋',B:'平原',C:'砂漠',D:'風の吹きさらしの丘',E:'森林',F:'タイガ',G:'沼地',H:'川',I:'凍った海',J:'凍った川',K:'雪原',L:'キノコ島',M:'海岸',N:'ジャングル',O:'まばらなジャングル',P:'深海',Q:'石だらけの海岸',R:'雪の砂浜',S:'シラカバの森',T:'暗い森',U:'雪のタイガ',V:'マツの原生林',W:'風の吹きさらしの森',X:'サバンナ',Y:'サバンナ台地',Z:'荒野',a:'森林のある荒野',b:'暖かい海',c:'ぬるい海',d:'冷たい海',e:'深いぬるい海',f:'深い暖かい海',g:'深い冷たい海',h:'深い凍った海',i:'ヒマワリ平原',j:'砂利の丘',k:'花の森',l:'氷樹',m:'シラカバの原生林',n:'トウヒの原生林',o:'風の吹きさらしのサバンナ',p:'侵食された荒野',q:'竹林',r:'鍾乳洞',s:'繁茂した洞窟',t:'草地',u:'林地',v:'雪の斜面',w:'尖った山頂',x:'凍った山頂',y:'石だらけの山頂',z:'ディープダーク','0':'マングローブの沼地','1':'サクラの林','2':'ペールガーデン'};
 const structureNames={'desert_temple':'砂漠の寺院','jungle_temple':'ジャングル寺院','witch_hut':'ウィッチの小屋','igloo':'イグルー','village':'村','ocean_ruins':'海底遺跡','shipwreck':'難破船','monument':'海底神殿','mansion':'森の洋館','outpost':'前哨基地','ruined_portal':'荒廃したポータル','ruined_portal_nether':'ネザーの荒廃したポータル','ancient_city':'古代都市','buried_treasure':'埋もれた宝','mineshaft':'廃坑','trail_ruins':'旅路の遺跡','trial_chamber':'試練の間'};
-let biomeRows=[],structures=[],lastCoord={x:0,z:0},mapReady=false,zoomStep=0;
+let biomeRows=[],structures=[],lastCoord={x:0,z:0},mapReady=false;
+const structureIds={desert_temple:'1',jungle_temple:'2',witch_hut:'3',igloo:'4',village:'5',ocean_ruins:'6',shipwreck:'7',monument:'8',mansion:'9',outpost:'10',ruined_portal:'11',ruined_portal_nether:'12',ancient_city:'13',buried_treasure:'14',mineshaft:'15',trail_ruins:'23',trial_chamber:'24'};
 const el=id=>document.getElementById(id),num=id=>Number(el(id).value)||0,selectedTypes=()=>[...document.querySelectorAll('#structureChecks input:checked')].map(x=>x.value).join(',');
 function setStatus(s){el('status').textContent=s}
 function validSeed(){const v=el('seed').value.trim();if(!/^-?\d+$/.test(v)){setStatus('シード値は整数で入力してください。');return null}try{BigInt(v)}catch{return null}return v}
@@ -38,25 +39,26 @@ function render(){
  const n=biomeRows.length;if(!n)return;const w=canvas.width,h=canvas.height,cell=Math.min(w,h)/n;ctx.clearRect(0,0,w,h);ctx.fillStyle='#171923';ctx.fillRect(0,0,w,h);
  for(let z=0;z<n;z++){const row=biomeRows[z]||'';for(let x=0;x<Math.min(n,row.length);x++){ctx.fillStyle=colors[row[x]]||'#555';ctx.fillRect(x*cell,z*cell,Math.ceil(cell),Math.ceil(cell));}}
  const cx=num('cx'),cz=num('cz'),scale=num('scale'),extent=n*scale/2;
- for(const st of structures){const px=((st.x-(cx-extent))/(2*extent))*w,py=((st.z-(cz-extent))/(2*extent))*h;if(px<0||py<0||px>w||py>h)continue;ctx.fillStyle='#181825';ctx.beginPath();ctx.arc(px,py,7,0,Math.PI*2);ctx.fill();ctx.strokeStyle='#fff';ctx.lineWidth=1.5;ctx.stroke();ctx.fillStyle='#ffdf80';ctx.font='bold 12px system-ui';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText('◆',px,py);}
+ const enabled=new Set(selectedTypes().split(','));for(const st of structures){if(!enabled.has(structureIds[st.name]))continue;const px=((st.x-(cx-extent))/(2*extent))*w,py=((st.z-(cz-extent))/(2*extent))*h;if(px<0||py<0||px>w||py>h)continue;ctx.fillStyle='#181825';ctx.beginPath();ctx.arc(px,py,7,0,Math.PI*2);ctx.fill();ctx.strokeStyle='#fff';ctx.lineWidth=1.5;ctx.stroke();ctx.fillStyle='#ffdf80';ctx.font='bold 12px system-ui';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText('◆',px,py);}
  ctx.strokeStyle='#ffffff99';ctx.lineWidth=1;ctx.setLineDash([6,6]);ctx.beginPath();ctx.moveTo(w/2,0);ctx.lineTo(w/2,h);ctx.moveTo(0,h/2);ctx.lineTo(w,h/2);ctx.stroke();ctx.setLineDash([]);
  el('mapTitle').textContent='バイオーム地図｜中心 X '+cx+' / Z '+cz+'｜1マス '+scale+' ブロック';
  const seen=[...new Set(biomeRows.join('').split(''))];el('legend').innerHTML=seen.map(c=>'<span><i class="dot" style="background:'+ (colors[c]||'#555') +'"></i>'+ (names[c]||'未分類')+'</span>').join('');
  mapReady=true;
 }
 async function generate(){
- const seed=validSeed();if(seed===null)return;const cx=num('cx'),cz=num('cz'),scale=num('scale'),size=100,types=selectedTypes(),radius=num('radius');el('generate').disabled=true;setStatus('バイオーム地図を取得しています…');structures=[];
+ const seed=validSeed();if(seed===null)return;const cx=num('cx'),cz=num('cz'),scale=num('scale'),size=100,types='1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,23,24',radius=num('radius');el('generate').disabled=true;setStatus('バイオーム地図を取得しています…');structures=[];
  try{
   const bp=new URLSearchParams({seed,x:cx,z:cz,size,scale,outputformat:'json'});
   const br=await fetch(API+'/GetBiomes?'+bp);if(!br.ok)throw Error('バイオームAPI HTTP '+br.status);const bj=await br.json();if(!Array.isArray(bj)||!bj.length)throw Error('地図データが空です');biomeRows=bj;render();setStatus('構造物の位置を検索しています…');
   if(types){const sp=new URLSearchParams({seed,x:cx,z:cz,radius,max:500,types,mc:'bedrock'});const sr=await fetch(API+'/GetStructures?'+sp);if(!sr.ok)throw Error('構造物API HTTP '+sr.status);const sj=await sr.json();structures=Array.isArray(sj.results)?sj.results:[];render();}else{structures=[];render()}
-  el('results').innerHTML=structures.length?structures.map(s=>'<div class="result"><span>'+ (structureNames[s.name]||s.name)+'</span><strong>X '+s.x+' / Z '+s.z+'</strong></div>').join(''):'この範囲で該当する構造物は見つかりませんでした。';
+  renderResults();
   setStatus('地図を表示しました。構造物 '+structures.length+' 件。');lastCoord={x:cx,z:cz};
  }catch(e){setStatus('取得エラー：'+e.message+'。時間をおいて再試行してください。')}
  finally{el('generate').disabled=false}
 }
 el('generate').addEventListener('click',generate);
-document.querySelectorAll('#structureChecks input').forEach(x=>x.addEventListener('change',()=>{if(mapReady)generate()}));
+document.querySelectorAll('#structureChecks input').forEach(x=>x.addEventListener('change',()=>{if(mapReady){render();renderResults()}}));
+function renderResults(){const enabled=new Set(selectedTypes().split(','));const shown=structures.filter(s=>enabled.has(structureIds[s.name]));el('results').innerHTML=shown.length?shown.map(s=>'<div class="result"><span>'+ (structureNames[s.name]||s.name)+'</span><strong>X '+s.x+' / Z '+s.z+'</strong></div>').join(''):'選択中の構造物はこの範囲で見つかりませんでした。'}
 function move(dx,dz){const step=num('scale')*50;el('cx').value=num('cx')+dx*step;el('cz').value=num('cz')+dz*step;generate()}
 el('moveNorth').onclick=()=>move(0,-1);el('moveSouth').onclick=()=>move(0,1);el('moveWest').onclick=()=>move(-1,0);el('moveEast').onclick=()=>move(1,0);
 el('zoomIn').onclick=()=>{const a=[16,8,4],i=a.indexOf(num('scale'));el('scale').value=a[Math.min(i+1,2)];generate()};
