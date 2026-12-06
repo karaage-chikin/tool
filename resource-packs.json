@@ -92406,22 +92406,26 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-07-27",
-    "sourceUpdatedAt": "2026-07-27",
+    "sourceUpdatedAt": "2026-12-06",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1685/538/file_00000000a194720b98eda840265c2d3b-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1685/538/file_00000000a194720b98eda840265c2d3b-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
-      "https://media.forgecdn.net/attachments/2141/615/file_000000003e4c821087ba55b138d8bb06-jpg.jpg",
-      "https://media.forgecdn.net/attachments/2217/365/file_00000000e1a8821195b86c57666f11d0-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/2161/52/file_00000000df1882118be7193d5532acc1-jpg.jpg",
+      "https://media.forgecdn.net/attachments/2141/615/file_000000003e4c821087ba55b138d8bb06-jpg.jpg",
+      "https://media.forgecdn.net/attachments/2248/247/unlimited_stacks_thumbnail_1920x1080-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-06",
     "fullDescription": "Multiple Crosshair by Baku adds stylish custom crosshairs for Minecraft Bedrock with clean PvP-focused designs, better aiming feel, and smooth gameplay exper…",
     "detailsFiltered": false,
     "publishedAt": "2026-05-17",
-    "updatedAt": "2026-07-27",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-12-06",
+    "detailsFetchedAt": "2026-12-06",
+    "detailsAttemptedAt": "2026-12-06T08:20:37.190Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesAttemptedAt": "2026-12-06T08:20:38.084Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-06"
   },
   {
     "id": "mcpedl-ocean-ui-da20ba28ec38",
