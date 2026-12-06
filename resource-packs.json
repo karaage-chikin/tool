@@ -134651,22 +134651,26 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-08",
-    "sourceUpdatedAt": "2026-11-08",
+    "sourceUpdatedAt": "2026-12-06",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1660/552/fantasy-pack-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1660/552/fantasy-pack-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
-      "https://media.forgecdn.net/attachments/1944/81/horror-stalkers-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/2203/142/guns-100-png.png",
-      "https://media.forgecdn.net/attachments/1988/801/talking-villager-png.png",
+      "https://media.forgecdn.net/attachments/1944/81/horror-stalkers-png.png",
+      "https://media.forgecdn.net/attachments/2216/918/hyubi-shaders-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
     "fullDescription": "",
     "detailsFiltered": true,
     "publishedAt": "2026-05-02",
-    "updatedAt": "2026-11-08",
-    "detailsFetchedAt": "2026-11-28",
-    "imagesFetchedAt": "2026-11-28"
+    "updatedAt": "2026-12-06",
+    "detailsFetchedAt": "2026-12-06",
+    "imagesFetchedAt": "2026-12-06",
+    "detailsAttemptedAt": "2026-12-06T09:16:42.558Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesAttemptedAt": "2026-12-06T09:16:43.568Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-06"
   },
   {
     "id": "mcpedl-long-hand-2ad65799db41",
