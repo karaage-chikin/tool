@@ -154795,5 +154795,38 @@
     "imagesAttemptedAt": "2026-12-06T15:40:08.247Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-06",
     "imagesFetchedAt": "2026-12-06"
+  },
+  {
+    "id": "mcpedl-chinatsu-hotspring-ui-blue-archive-anime-g-f644acebea05",
+    "title": "Chinatsu Hotspring UI | Anime | Animated Menu | Anime Girl | Anime UI | Girl | Menu | Blue Archive",
+    "author": "",
+    "category": "UI・テーマ",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/chinatsu-hotspring-ui-blue-archive-anime-girl-menu/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-06",
+    "sourceUpdatedAt": "2026-12-06",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2346/81/10-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2346/81/10-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/2331/809/1204-gif.gif",
+      "https://media.forgecdn.net/attachments/1308/602/mcpedl.png",
+      "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
+      "https://r2.mcpedl.com/users/3597175/8a12a8b15cc3432d545550c3ba3872c2.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "Transform your Minecraft main menu with Chinatsu Hotspring UI, a Blue Archive-inspired anime interface featuring beautiful hot spring artwork and a custom Mi…",
+    "detailsFiltered": false,
+    "publishedAt": "2026-10-12",
+    "updatedAt": "2026-12-06",
+    "detailsFetchedAt": "2026-12-06",
+    "detailsAttemptedAt": "2026-12-06T16:02:50.425Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesAttemptedAt": "2026-12-06T16:02:51.217Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesFetchedAt": "2026-12-06"
   }
 ]
