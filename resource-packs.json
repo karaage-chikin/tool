@@ -100488,22 +100488,26 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-06-30",
-    "sourceUpdatedAt": "2026-06-30",
+    "sourceUpdatedAt": "2026-12-06",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1764/139/mcpedl-jpeg.jpeg",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1764/139/mcpedl-jpeg.jpeg",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1828/338/mcpedl-jpeg.jpeg",
       "https://media.forgecdn.net/attachments/2084/176/mcpedl-jpeg.jpeg",
-      "https://media.forgecdn.net/attachments/1728/776/mcpedl-jpeg.jpeg",
+      "https://media.forgecdn.net/attachments/1738/37/mcpedl-jpeg.jpeg",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
-    "fullDescription": "4d Kirby Skin Texturepack with Blinking Animation",
+    "imagesFetchedAt": "2026-12-06",
+    "fullDescription": "4d Kirby Skin Texturepack with Blinking Animation + Variants",
     "detailsFiltered": false,
     "publishedAt": "2026-06-30",
-    "updatedAt": "2026-06-30",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-12-06",
+    "detailsFetchedAt": "2026-12-06",
+    "detailsAttemptedAt": "2026-12-06T01:57:33.161Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesAttemptedAt": "2026-12-06T01:57:33.844Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-06"
   },
   {
     "id": "mcpedl-variated-blocks-be-142d7457ae0d",
