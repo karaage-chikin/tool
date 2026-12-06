@@ -10442,11 +10442,11 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-19",
-    "sourceUpdatedAt": "2026-11-19",
+    "sourceUpdatedAt": "2026-12-06",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1266/8/senza-titolo-253_20250724220039-jpg.jpg",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1266/8/senza-titolo-253_20250724220039-jpg.jpg",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1744/655/senza-titolo-152_20260619185656-jpg.jpg",
       "https://media.forgecdn.net/attachments/1273/306/img_20250725_161015-jpg.jpg",
       "https://media.forgecdn.net/attachments/1943/808/bestmemeskins-jpg.jpg",
@@ -10458,12 +10458,16 @@
       "https://r2.mcpedl.com/users/3417976/9a2d91c2af3b4fe453719855c5b5f019.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
-    "fullDescription": "Smoothed gradient transitions across cosmic gas filaments to eliminate sharp clipping under high brightness settings. Refined cubemap face seam alignment to ensure a perfectly seamless 360-degree panoramic skybox. Reduced VRAM overhead by fine-tuning texture channel packing across all cubemap faces.",
+    "imagesFetchedAt": "2026-12-06",
+    "fullDescription": "This texture pack changes the sky in Bedrock Edition to show outer space, with beautiful stars and colorful nebulas. Now every time you look up, you’ll see a…",
     "detailsFiltered": false,
-    "publishedAt": "2025-07-25 12:12:03Z",
-    "updatedAt": "2026-11-19 18:47:56Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2025-07-25",
+    "updatedAt": "2026-12-06",
+    "detailsFetchedAt": "2026-12-06",
+    "detailsAttemptedAt": "2026-12-06T15:20:32.059Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesAttemptedAt": "2026-12-06T15:20:32.835Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-06"
   },
   {
     "id": "mcpedl-shader-vibrant-howardaddon",
