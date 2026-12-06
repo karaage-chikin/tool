@@ -1,12 +1,12 @@
 {
   "worker": "説明・メタデータ",
-  "targets": 0,
-  "scanned": 0,
-  "updated": 0,
+  "targets": 4,
+  "scanned": 4,
+  "updated": 4,
   "failed": 0,
   "errors": 0,
-  "durationMs": 188,
+  "durationMs": 1148,
   "concurrency": 12,
   "filteredRestricted": 0,
-  "total": 5206
+  "total": 5207
 }
