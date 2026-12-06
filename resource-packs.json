@@ -154432,5 +154432,37 @@
     "imagesAttemptedAt": "2026-12-06T08:13:28.397Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-06",
     "imagesFetchedAt": "2026-12-06"
+  },
+  {
+    "id": "mcpedl-redbricksbe-d5f9a5552a6d",
+    "title": "RedbricksBE",
+    "author": "",
+    "category": "その他",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/redbricksbe/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-06",
+    "sourceUpdatedAt": "2026-12-06",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2338/388/18776610-differences-window_l-webp.webp",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2338/388/18776610-differences-window_l-webp.webp",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://r2.mcpedl.com/submissions/121969/100/picsart241011231327488_1-520x245.png",
+      "https://media.forgecdn.net/attachments/1630/713/picsart_26-04-11_00-24-49-104-jpg.jpg",
+      "https://media.forgecdn.net/attachments/1466/259/picsart_26-01-14_08-17-59-689-png.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "This is a port texture pack that improves Minecraft bricks! Original Creator: Hisho",
+    "detailsFiltered": false,
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "detailsFetchedAt": "2026-12-06",
+    "detailsAttemptedAt": "2026-12-06T08:15:32.732Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesAttemptedAt": "2026-12-06T08:15:33.744Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesFetchedAt": "2026-12-06"
   }
 ]
