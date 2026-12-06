@@ -61464,23 +61464,27 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-10-07",
-    "sourceUpdatedAt": "2026-10-07",
+    "sourceUpdatedAt": "2026-12-06",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1550/320/mcpedl.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1550/320/mcpedl.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1546/707/mcpedl.png",
+      "https://media.forgecdn.net/attachments/1574/383/mcpedl.png",
       "https://media.forgecdn.net/attachments/1733/96/mcpedl-png.png",
-      "https://media.forgecdn.net/attachments/1761/260/mcpedl-png.png",
       "https://r2.mcpedl.com/users/5784944/8a4fa010acbedb99875bc43121dd59e0.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-06",
     "fullDescription": "Turns the sund and moon into a cool retrowave version",
     "detailsFiltered": false,
     "publishedAt": "2026-02-24",
-    "updatedAt": "2026-10-07",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-12-06",
+    "detailsFetchedAt": "2026-12-06",
+    "detailsAttemptedAt": "2026-12-06T16:45:19.299Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesAttemptedAt": "2026-12-06T16:45:20.231Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-06"
   },
   {
     "id": "mcpedl-cute-turtle-helmet-bedrock-port-a8792ea27e3b",
