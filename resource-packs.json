@@ -154228,5 +154228,37 @@
     "imagesAttemptedAt": "2026-12-06T07:56:57.909Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-06",
     "imagesFetchedAt": "2026-12-06"
+  },
+  {
+    "id": "mcpedl-aurethys3dtoolsachippz-5671f2e6f09a",
+    "title": "Aurethys3DToolsAchippz",
+    "author": "Achippz.",
+    "category": "その他",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/aurethys3dtoolsachippz/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-06",
+    "sourceUpdatedAt": "2026-12-06",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2330/42/1000279131-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2330/42/1000279131-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/2285/986/1000273566-png.png",
+      "https://media.forgecdn.net/attachments/2203/519/1000251352-png.png",
+      "https://media.forgecdn.net/attachments/2252/872/1000259704-jpg.jpg",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "A premium collection of animated 3D tools featuring custom Glow, Outline, Enchant Runes, Particles, and Afterswing effects. Fully customizable with multiple…",
+    "detailsFiltered": false,
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "detailsFetchedAt": "2026-12-06",
+    "detailsAttemptedAt": "2026-12-06T08:00:41.531Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesAttemptedAt": "2026-12-06T08:00:42.379Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesFetchedAt": "2026-12-06"
   }
 ]
