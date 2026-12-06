@@ -150802,7 +150802,7 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-29",
-    "sourceUpdatedAt": "2026-12-02",
+    "sourceUpdatedAt": "2026-12-06",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2298/103/30803-jpg.jpg",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2298/103/30803-jpg.jpg",
@@ -150815,13 +150815,13 @@
     "fullDescription": "",
     "detailsFiltered": true,
     "publishedAt": "2026-11-29",
-    "updatedAt": "2026-12-02",
-    "detailsFetchedAt": "2026-12-02",
-    "detailsAttemptedAt": "2026-12-02T15:51:14.889Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-12-02",
-    "imagesAttemptedAt": "2026-12-02T15:51:15.922Z",
-    "imagesAttemptedSourceUpdatedAt": "2026-12-02",
-    "imagesFetchedAt": "2026-12-02"
+    "updatedAt": "2026-12-06",
+    "detailsFetchedAt": "2026-12-06",
+    "detailsAttemptedAt": "2026-12-06T03:38:54.611Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesAttemptedAt": "2026-12-06T03:38:55.475Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesFetchedAt": "2026-12-06"
   },
   {
     "id": "mcpedl-animated-solar-system-ui-3fc0ebcce2d0",
