@@ -56575,11 +56575,11 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-05",
-    "sourceUpdatedAt": "2026-11-05",
-    "thumbnailUrl": "https://media.forgecdn.net/attachments/1441/130/gemini_generated_image_i3guhui3guhui3gu-jpg.jpg",
+    "sourceUpdatedAt": "2026-12-06",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2345/314/realistic-rain-v4-0-thumbnail-callouts-jpg.jpg",
     "galleryImages": [
-      "https://media.forgecdn.net/attachments/1441/130/gemini_generated_image_i3guhui3guhui3gu-jpg.jpg",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://media.forgecdn.net/attachments/2345/314/realistic-rain-v4-0-thumbnail-callouts-jpg.jpg",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1356/477/fast-craft-3-0-thumbnail-mcpedl-jpg.jpg",
       "https://media.forgecdn.net/attachments/1443/666/gemini_generated_image_auvbz8auvbz8auvb-jpg.jpg",
       "https://media.forgecdn.net/attachments/1250/876/lunac-shaders-2-0-mcpedl-thumbnail-jpg.jpg",
@@ -56590,12 +56590,16 @@
       "https://r2.mcpedl.com/users/525986/0812ca2e620cb0933a5e97a53d1c59ec.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-06",
     "fullDescription": "Enhanced rain graphics, particles, wet footsteps, environment with better sounds! This pack improves rain visuals while optimizing performance for a smoother…",
     "detailsFiltered": false,
     "publishedAt": "2024-05-15",
-    "updatedAt": "2026-11-05",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-12-06",
+    "detailsFetchedAt": "2026-12-06",
+    "detailsAttemptedAt": "2026-12-06T13:50:26.703Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesAttemptedAt": "2026-12-06T13:50:27.585Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-06"
   },
   {
     "id": "mcpedl-cromos-realistic-caribbean-water-sun-rays--639c1918dc10",
