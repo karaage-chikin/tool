@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#181825">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; frame-src https://mcseedmap.dev; object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<title>統合版 Seed Map | Minecraft制作ツール</title>
+<style>
+:root{color-scheme:dark;--bg:#181825;--panel:#1e1e2e;--card:#313244;--border:#45475a;--text:#cdd6f4;--muted:#a6adc8;--accent:#89b4fa}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--bg);color:var(--text);font:14px/1.55 system-ui,"Yu Gothic",sans-serif}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 16px;background:var(--panel);border-bottom:1px solid var(--border)}
+h1{font-size:1.12rem;margin:0}p{margin:3px 0;color:var(--muted);font-size:.82rem}
+.actions{display:flex;gap:8px;flex-wrap:wrap}a{color:var(--accent)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:8px 12px;border-radius:9px;border:1px solid var(--border);background:var(--card);color:var(--text);text-decoration:none;font-weight:700}.btn.primary{background:var(--accent);color:#181825;border-color:var(--accent)}
+.notice{padding:10px 16px;background:#252538;border-bottom:1px solid var(--border);font-size:.82rem;color:var(--muted)}.notice strong{color:var(--text)}
+main{height:calc(100dvh - 119px);min-height:480px;padding:10px}
+.frame-wrap{height:100%;overflow:hidden;border:1px solid var(--border);border-radius:12px;background:#101018}
+iframe{display:block;width:100%;height:100%;border:0;background:#101018}
+footer{padding:0 16px 12px;color:var(--muted);font-size:.75rem}
+@media(max-width:650px){header{align-items:flex-start}main{height:calc(100dvh - 168px);min-height:420px;padding:7px}.actions{width:100%}.btn{flex:1}}
+</style>
+</head>
+<body>
+<header>
+ <div><h1>🌍 統合版 Seed Map</h1><p>Bedrock専用・バイオーム地図／構造物マップ</p></div>
+ <nav class="actions" aria-label="ページ操作"><a class="btn" href="index.html">← ホーム</a><a class="btn primary" href="https://mcseedmap.dev/" target="_blank" rel="noopener noreferrer">別タブで開く ↗</a></nav>
+</header>
+<div class="notice"><strong>最初に「Bedrock Edition」を選択してください。</strong> その後、ワールドのシード値と生成バージョンを設定します。バイオーム・構造物の表示切替、座標確認、拡大縮小に対応しています。<br>この地図エンジンは外部サービスを表示しています。シード値は同サービスの説明ではブラウザ内で処理され、外部サーバーへ送信されません。</div>
+<main><div class="frame-wrap"><iframe title="Minecraft Bedrock Seed Map" src="https://mcseedmap.dev/" referrerpolicy="no-referrer" allow="clipboard-read; clipboard-write; fullscreen" allowfullscreen loading="eager"></iframe></div></main>
+<footer>外部エンジン：mcseedmap.dev（非公式サービス）。表示できない場合は「別タブで開く」を使用してください。MinecraftはMojang/Microsoftの公式サービスではありません。</footer>
+</body>
+</html>
