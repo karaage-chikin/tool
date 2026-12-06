@@ -154571,5 +154571,37 @@
     "imagesAttemptedAt": "2026-12-06T08:45:04.700Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-06",
     "imagesFetchedAt": "2026-12-06"
+  },
+  {
+    "id": "mcpedl-nakano-miku-ui-minecraft-06ae74163358",
+    "title": "Nakano Miku UI Minecraft",
+    "author": "",
+    "category": "UI・テーマ",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/nakano-miku-ui-minecraft/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-06",
+    "sourceUpdatedAt": "2026-12-06",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2341/282/1796507388109_852736979919344812_23439041404210334.jpg",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2341/282/1796507388109_852736979919344812_23439041404210334.jpg",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/2267/390/1795517021488_852736979919344812_23439041404210334.jpg",
+      "https://media.forgecdn.net/attachments/2303/837/b7f9d7da7153f10da842-jpg.jpg",
+      "https://media.forgecdn.net/attachments/2203/877/1794663922926_852736979919344812_23439041404210334.jpg",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "Nakano Miku UI for Minecraft Bedrock: animated start screen (breathing & blinking), CSI16STUDIO-style buttons, 360° anime panorama background and custom load…",
+    "detailsFiltered": false,
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "detailsFetchedAt": "2026-12-06",
+    "detailsAttemptedAt": "2026-12-06T09:27:21.745Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesAttemptedAt": "2026-12-06T09:27:22.497Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesFetchedAt": "2026-12-06"
   }
 ]
