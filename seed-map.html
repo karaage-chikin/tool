@@ -1,33 +1,68 @@
 <!doctype html>
-<html lang="ja">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#181825">
-<meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; frame-src https://mcseedmap.dev; object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#181825"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.mineseedfinder.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; script-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'self'">
 <title>統合版 Seed Map | Minecraft制作ツール</title>
 <style>
-:root{color-scheme:dark;--bg:#181825;--panel:#1e1e2e;--card:#313244;--border:#45475a;--text:#cdd6f4;--muted:#a6adc8;--accent:#89b4fa}
-*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--bg);color:var(--text);font:14px/1.55 system-ui,"Yu Gothic",sans-serif}
-header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 16px;background:var(--panel);border-bottom:1px solid var(--border)}
-h1{font-size:1.12rem;margin:0}p{margin:3px 0;color:var(--muted);font-size:.82rem}
-.actions{display:flex;gap:8px;flex-wrap:wrap}a{color:var(--accent)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:8px 12px;border-radius:9px;border:1px solid var(--border);background:var(--card);color:var(--text);text-decoration:none;font-weight:700}.btn.primary{background:var(--accent);color:#181825;border-color:var(--accent)}
-.notice{padding:10px 16px;background:#252538;border-bottom:1px solid var(--border);font-size:.82rem;color:var(--muted)}.notice strong{color:var(--text)}
-main{height:calc(100dvh - 119px);min-height:480px;padding:10px}
-.frame-wrap{height:100%;overflow:hidden;border:1px solid var(--border);border-radius:12px;background:#101018}
-iframe{display:block;width:100%;height:100%;border:0;background:#101018}
-footer{padding:0 16px 12px;color:var(--muted);font-size:.75rem}
-@media(max-width:650px){header{align-items:flex-start}main{height:calc(100dvh - 168px);min-height:420px;padding:7px}.actions{width:100%}.btn{flex:1}}
-</style>
-</head>
-<body>
-<header>
- <div><h1>🌍 統合版 Seed Map</h1><p>Bedrock専用・バイオーム地図／構造物マップ</p></div>
- <nav class="actions" aria-label="ページ操作"><a class="btn" href="index.html">← ホーム</a><a class="btn primary" href="https://mcseedmap.dev/" target="_blank" rel="noopener noreferrer">別タブで開く ↗</a></nav>
-</header>
-<div class="notice"><strong>最初に「Bedrock Edition」を選択してください。</strong> その後、ワールドのシード値と生成バージョンを設定します。バイオーム・構造物の表示切替、座標確認、拡大縮小に対応しています。<br>この地図エンジンは外部サービスを表示しています。シード値は同サービスの説明ではブラウザ内で処理され、外部サーバーへ送信されません。</div>
-<main><div class="frame-wrap"><iframe title="Minecraft Bedrock Seed Map" src="https://mcseedmap.dev/" referrerpolicy="no-referrer" allow="clipboard-read; clipboard-write; fullscreen" allowfullscreen loading="eager"></iframe></div></main>
-<footer>外部エンジン：mcseedmap.dev（非公式サービス）。表示できない場合は「別タブで開く」を使用してください。MinecraftはMojang/Microsoftの公式サービスではありません。</footer>
-</body>
-</html>
+:root{color-scheme:dark;--bg:#181825;--panel:#1e1e2e;--card:#313244;--border:#45475a;--text:#cdd6f4;--muted:#a6adc8;--accent:#89b4fa}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 system-ui,"Yu Gothic",sans-serif}header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:13px 18px;background:var(--panel);border-bottom:1px solid var(--border)}h1{font-size:1.2rem;margin:0}p{margin:3px 0;color:var(--muted)}a{color:var(--accent)}button,input,select{font:inherit;color:inherit;background:#181825;border:1px solid var(--border);border-radius:8px;padding:9px}button{cursor:pointer;background:var(--card);font-weight:700}button.primary{background:var(--accent);color:#181825;border-color:var(--accent)}button:disabled{opacity:.5;cursor:wait}.layout{display:grid;grid-template-columns:300px minmax(0,1fr);gap:12px;padding:12px;max-width:1600px;margin:auto}.side{display:flex;flex-direction:column;gap:10px}.panel{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:13px}.panel h2{font-size:1rem;margin:0 0 10px}.field{display:grid;gap:4px;margin:8px 0}.field label{font-size:.82rem;color:var(--muted)}.row{display:flex;gap:7px}.row>*{min-width:0;flex:1}.checks{display:grid;grid-template-columns:1fr 1fr;gap:7px}.checks label{display:flex;align-items:center;gap:6px;font-size:.82rem}.checks input{accent-color:var(--accent)}.map-panel{min-width:0;display:flex;flex-direction:column;gap:9px}.map-toolbar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.map-stage{position:relative;min-height:420px;height:min(72vh,850px);background:#11111b;border:1px solid var(--border);border-radius:12px;overflow:hidden;display:grid;place-items:center}.map-stage canvas{width:100%;height:100%;image-rendering:pixelated;touch-action:pan-y}.status{font-size:.82rem;color:var(--muted);min-height:1.3em}.legend{display:flex;flex-wrap:wrap;gap:8px;font-size:.75rem;color:var(--muted)}.dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px}.results{max-height:240px;overflow:auto;font-size:.82rem}.result{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid var(--border)}.small{font-size:.74rem;color:var(--muted)}@media(max-width:850px){.layout{grid-template-columns:1fr}.side{display:grid;grid-template-columns:1fr 1fr}.map-stage{height:58vh;min-height:330px}}@media(max-width:560px){.side{display:flex}.layout{padding:7px}.map-stage{height:52vh;min-height:300px}header{padding:11px}.checks{grid-template-columns:1fr 1fr}}
+</style></head><body>
+<header><div><h1>🌍 統合版 Seed Map</h1><p>バイオーム地図・構造物検索｜独自UI</p></div><a href="index.html">← ホームへ戻る</a></header>
+<div class="layout">
+<aside class="side">
+<section class="panel"><h2>ワールド設定</h2>
+<div class="field"><label for="seed">シード値（数値）</label><input id="seed" inputmode="numeric" value="12345" placeholder="ワールドのシード値"></div>
+<div class="field"><label for="version">Bedrockバージョン</label><select id="version"><option>26.60</option><option>26.50</option><option>26.30</option><option>1.21.120</option><option>1.21.100</option><option>1.21.90</option><option>1.21.80</option><option>1.21.60</option><option>1.21.50</option><option>1.21</option><option>1.20</option><option>1.19</option><option>1.18</option></select></div>
+<div class="row"><div class="field"><label for="cx">中心 X</label><input id="cx" type="number" value="0"></div><div class="field"><label for="cz">中心 Z</label><input id="cz" type="number" value="0"></div></div>
+<div class="row"><div class="field"><label for="scale">地図の縮尺</label><select id="scale"><option value="4">細かい</option><option value="8">標準</option><option value="16" selected>広域</option></select></div><div class="field"><label for="radius">構造物検索半径</label><select id="radius"><option value="25">25チャンク</option><option value="50">50チャンク</option><option value="100" selected>100チャンク</option><option value="250">250チャンク</option><option value="500">500チャンク</option></select></div></div>
+<button id="generate" class="primary" style="width:100%">このシードで地図を生成</button><div id="status" class="status" role="status">シード値を入力して地図を生成してください。</div></section>
+<section class="panel"><h2>構造物マーカー</h2><div class="checks" id="structureChecks">
+<label><input type="checkbox" value="5" checked>村</label><label><input type="checkbox" value="1" checked>砂漠の寺院</label><label><input type="checkbox" value="2" checked>ジャングル寺院</label><label><input type="checkbox" value="3" checked>ウィッチの小屋</label><label><input type="checkbox" value="4" checked>イグルー</label><label><input type="checkbox" value="6" checked>海底遺跡</label><label><input type="checkbox" value="7" checked>難破船</label><label><input type="checkbox" value="8" checked>海底神殿</label><label><input type="checkbox" value="9" checked>森の洋館</label><label><input type="checkbox" value="10" checked>前哨基地</label><label><input type="checkbox" value="11" checked>荒廃したポータル</label><label><input type="checkbox" value="13" checked>古代都市</label><label><input type="checkbox" value="14" checked>埋もれた宝</label><label><input type="checkbox" value="15" checked>廃坑</label><label><input type="checkbox" value="23" checked>旅路の遺跡</label><label><input type="checkbox" value="24" checked>試練の間</label>
+</div><p class="small">チェックを外すとマーカーを非表示にします。構造物位置は予測値です。</p></section>
+<section class="panel"><h2>地図操作</h2><div class="row"><button id="zoomOut">− 縮小</button><button id="zoomIn">＋ 拡大</button></div><div class="row" style="margin-top:7px"><button id="moveNorth">↑ 北</button><button id="moveSouth">↓ 南</button></div><div class="row" style="margin-top:7px"><button id="moveWest">← 西</button><button id="moveEast">→ 東</button></div><p class="small">方角ボタンで中心座標を移動。地図をタップすると座標を確認できます。</p></section>
+</aside>
+<main class="map-panel"><div class="map-toolbar"><strong id="mapTitle">バイオーム地図</strong><div class="row" style="max-width:250px"><button id="download">PNG保存</button><button id="copyCoords">座標コピー</button></div></div>
+<div class="map-stage"><canvas id="map" width="800" height="800" aria-label="バイオーム地図"></canvas></div>
+<div class="legend" id="legend"><span>地図を生成するとバイオーム凡例が表示されます。</span></div>
+<section class="panel"><h2>構造物一覧</h2><div id="results" class="results">まだ検索していません。</div></section>
+<p class="small">Biome/Structure data: <a href="https://www.mineseedfinder.com/" target="_blank" rel="noopener">Powered by MineSeedFinder</a>。Bedrockの構造物配置とバイオーム参照APIを利用しています。Minecraft公式サービスではありません。構造物は生成候補の予測であり、地形条件により実際には生成されない場合があります。</p>
+</main></div>
+<script>
+(()=>{'use strict';
+const API='https://api.mineseedfinder.com',canvas=document.getElementById('map'),ctx=canvas.getContext('2d');
+const colors={A:'#2876a8',B:'#91b75a',C:'#d9bd62',D:'#8b927c',E:'#4f9651',F:'#71894b',G:'#6b9270',H:'#4d9bb0',I:'#b7dce8',J:'#83c5d5',K:'#e6e9e2',L:'#b18bb9',M:'#d6c58e',N:'#397a36',O:'#63904a',P:'#28658c',Q:'#a6a69b',R:'#e6d6c2',S:'#6ca15b',T:'#315b42',U:'#8c9d85',V:'#718d78',W:'#72946b',X:'#c3b76b',Y:'#a8a05b',Z:'#b68c50',a:'#a27d49',b:'#3e9eaa',c:'#4eaaa0',d:'#4d829f',e:'#4b8b9d',f:'#3d7891',g:'#416c91',h:'#8daeb9',i:'#b0c95d',j:'#929b85',k:'#8fc26c',l:'#d8e6e2',m:'#6f9a62',n:'#536f43',o:'#c0a34e',p:'#a77d42',q:'#54894a',r:'#967a60',s:'#74a86b',t:'#a3b67b',u:'#879c80',v:'#b3c5bd',w:'#a5a99b',x:'#c5c9c4',y:'#9da99b',z:'#555b54','0':'#526d48','1':'#e0a3b0','2':'#9d9e8e'};
+const names={A:'海洋',B:'平原',C:'砂漠',D:'風の吹きさらしの丘',E:'森林',F:'タイガ',G:'沼地',H:'川',I:'凍った海',J:'凍った川',K:'雪原',L:'キノコ島',M:'海岸',N:'ジャングル',O:'まばらなジャングル',P:'深海',Q:'石だらけの海岸',R:'雪の砂浜',S:'シラカバの森',T:'暗い森',U:'雪のタイガ',V:'マツの原生林',W:'風の吹きさらしの森',X:'サバンナ',Y:'サバンナ台地',Z:'荒野',a:'森林のある荒野',b:'暖かい海',c:'ぬるい海',d:'冷たい海',e:'深いぬるい海',f:'深い暖かい海',g:'深い冷たい海',h:'深い凍った海',i:'ヒマワリ平原',j:'砂利の丘',k:'花の森',l:'氷樹',m:'シラカバの原生林',n:'トウヒの原生林',o:'風の吹きさらしのサバンナ',p:'侵食された荒野',q:'竹林',r:'鍾乳洞',s:'繁茂した洞窟',t:'草地',u:'林地',v:'雪の斜面',w:'尖った山頂',x:'凍った山頂',y:'石だらけの山頂',z:'ディープダーク','0':'マングローブの沼地','1':'サクラの林','2':'ペールガーデン'};
+const structureNames={'desert_temple':'砂漠の寺院','jungle_temple':'ジャングル寺院','witch_hut':'ウィッチの小屋','igloo':'イグルー','village':'村','ocean_ruins':'海底遺跡','shipwreck':'難破船','monument':'海底神殿','mansion':'森の洋館','outpost':'前哨基地','ruined_portal':'荒廃したポータル','ruined_portal_nether':'ネザーの荒廃したポータル','ancient_city':'古代都市','buried_treasure':'埋もれた宝','mineshaft':'廃坑','trail_ruins':'旅路の遺跡','trial_chamber':'試練の間'};
+let biomeRows=[],structures=[],lastCoord={x:0,z:0},mapReady=false,zoomStep=0;
+const el=id=>document.getElementById(id),num=id=>Number(el(id).value)||0,selectedTypes=()=>[...document.querySelectorAll('#structureChecks input:checked')].map(x=>x.value).join(',');
+function setStatus(s){el('status').textContent=s}
+function validSeed(){const v=el('seed').value.trim();if(!/^-?\d+$/.test(v)){setStatus('シード値は整数で入力してください。');return null}try{BigInt(v)}catch{return null}return v}
+function render(){
+ const n=biomeRows.length;if(!n)return;const w=canvas.width,h=canvas.height,cell=Math.min(w,h)/n;ctx.clearRect(0,0,w,h);ctx.fillStyle='#171923';ctx.fillRect(0,0,w,h);
+ for(let z=0;z<n;z++){const row=biomeRows[z]||'';for(let x=0;x<Math.min(n,row.length);x++){ctx.fillStyle=colors[row[x]]||'#555';ctx.fillRect(x*cell,z*cell,Math.ceil(cell),Math.ceil(cell));}}
+ const cx=num('cx'),cz=num('cz'),scale=num('scale'),extent=n*scale/2;
+ for(const st of structures){const px=((st.x-(cx-extent))/(2*extent))*w,py=((st.z-(cz-extent))/(2*extent))*h;if(px<0||py<0||px>w||py>h)continue;ctx.fillStyle='#181825';ctx.beginPath();ctx.arc(px,py,7,0,Math.PI*2);ctx.fill();ctx.strokeStyle='#fff';ctx.lineWidth=1.5;ctx.stroke();ctx.fillStyle='#ffdf80';ctx.font='bold 12px system-ui';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText('◆',px,py);}
+ ctx.strokeStyle='#ffffff99';ctx.lineWidth=1;ctx.setLineDash([6,6]);ctx.beginPath();ctx.moveTo(w/2,0);ctx.lineTo(w/2,h);ctx.moveTo(0,h/2);ctx.lineTo(w,h/2);ctx.stroke();ctx.setLineDash([]);
+ el('mapTitle').textContent='バイオーム地図｜中心 X '+cx+' / Z '+cz+'｜1マス '+scale+' ブロック';
+ const seen=[...new Set(biomeRows.join('').split(''))];el('legend').innerHTML=seen.map(c=>'<span><i class="dot" style="background:'+ (colors[c]||'#555') +'"></i>'+ (names[c]||'未分類')+'</span>').join('');
+ mapReady=true;
+}
+async function generate(){
+ const seed=validSeed();if(seed===null)return;const cx=num('cx'),cz=num('cz'),scale=num('scale'),size=100,types=selectedTypes(),radius=num('radius');el('generate').disabled=true;setStatus('バイオーム地図を取得しています…');structures=[];
+ try{
+  const bp=new URLSearchParams({seed,x:cx,z:cz,size,scale,outputformat:'json'});
+  const br=await fetch(API+'/GetBiomes?'+bp);if(!br.ok)throw Error('バイオームAPI HTTP '+br.status);const bj=await br.json();if(!Array.isArray(bj)||!bj.length)throw Error('地図データが空です');biomeRows=bj;render();setStatus('構造物の位置を検索しています…');
+  if(types){const sp=new URLSearchParams({seed,x:cx,z:cz,radius,max:500,types,mc:'bedrock'});const sr=await fetch(API+'/GetStructures?'+sp);if(!sr.ok)throw Error('構造物API HTTP '+sr.status);const sj=await sr.json();structures=Array.isArray(sj.results)?sj.results:[];render();}else{structures=[];render()}
+  el('results').innerHTML=structures.length?structures.map(s=>'<div class="result"><span>'+ (structureNames[s.name]||s.name)+'</span><strong>X '+s.x+' / Z '+s.z+'</strong></div>').join(''):'この範囲で該当する構造物は見つかりませんでした。';
+  setStatus('地図を表示しました。構造物 '+structures.length+' 件。');lastCoord={x:cx,z:cz};
+ }catch(e){setStatus('取得エラー：'+e.message+'。時間をおいて再試行してください。')}
+ finally{el('generate').disabled=false}
+}
+el('generate').addEventListener('click',generate);
+document.querySelectorAll('#structureChecks input').forEach(x=>x.addEventListener('change',()=>{if(mapReady)generate()}));
+function move(dx,dz){const step=num('scale')*50;el('cx').value=num('cx')+dx*step;el('cz').value=num('cz')+dz*step;generate()}
+el('moveNorth').onclick=()=>move(0,-1);el('moveSouth').onclick=()=>move(0,1);el('moveWest').onclick=()=>move(-1,0);el('moveEast').onclick=()=>move(1,0);
+el('zoomIn').onclick=()=>{const a=[16,8,4],i=a.indexOf(num('scale'));el('scale').value=a[Math.min(i+1,2)];generate()};
+el('zoomOut').onclick=()=>{const a=[16,8,4],i=a.indexOf(num('scale'));el('scale').value=a[Math.max(i-1,0)];generate()};
+canvas.addEventListener('click',e=>{if(!mapReady)return;const r=canvas.getBoundingClientRect(),px=(e.clientX-r.left)/r.width,pz=(e.clientY-r.top)/r.height,extent=100*num('scale')/2;lastCoord={x:Math.round(num('cx')-extent+px*extent*2),z:Math.round(num('cz')-extent+pz*extent*2)};setStatus('選択座標：X '+lastCoord.x+' / Z '+lastCoord.z)});
+el('copyCoords').onclick=async()=>{try{await navigator.clipboard.writeText('X: '+lastCoord.x+', Z: '+lastCoord.z);setStatus('座標をコピーしました。')}catch{setStatus('座標：X '+lastCoord.x+' / Z '+lastCoord.z)}};
+el('download').onclick=()=>{const a=document.createElement('a');a.download='seed-map-'+el('seed').value+'.png';a.href=canvas.toDataURL('image/png');a.click()};
+})();
+</script></body></html>
