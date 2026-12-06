@@ -68016,22 +68016,26 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-09-26",
-    "sourceUpdatedAt": "2026-09-26",
+    "sourceUpdatedAt": "2026-12-06",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1930/962/picsart_26-08-19_05-26-21-179-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1930/962/picsart_26-08-19_05-26-21-179-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1903/948/picsart_26-08-16_17-40-46-309-png.png",
       "https://media.forgecdn.net/attachments/1898/578/picsart_26-08-14_14-39-23-821-png.png",
       "https://media.forgecdn.net/attachments/2098/234/picsart_26-10-24_13-37-15-370-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-06",
     "fullDescription": "Bright Visuals is a full PBR resource pack for Minecraft Bedrock covering all 87 vanilla biomes, featuring bold vibrant lighting, custom sky atmospherics, re…",
     "detailsFiltered": false,
     "publishedAt": "2026-09-08",
-    "updatedAt": "2026-09-26",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-12-06",
+    "detailsFetchedAt": "2026-12-06",
+    "detailsAttemptedAt": "2026-12-06T14:32:46.416Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesAttemptedAt": "2026-12-06T14:32:47.313Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-06"
   },
   {
     "id": "mcpedl-no-fog-fps-booster-223051b84fed",
