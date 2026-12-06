@@ -154097,5 +154097,37 @@
     "imagesAttemptedAt": "2026-12-05T14:03:27.134Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-05",
     "imagesFetchedAt": "2026-12-05"
+  },
+  {
+    "id": "mcpedl-diamond-chicken-35abfe5aacf7",
+    "title": "Diamond Chicken",
+    "author": "",
+    "category": "その他",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/diamond-chicken/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-06",
+    "sourceUpdatedAt": "2026-12-06",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/1832/517/file_00000000c48881fdaff7b1fb112f3639-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/1832/517/file_00000000c48881fdaff7b1fb112f3639-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/1837/191/picsart_26-08-02_13-20-59-335-jpg.jpg",
+      "https://media.forgecdn.net/attachments/1649/992/129213-png.png",
+      "https://media.forgecdn.net/attachments/1781/930/picsart_26-07-09_15-13-47-662-jpg.jpg",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "Diamond Chicken replaces normal chicken eggs with Diamonds, making it a fun and easy way to get rich in both Survival and Creative mode.",
+    "detailsFiltered": false,
+    "publishedAt": "2026-07-31",
+    "updatedAt": "2026-12-06",
+    "detailsFetchedAt": "2026-12-06",
+    "detailsAttemptedAt": "2026-12-06T05:34:06.491Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesAttemptedAt": "2026-12-06T05:34:07.090Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesFetchedAt": "2026-12-06"
   }
 ]
