@@ -81792,23 +81792,27 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-08-29",
-    "sourceUpdatedAt": "2026-08-29",
+    "sourceUpdatedAt": "2026-12-06",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1580/659/mcpedl.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1580/659/mcpedl.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1546/707/mcpedl.png",
+      "https://media.forgecdn.net/attachments/1574/383/mcpedl.png",
       "https://media.forgecdn.net/attachments/1733/96/mcpedl-png.png",
-      "https://media.forgecdn.net/attachments/1761/260/mcpedl-png.png",
       "https://r2.mcpedl.com/users/169985/c88565ce93e6799ef735eb20fae6234f.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-06",
     "fullDescription": "Replaces the Totem of Undying with an Anime Kaguya Shinomiya Totem",
     "detailsFiltered": false,
     "publishedAt": "2026-03-14",
-    "updatedAt": "2026-08-29",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-12-06",
+    "detailsFetchedAt": "2026-12-06",
+    "detailsAttemptedAt": "2026-12-06T01:28:05.009Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesAttemptedAt": "2026-12-06T01:28:05.988Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-06"
   },
   {
     "id": "mcpedl-newb-cubexa-fe0ad13bc3c2",
