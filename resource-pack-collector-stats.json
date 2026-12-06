@@ -1,1 +1,123 @@
-{}
+{
+  "workerStats": {
+    "Worker 1": {
+      "scanned": 0,
+      "added": 0,
+      "errors": 0,
+      "durationMs": 0,
+      "sources": []
+    },
+    "Worker 2": {
+      "scanned": 0,
+      "added": 0,
+      "errors": 0,
+      "durationMs": 837,
+      "sources": [
+        "Faithful Official"
+      ]
+    },
+    "Worker 3": {
+      "scanned": 40,
+      "added": 0,
+      "errors": 0,
+      "durationMs": 11109,
+      "sources": [
+        "CurseForge",
+        "ModBay",
+        "Planet Minecraft"
+      ]
+    }
+  },
+  "addedFromAdditionalSource": 0,
+  "totalNewAdded": 0,
+  "addedBySource": {
+    "MCPEDL category listing": 0,
+    "MCPEDL REST API": 0,
+    "GitHub": 0,
+    "CurseForge": 0,
+    "Faithful Official": 0,
+    "ModBay": 0,
+    "Planet Minecraft": 0
+  },
+  "sourceStats": {
+    "MCPEDL category listing": {
+      "scanned": 178,
+      "added": 0,
+      "updated": 0,
+      "removed": 0,
+      "noDate": 0,
+      "tooOld": 0
+    },
+    "MCPEDL REST API": {
+      "scanned": 0,
+      "added": 0,
+      "duplicates": 0,
+      "tooOld": 0,
+      "noDate": 0,
+      "notBedrock": 0,
+      "errors": 0,
+      "blocked": 0,
+      "unavailable": true,
+      "reason": "公開REST APIがJSONではなくHTMLを返すため停止。通常のカテゴリ一覧巡回は継続"
+    },
+    "GitHub": {
+      "scanned": 0,
+      "added": 0,
+      "duplicates": 0,
+      "tooOld": 0,
+      "noDate": 0,
+      "notBedrock": 0,
+      "errors": 0,
+      "blocked": 0,
+      "unavailable": true,
+      "reason": "収録候補がほぼないため自動収集対象から除外"
+    },
+    "ModBay": {
+      "scanned": 40,
+      "added": 0,
+      "duplicates": 104,
+      "tooOld": 24,
+      "noDate": 0,
+      "notBedrock": 0,
+      "errors": 0,
+      "blocked": 0
+    },
+    "Planet Minecraft": {
+      "scanned": 0,
+      "added": 0,
+      "duplicates": 0,
+      "tooOld": 0,
+      "noDate": 0,
+      "notBedrock": 0,
+      "errors": 0,
+      "blocked": 1,
+      "lastError": "HTTP 403 at https://www.planetminecraft.com/texture-packs/"
+    },
+    "CurseForge": {
+      "scanned": 0,
+      "added": 0,
+      "duplicates": 0,
+      "tooOld": 0,
+      "noDate": 0,
+      "notBedrock": 0,
+      "errors": 0,
+      "blocked": 1,
+      "lastError": "HTTP 403 at https://www.curseforge.com/minecraft-bedrock/search?categories=texture-packs&page=1&pageSize=50&sortBy=latest+update"
+    },
+    "Faithful Official": {
+      "scanned": 0,
+      "added": 0,
+      "duplicates": 0,
+      "tooOld": 0,
+      "noDate": 5,
+      "notBedrock": 0,
+      "errors": 0,
+      "blocked": 0
+    }
+  },
+  "total": 5198,
+  "cutoff": "2025-12-06",
+  "maxPages": 1000,
+  "maxNew": 3000,
+  "staleLimit": 12
+}
