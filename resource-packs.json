@@ -100148,7 +100148,7 @@
   },
   {
     "id": "mcpedl-nolag-fps-optimizer-gjt-7dcb83bd8f37",
-    "title": "FPS OPTIMIZER | NOLAG | EXTREME FPS BOOST | FPS BOOST",
+    "title": "Nolag | FPS Boost | FPS optimizer",
     "author": "",
     "category": "軽量化",
     "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
@@ -100157,22 +100157,24 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-09-26",
-    "sourceUpdatedAt": "2026-09-26",
+    "sourceUpdatedAt": "2026-12-06",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1768/219/file_00000000da9071fda253912c60759d95-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1768/219/file_00000000da9071fda253912c60759d95-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/2053/166/file_000000007e70821198a71bdfbbf4f07a-png.png",
       "https://media.forgecdn.net/attachments/2138/121/9364-png.png",
-      "https://media.forgecdn.net/attachments/2208/196/14612-png.png",
+      "https://media.forgecdn.net/attachments/2298/103/30803-jpg.jpg",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-06",
     "publishedAt": "2026-07-03",
-    "updatedAt": "2026-09-26",
-    "detailsFetchedAt": "2026-11-29",
-    "detailsAttemptedAt": "2026-11-29T02:20:32.269Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-09-26"
+    "updatedAt": "2026-12-06",
+    "detailsFetchedAt": "2026-12-06",
+    "detailsAttemptedAt": "2026-12-06T03:52:00.811Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesAttemptedAt": "2026-12-06T03:52:01.645Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-06"
   },
   {
     "id": "mcpedl-spiderfault-101-8107156d93fa",
