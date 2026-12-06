@@ -2674,7 +2674,7 @@
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1777/735/mcpedl-4-jpg.jpg",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1777/735/mcpedl-4-jpg.jpg",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1797/395/mcpedl-png.png",
       "https://media.forgecdn.net/attachments/2184/585/zenxveda-reimagined-shaders-png.png",
       "https://media.forgecdn.net/attachments/1939/123/vanilla-png.png",
@@ -2684,17 +2684,17 @@
       "https://r2.mcpedl.com/users/5001554/7ecb5dddd264520b79fcfd9f4fc02d5e.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-29",
-    "sourceUpdatedAt": "2026-11-29",
+    "imagesFetchedAt": "2026-12-06",
+    "sourceUpdatedAt": "2026-12-06",
     "fullDescription": "Its A Bedrock shadder Compatible with Both Windows and Android",
     "detailsFiltered": false,
     "publishedAt": "2026-06-17",
-    "updatedAt": "2026-11-29",
-    "detailsFetchedAt": "2026-11-29",
-    "detailsAttemptedAt": "2026-11-29T14:47:05.193Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-11-29",
-    "imagesAttemptedAt": "2026-11-29T14:47:08.258Z",
-    "imagesAttemptedSourceUpdatedAt": "2026-11-29"
+    "updatedAt": "2026-12-06",
+    "detailsFetchedAt": "2026-12-06",
+    "detailsAttemptedAt": "2026-12-06T14:52:00.520Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesAttemptedAt": "2026-12-06T14:52:01.480Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-06"
   },
   {
     "id": "seed-101",
@@ -75015,22 +75015,26 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-09-13",
-    "sourceUpdatedAt": "2026-09-13",
+    "sourceUpdatedAt": "2026-12-06",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1823/410/wa_1785163313376-jpg.jpg",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1823/410/wa_1785163313376-jpg.jpg",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1853/668/offhand-light-png.png",
       "https://media.forgecdn.net/attachments/1851/317/image-jpg.jpg",
       "https://media.forgecdn.net/attachments/1904/329/horror-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-06",
     "fullDescription": "Make your Item Frames and Glow Item Frames invisible for seamless floating item displays in Bedrock Edition!",
     "detailsFiltered": false,
     "publishedAt": "2026-07-28",
-    "updatedAt": "2026-09-13",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-12-06",
+    "detailsFetchedAt": "2026-12-06",
+    "detailsAttemptedAt": "2026-12-06T14:51:59.928Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesAttemptedAt": "2026-12-06T14:52:01.481Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-06"
   },
   {
     "id": "mcpedl-clear-glass-better-glass-9081a067c5f3",
