@@ -62371,23 +62371,27 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-10-06",
-    "sourceUpdatedAt": "2026-10-06",
+    "sourceUpdatedAt": "2026-12-06",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1625/774/mcpedl.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1625/774/mcpedl.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1546/707/mcpedl.png",
+      "https://media.forgecdn.net/attachments/1574/383/mcpedl.png",
       "https://media.forgecdn.net/attachments/1733/96/mcpedl-png.png",
-      "https://media.forgecdn.net/attachments/1761/260/mcpedl-png.png",
       "https://r2.mcpedl.com/users/4304314/da2683dfc22380bb0f76ea85c7c7fd59.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-06",
     "fullDescription": "Replaces the Totem of Undying with an Anime Frieren Totem",
     "detailsFiltered": false,
     "publishedAt": "2026-04-11",
-    "updatedAt": "2026-10-06",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-12-06",
+    "detailsFetchedAt": "2026-12-06",
+    "detailsAttemptedAt": "2026-12-06T19:10:15.350Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesAttemptedAt": "2026-12-06T19:10:16.231Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-06"
   },
   {
     "id": "mcpedl-better-pvp-armament-8fd0960a2c62",
