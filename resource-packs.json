@@ -154759,5 +154759,37 @@
     "imagesAttemptedAt": "2026-12-06T12:24:23.910Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-06",
     "imagesFetchedAt": "2026-12-06"
+  },
+  {
+    "id": "mcpedl-talking-villager-pack-add20b6b8f5a",
+    "title": "Talking villager pack",
+    "author": "",
+    "category": "軽量化",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/talking-villager-pack/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-06",
+    "sourceUpdatedAt": "2026-12-06",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2345/832/talking-villagers_-emerald-village-v2_50-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2345/832/talking-villagers_-emerald-village-v2_50-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://r2.mcpedl.com/submissions/114522/100/picsart240225102015386_1-520x245.png",
+      "https://media.forgecdn.net/attachments/1905/36/shadowsmash-jpg.jpg",
+      "https://media.forgecdn.net/attachments/1905/70/pack_icon-png.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "This is the most innovative texture pack you ever heard or used. The villagers can literally talk funny dialogues randomly. This will make ur minecraft world…",
+    "detailsFiltered": false,
+    "publishedAt": "2024-05-19",
+    "updatedAt": "2026-12-06",
+    "detailsFetchedAt": "2026-12-06",
+    "detailsAttemptedAt": "2026-12-06T15:40:07.369Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesAttemptedAt": "2026-12-06T15:40:08.247Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesFetchedAt": "2026-12-06"
   }
 ]
