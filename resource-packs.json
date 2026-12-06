@@ -154196,5 +154196,37 @@
     "imagesAttemptedAt": "2026-12-06T07:54:03.334Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-06",
     "imagesFetchedAt": "2026-12-06"
+  },
+  {
+    "id": "mcpedl-definitive-animations-updated-6a5bf9887d64",
+    "title": "Definitive Animations: Updated",
+    "author": "",
+    "category": "アニメーション",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/definitive-animations-updated/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-06",
+    "sourceUpdatedAt": "2026-12-06",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2325/93/mcpedl-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2325/93/mcpedl-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/2274/827/mcpedl-png.png",
+      "https://media.forgecdn.net/attachments/2251/547/mcpedl-png.png",
+      "https://media.forgecdn.net/attachments/2255/153/mcpedl-png.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "Updated Definitive Animations for Bedrock 26.60+: subtle vanilla-faithful block animations, 32 new post-1.18 block animations, bug fixes and Vibrant Visuals…",
+    "detailsFiltered": false,
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "detailsFetchedAt": "2026-12-06",
+    "detailsAttemptedAt": "2026-12-06T07:56:57.042Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesAttemptedAt": "2026-12-06T07:56:57.909Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesFetchedAt": "2026-12-06"
   }
 ]
