@@ -154672,5 +154672,37 @@
     "imagesAttemptedAt": "2026-12-06T10:58:16.786Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-06",
     "imagesFetchedAt": "2026-12-06"
+  },
+  {
+    "id": "mcpedl-my-melody-texture-gui-c5c57782cc01",
+    "title": "My Melody Texture Gui",
+    "author": "",
+    "category": "UI・テーマ",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/my-melody-texture-gui/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-06",
+    "sourceUpdatedAt": "2026-12-06",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2344/380/1000385493-jpg.jpg",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2344/380/1000385493-jpg.jpg",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/2314/53/1000385202-jpg.jpg",
+      "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
+      "https://media.forgecdn.net/attachments/1308/602/mcpedl.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "It's a My Melody-themed GUI texture in pink tones for fans of this adorable character. It includes features like an experience bar, armor, hearts, and food.…",
+    "detailsFiltered": false,
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "detailsFetchedAt": "2026-12-06",
+    "detailsAttemptedAt": "2026-12-06T11:01:49.484Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesAttemptedAt": "2026-12-06T11:01:50.227Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesFetchedAt": "2026-12-06"
   }
 ]
