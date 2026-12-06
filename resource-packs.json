@@ -154400,5 +154400,37 @@
     "imagesAttemptedAt": "2026-12-06T08:09:48.693Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-06",
     "imagesFetchedAt": "2026-12-06"
+  },
+  {
+    "id": "mcpedl-outlined-ores-and-blue-netherite-abbf3c7356f6",
+    "title": "Outlined ores and blue netherite",
+    "author": "Wolf Master© Wolf Master. All rights reserved.",
+    "category": "ブロック・建築",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/outlined-ores-and-blue-netherite/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-06",
+    "sourceUpdatedAt": "2026-12-06",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2336/286/file_000000004d0081f4841dcfdddc3673a0-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2336/286/file_000000004d0081f4841dcfdddc3673a0-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/2285/645/1000006845-png.png",
+      "https://media.forgecdn.net/attachments/2316/790/1000006918-png.png",
+      "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "A visual enhancement Resource Pack featuring outlined ores for better visibility and a unique blue Netherite design, improving your Minecraft mining experience.",
+    "detailsFiltered": false,
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "detailsFetchedAt": "2026-12-06",
+    "detailsAttemptedAt": "2026-12-06T08:13:27.382Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesAttemptedAt": "2026-12-06T08:13:28.397Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-06",
+    "imagesFetchedAt": "2026-12-06"
   }
 ]
