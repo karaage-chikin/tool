@@ -2406,19 +2406,23 @@
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2021/818/84159e41-a09a-45bd-8bf5-3e76c091e131-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2021/818/84159e41-a09a-45bd-8bf5-3e76c091e131-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
-      "https://media.forgecdn.net/attachments/2268/429/super-jump-boots-1-png.png",
-      "https://media.forgecdn.net/attachments/2284/14/28c0e5ab-f4da-4f5f-99c6-2cb98149e6d6-1-png.png",
-      "https://media.forgecdn.net/attachments/2254/4/26948d6f-fd47-4d83-b5b4-2768bbfa41cb-1-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/2291/20/0ee7a1e1-c168-4c8a-a822-62fd494ab93d-2-png.png",
+      "https://media.forgecdn.net/attachments/2176/755/178be3ea-91be-422a-8a8b-b6c3fa213550-1-png.png",
+      "https://media.forgecdn.net/attachments/2184/44/e8b83b5c-866b-4708-94a3-6a5bd1f146c5-1-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
-    "sourceUpdatedAt": "2026-11-23",
+    "imagesFetchedAt": "2026-12-07",
+    "sourceUpdatedAt": "2026-12-07",
     "fullDescription": "Biome-coloured volumetric sun rays, tinted sunlight and colour grading for Vibrant Visuals. Pink cherry groves, emerald jungles, amber deserts.",
     "detailsFiltered": false,
-    "publishedAt": "2026-10-08 08:40:42Z",
-    "updatedAt": "2026-11-23 06:35:44Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-10-08",
+    "updatedAt": "2026-12-07",
+    "detailsFetchedAt": "2026-12-07",
+    "detailsAttemptedAt": "2026-12-07T18:22:34.241Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-07",
+    "imagesAttemptedAt": "2026-12-07T18:22:35.294Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-07"
   },
   {
     "id": "seed-089",
