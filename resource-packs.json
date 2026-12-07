@@ -154854,5 +154854,37 @@
     "imagesAttemptedAt": "2026-12-06T23:43:38.671Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-06",
     "imagesFetchedAt": "2026-12-06"
+  },
+  {
+    "id": "mcpedl-baku-shader-ec8a4e4e9f5d",
+    "title": "BaKu Shader",
+    "author": "",
+    "category": "シェーダー",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/baku-shader/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-07",
+    "sourceUpdatedAt": "2026-12-07",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/1980/484/b6f514e3-aa0a-4c51-aad5-025767eff166-1-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/1980/484/b6f514e3-aa0a-4c51-aad5-025767eff166-1-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/2238/302/java_-saturation-fast-regen-hunger-1-png.png",
+      "https://media.forgecdn.net/attachments/2066/456/448aad4f-d410-4873-a1c7-3526d8e06783-2-png.png",
+      "https://media.forgecdn.net/attachments/2288/414/bf353da5-ea91-444e-9098-3e1addd2c2e3-png.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "BaKu Shader brings cinematic fog, glowing skies, and rich colour-grading to every biome — from misty forests to glowing caves, pink cherry groves to a blazin…",
+    "detailsFiltered": false,
+    "publishedAt": "2026-09-24",
+    "updatedAt": "2026-12-07",
+    "detailsFetchedAt": "2026-12-07",
+    "detailsAttemptedAt": "2026-12-07T01:41:36.724Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-07",
+    "imagesAttemptedAt": "2026-12-07T01:41:37.355Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-07",
+    "imagesFetchedAt": "2026-12-07"
   }
 ]
