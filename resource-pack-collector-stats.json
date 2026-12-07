@@ -11,7 +11,7 @@
       "scanned": 0,
       "added": 0,
       "errors": 0,
-      "durationMs": 862,
+      "durationMs": 871,
       "sources": [
         "Faithful Official"
       ]
@@ -20,7 +20,7 @@
       "scanned": 40,
       "added": 0,
       "errors": 0,
-      "durationMs": 11725,
+      "durationMs": 11032,
       "sources": [
         "CurseForge",
         "ModBay",
@@ -29,9 +29,9 @@
     }
   },
   "addedFromAdditionalSource": 0,
-  "totalNewAdded": 1,
+  "totalNewAdded": 0,
   "addedBySource": {
-    "MCPEDL category listing": 1,
+    "MCPEDL category listing": 0,
     "MCPEDL REST API": 0,
     "GitHub": 0,
     "CurseForge": 0,
@@ -41,8 +41,8 @@
   },
   "sourceStats": {
     "MCPEDL category listing": {
-      "scanned": 187,
-      "added": 1,
+      "scanned": 175,
+      "added": 0,
       "updated": 0,
       "removed": 0,
       "noDate": 0,
