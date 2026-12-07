@@ -154978,5 +154978,37 @@
     "imagesAttemptedAt": "2026-12-07T07:16:45.000Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-07",
     "imagesFetchedAt": "2026-12-07"
+  },
+  {
+    "id": "mcpedl-imans-better-vanilla-d9264db41d8d",
+    "title": "Iman's Better Vanilla",
+    "author": "",
+    "category": "その他",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/imans-better-vanilla/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-07",
+    "sourceUpdatedAt": "2026-12-07",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2351/655/1000379456-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2351/655/1000379456-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://r2.mcpedl.com/submissions/111572/108/picsart240921164137341_1-520x245.png",
+      "https://r2.mcpedl.com/submissions/115076/100/picsart240310164327920_1-520x245.png",
+      "https://r2.mcpedl.com/submissions/110399/102/picsart231123155848207_1-520x245.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "Iman's Better Vanilla is a texture pack that enhances Minecraft’s default look with cleaner, smoother, and more detailed textures. It keeps the original styl…",
+    "detailsFiltered": false,
+    "publishedAt": "2025-04-29",
+    "updatedAt": "2026-12-07",
+    "detailsFetchedAt": "2026-12-07",
+    "detailsAttemptedAt": "2026-12-07T09:56:20.064Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-07",
+    "imagesAttemptedAt": "2026-12-07T09:56:20.814Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-07",
+    "imagesFetchedAt": "2026-12-07"
   }
 ]
