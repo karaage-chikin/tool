@@ -1,8 +1,8 @@
 {
   "worker": "画像取得",
-  "scanned": 2,
-  "updated": 2,
-  "totalImages": 21,
+  "scanned": 0,
+  "updated": 0,
+  "totalImages": 0,
   "withoutImages": 0,
   "missingBefore": 0,
   "missingAfter": 0,
@@ -13,6 +13,6 @@
     "modbay.org",
     "github.com"
   ],
-  "durationMs": 622,
+  "durationMs": 68,
   "concurrency": 15
 }
