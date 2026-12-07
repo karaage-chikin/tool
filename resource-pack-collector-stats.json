@@ -11,7 +11,7 @@
       "scanned": 0,
       "added": 0,
       "errors": 0,
-      "durationMs": 591,
+      "durationMs": 924,
       "sources": [
         "Faithful Official"
       ]
@@ -20,7 +20,7 @@
       "scanned": 40,
       "added": 0,
       "errors": 0,
-      "durationMs": 11739,
+      "durationMs": 10982,
       "sources": [
         "CurseForge",
         "ModBay",
@@ -44,7 +44,7 @@
       "scanned": 177,
       "added": 0,
       "updated": 0,
-      "removed": 3,
+      "removed": 0,
       "noDate": 0,
       "tooOld": 0
     },
