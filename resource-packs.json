@@ -1340,19 +1340,23 @@
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1991/983/sunrays-visuals-1-1-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1991/983/sunrays-visuals-1-1-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
-      "https://media.forgecdn.net/attachments/2066/456/448aad4f-d410-4873-a1c7-3526d8e06783-2-png.png",
-      "https://media.forgecdn.net/attachments/2023/658/0896202e-0699-4804-a70d-d010eb0d5f79-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/1980/484/b6f514e3-aa0a-4c51-aad5-025767eff166-1-png.png",
       "https://media.forgecdn.net/attachments/2238/302/java_-saturation-fast-regen-hunger-1-png.png",
+      "https://media.forgecdn.net/attachments/2066/456/448aad4f-d410-4873-a1c7-3526d8e06783-2-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
-    "sourceUpdatedAt": "2026-11-25",
-    "fullDescription": "New in V2 Lighting: works on 1.21.120+ (v1 needed 1.26). The tilted, long morning and evening rays are kept. Nights are clean and blue, and lightning has a purple flash. Biomes: all 93, including the End outer islands. Vanilla sounds, Nether particles and music, and special grass colours are back. Water colours are natural again. Skies and colour: 39 skies, each tinted to its biome's ray colour; a big soft sun glow and coloured sunsets; colour grading and lighting per group (warm, green, cold, pale, caves, Nether, End). Water and fog: 6 water types with caustics; light rays underwater; rain fog in each biome's colour. Profiles: Low / Balanced / High subpacks. PBR and light: global PBR (light through leaves), soft shadows and coloured block light. Living-world script: dust glowing in the sun rays; sun sparkles on water; birds and fireflies; falling leaves and cherry petals; rainbows and bubbles. Identity: a new icon, a language file and a license.",
+    "imagesFetchedAt": "2026-12-07",
+    "sourceUpdatedAt": "2026-12-07",
+    "fullDescription": "Sunrays VISUALS adds biome-coloured volumetric sun rays to Vibrant Visuals. Cherry groves glow pink, jungles shine emerald, and every biome gets its own ligh…",
     "detailsFiltered": false,
-    "publishedAt": "2026-09-30 12:33:58Z",
-    "updatedAt": "2026-11-25 04:34:44Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-09-30",
+    "updatedAt": "2026-12-07",
+    "detailsFetchedAt": "2026-12-07",
+    "detailsAttemptedAt": "2026-12-07T01:51:24.915Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-07",
+    "imagesAttemptedAt": "2026-12-07T01:51:25.699Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-07"
   },
   {
     "id": "seed-051",
