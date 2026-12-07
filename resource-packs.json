@@ -154890,5 +154890,37 @@
     "imagesAttemptedAt": "2026-12-07T01:41:37.355Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-07",
     "imagesFetchedAt": "2026-12-07"
+  },
+  {
+    "id": "mcpedl-definitive-voxels-rd-68c5c31ac98f",
+    "title": "Definitive voxels [RD]",
+    "author": "veka0\\u003C\\u002Fli\\u003E\\n\\u003Cli\\u003EBased",
+    "category": "その他",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/definitive-voxels-rd/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-07",
+    "sourceUpdatedAt": "2026-12-07",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2350/91/picsart_26-12-07_08-58-53-985-jpg.jpg",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2350/91/picsart_26-12-07_08-58-53-985-jpg.jpg",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/2248/738/picsart_26-11-21_18-43-02-219-jpg.jpg",
+      "https://media.forgecdn.net/attachments/1308/602/mcpedl.png",
+      "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "Java-style shader pack look for bedrock, inspired by Complementary. Mirror water, aurora, caustics, puddles and glowing ores, with Extreme to Low quality lev…",
+    "detailsFiltered": false,
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-07",
+    "detailsFetchedAt": "2026-12-07",
+    "detailsAttemptedAt": "2026-12-07T02:09:50.627Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-07",
+    "imagesAttemptedAt": "2026-12-07T02:09:51.635Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-07",
+    "imagesFetchedAt": "2026-12-07"
   }
 ]
