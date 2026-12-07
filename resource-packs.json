@@ -135058,7 +135058,7 @@
   },
   {
     "id": "mcpedl-barebonesnstuff-e187679ad707",
-    "title": "Bare Bones & Stuff [1.12 Drop1!]",
+    "title": "Bare Bones & Stuff [Deep Freeze!]",
     "author": "",
     "category": "その他",
     "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
@@ -135067,14 +135067,14 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-10-20",
-    "sourceUpdatedAt": "2026-10-20",
+    "sourceUpdatedAt": "2026-12-07",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1260/293/newbbnslogo-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1260/293/newbbnslogo-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1935/596/image_2026-09-09_213209110-png.png",
       "https://media.forgecdn.net/attachments/1929/998/image_2026-09-07_142415056-png.png",
-      "https://media.forgecdn.net/attachments/1943/115/image_2026-09-12_183805631-png.png",
+      "https://media.forgecdn.net/attachments/1288/800/mcpedl-png.png",
       "https://r2.mcpedl.com/users/3799975/889981bdd7d92a4732f3917c0ff3d576.png",
       "https://r2.mcpedl.com/users/5998141/6a1ea9fcf55e2b89866e889f686aec33.png",
       "https://r2.mcpedl.com/users/5813722/d885b02b58e2d6be89b2ace610909d72.png",
@@ -135088,9 +135088,13 @@
     "fullDescription": "Make your game look more like the trailers with Bare Bones & Stuff! Includes Bare Bones Updates!",
     "detailsFiltered": false,
     "publishedAt": "2025-07-20",
-    "updatedAt": "2026-10-20",
-    "detailsFetchedAt": "2026-11-28",
-    "imagesFetchedAt": "2026-11-28"
+    "updatedAt": "2026-12-07",
+    "detailsFetchedAt": "2026-12-07",
+    "imagesFetchedAt": "2026-12-07",
+    "detailsAttemptedAt": "2026-12-07T06:19:47.816Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-07",
+    "imagesAttemptedAt": "2026-12-07T06:19:48.731Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-07"
   },
   {
     "id": "mcpedl-swight-v4-e044c8ad77b0",
