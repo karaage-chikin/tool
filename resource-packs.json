@@ -1017,19 +1017,23 @@
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1631/626/a1a-aaa14a3aaaa-2026-04-15-042535-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1631/626/a1a-aaa14a3aaaa-2026-04-15-042535-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1610/750/a1a-aaa14a3aaaa-2026-04-02-232830-png.png",
-      "https://media.forgecdn.net/attachments/1675/919/a1a-aaa14a3aaaa-2026-05-12-041005-png.png",
       "https://media.forgecdn.net/attachments/1876/607/a1a-aaa14a3aaaa-2026-08-18-194427-png.png",
+      "https://media.forgecdn.net/attachments/1675/919/a1a-aaa14a3aaaa-2026-05-12-041005-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
-    "sourceUpdatedAt": "2026-11-25",
-    "fullDescription": "Changes since v1.4.0 Move regular, splash, and lingering potions into or out of a brewing stand in batches. The fuel counter shows how many brews remain (e.g. 16/20). Lock empty crafter slots or unlock all locked slots. Unavailable actions show a gray key. In Creative, press the same delete button twice to clear your inventory or hotbar, or delete matching items. The buttons are disabled in Survival and hidden in Pocket Old. Hover for one second to see a Japanese or English button tip that follows your pointer. The default Pocket layout groups inventory actions around the hotbar. Fixed touch feedback for selected-item drops, dropping matching items from the Pocket crafter, and controller transfers that could leave an item on the cursor. v1.4.0からの変更点 醸造台で通常・スプラッシュ・残留ポーションをまとめて出し入れできます。燃料は残りの醸造回数で表示します（例：16/20）。 自動作業台で空き枠を一括ロックし、ロックした枠をまとめて解除できます。操作できない鍵は灰色で表示します。 クリエイティブで同じ削除ボタンを続けて2回押すと、インベントリ全体、ホットバー全体、または選択したアイテムを削除できます。サバイバルでは無効になり、Pocket Oldでは非表示になります。 ボタンにマウスを1秒合わせると、ポインターに追従する日英の操作説明が表示されます。標準のPocket配置では操作ボタンをホットバーの左右にまとめました。 タッチで選択ドロップを押したときの表示、Pocketの自動作業台からの選択ドロップ、コントローラーで選択移動したあとにアイテムがカーソルに残る問題を修正しました。 Minecraft Bedrock for Windows 26.60.05. The v1.5.0 package was checked against v1.4.50: only the manifest changed. No new in-game test was run for this metadata update.",
+    "imagesFetchedAt": "2026-12-07",
+    "sourceUpdatedAt": "2026-12-07",
+    "fullDescription": "Easily transfer items from inventory to containers",
     "detailsFiltered": false,
-    "publishedAt": "2026-04-15 06:47:25Z",
-    "updatedAt": "2026-11-25 14:18:48Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-04-15",
+    "updatedAt": "2026-12-07",
+    "detailsFetchedAt": "2026-12-07",
+    "detailsAttemptedAt": "2026-12-07T14:41:39.986Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-07",
+    "imagesAttemptedAt": "2026-12-07T14:41:40.841Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-07"
   },
   {
     "id": "seed-038",
