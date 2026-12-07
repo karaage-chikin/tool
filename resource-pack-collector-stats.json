@@ -4,14 +4,14 @@
       "scanned": 0,
       "added": 0,
       "errors": 0,
-      "durationMs": 0,
+      "durationMs": 1,
       "sources": []
     },
     "Worker 2": {
       "scanned": 0,
       "added": 0,
       "errors": 0,
-      "durationMs": 692,
+      "durationMs": 636,
       "sources": [
         "Faithful Official"
       ]
@@ -20,7 +20,7 @@
       "scanned": 40,
       "added": 0,
       "errors": 0,
-      "durationMs": 10718,
+      "durationMs": 11089,
       "sources": [
         "CurseForge",
         "ModBay",
@@ -41,7 +41,7 @@
   },
   "sourceStats": {
     "MCPEDL category listing": {
-      "scanned": 178,
+      "scanned": 177,
       "added": 0,
       "updated": 0,
       "removed": 0,
