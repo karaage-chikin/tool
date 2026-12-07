@@ -155435,5 +155435,38 @@
     "imagesAttemptedAt": "2026-12-07T12:14:36.623Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-06",
     "imagesFetchedAt": "2026-12-07"
+  },
+  {
+    "id": "mcpedl-ego-16x-xraynightvision-659143bfddda",
+    "title": "X RAY + Night Vision | Xray | Xray Glow",
+    "author": "",
+    "category": "その他",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/ego-16x-xraynightvision/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-07",
+    "sourceUpdatedAt": "2026-12-07",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/1712/873/screenshot_2026_0602_124414-png.png",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/1712/873/screenshot_2026_0602_124414-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/1723/646/screenshot_2026_0608_155105-png.png",
+      "https://media.forgecdn.net/attachments/1768/219/file_00000000da9071fda253912c60759d95-png.png",
+      "https://media.forgecdn.net/attachments/2053/166/file_000000007e70821198a71bdfbbf4f07a-png.png",
+      "https://r2.mcpedl.com/users/4566823/9375f7de70f2c0126b40f5dfb884d9a9.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "This resource pack does not disable achievements and works on servers. It adds X-Ray and Night Vision to help you find ores easily and see clearly in the dar…",
+    "detailsFiltered": false,
+    "publishedAt": "2026-06-01",
+    "updatedAt": "2026-12-07",
+    "detailsFetchedAt": "2026-12-07",
+    "detailsAttemptedAt": "2026-12-07T12:50:41.309Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-07",
+    "imagesAttemptedAt": "2026-12-07T12:50:41.922Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-07",
+    "imagesFetchedAt": "2026-12-07"
   }
 ]
