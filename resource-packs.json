@@ -154934,5 +154934,37 @@
     "imagesAttemptedAt": "2026-12-07T02:09:51.635Z",
     "imagesAttemptedSourceUpdatedAt": "2026-12-07",
     "imagesFetchedAt": "2026-12-07"
+  },
+  {
+    "id": "mcpedl-realistic-explosion-demo-a75f8f87a883",
+    "title": "Realistic explosion demo",
+    "author": "",
+    "category": "その他",
+    "description": "Minecraft Bedrock向けリソースパック。詳しい説明・対応バージョンは取得できた情報を掲載します。",
+    "sourceUrl": "https://mcpedl.com/realistic-explosion-demo/",
+    "compatibility": "Bedrock向け（配布元でバージョン確認）",
+    "source": "MCPEDL",
+    "sourceType": "automatic",
+    "createdAt": "2026-12-07",
+    "sourceUpdatedAt": "2026-12-07",
+    "thumbnailUrl": "https://media.forgecdn.net/attachments/2317/487/1000143808-gif.gif",
+    "galleryImages": [
+      "https://media.forgecdn.net/attachments/2317/487/1000143808-gif.gif",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
+      "https://media.forgecdn.net/attachments/2272/777/1000142505-gif.gif",
+      "https://media.forgecdn.net/attachments/2268/116/1000142404-gif.gif",
+      "https://media.forgecdn.net/attachments/1742/123/verity-thumbnail-2-1-png.png",
+      "https://cdn.mcpedl.com/web/ow_logo.png"
+    ],
+    "fullDescription": "Make you're explosion more explosion and realistic!!!",
+    "detailsFiltered": false,
+    "publishedAt": "2026-12-03",
+    "updatedAt": "2026-12-07",
+    "detailsFetchedAt": "2026-12-07",
+    "detailsAttemptedAt": "2026-12-07T07:16:44.356Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-07",
+    "imagesAttemptedAt": "2026-12-07T07:16:45.000Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-07",
+    "imagesFetchedAt": "2026-12-07"
   }
 ]
