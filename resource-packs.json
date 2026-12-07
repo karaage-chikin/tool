@@ -93743,23 +93743,27 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-09-20",
-    "sourceUpdatedAt": "2026-09-20",
+    "sourceUpdatedAt": "2026-12-07",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1793/67/1000038502-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1793/67/1000038502-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1794/180/1000038675-jpg.jpg",
       "https://media.forgecdn.net/attachments/1784/725/1000038202-png.png",
       "https://media.forgecdn.net/attachments/1953/919/1000044561-jpg.jpg",
       "https://r2.mcpedl.com/users/4382110/b158f1f6e90ce5d369fe8b8ef44fc72a.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-07",
     "fullDescription": "Tired of annoying streaks blocking your view? Clean Glass removes all distracting reflections and lines from Minecraft glass, giving your worlds a crystal-cl…",
     "detailsFiltered": false,
     "publishedAt": "2026-07-11",
-    "updatedAt": "2026-09-20",
-    "detailsFetchedAt": "2026-11-27"
+    "updatedAt": "2026-12-07",
+    "detailsFetchedAt": "2026-12-07",
+    "detailsAttemptedAt": "2026-12-07T15:08:55.284Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-07",
+    "imagesAttemptedAt": "2026-12-07T15:08:55.945Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-07"
   },
   {
     "id": "mcpedl-spectre-bda79936915e",
