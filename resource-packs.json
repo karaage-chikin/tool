@@ -1436,9 +1436,9 @@
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1330/315/7486-png.png",
       "https://cdn.mcpedl.com/web/content/logo-xmas.png",
-      "https://media.forgecdn.net/attachments/1821/337/15397-png.png",
       "https://media.forgecdn.net/attachments/1996/87/572537-clean-png.png",
       "https://media.forgecdn.net/attachments/1662/659/22779-png.png",
+      "https://media.forgecdn.net/attachments/1346/159/94536-png.png",
       "https://r2.mcpedl.com/users/5766738/0df16acae3635fc6140df0beddb25412.png",
       "https://r2.mcpedl.com/users/161505/0490f0412b00f6ff2f370247e9e5c4ad.png",
       "https://r2.mcpedl.com/users/5055339/3148b1b69db9c5d2a966ce7d50fcf889.png",
@@ -1448,17 +1448,17 @@
       "https://r2.mcpedl.com/users/4504340/f0760bc8de1dd45f8d24ae60d4cca5b8.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-12-05",
-    "sourceUpdatedAt": "2026-12-05",
+    "imagesFetchedAt": "2026-12-07",
+    "sourceUpdatedAt": "2026-12-07",
     "fullDescription": "Hyper Visuals is a bold and realistic resource pack designed to make your Minecraft world pop with energy. Featuring enhanced lighting, realistic colors, and…",
     "detailsFiltered": false,
     "publishedAt": "2025-09-20",
-    "updatedAt": "2026-12-05",
-    "detailsFetchedAt": "2026-12-05",
-    "detailsAttemptedAt": "2026-12-05T18:58:09.775Z",
-    "detailsAttemptedSourceUpdatedAt": "2026-12-05",
-    "imagesAttemptedAt": "2026-12-05T18:58:10.882Z",
-    "imagesAttemptedSourceUpdatedAt": "2026-12-05"
+    "updatedAt": "2026-12-07",
+    "detailsFetchedAt": "2026-12-07",
+    "detailsAttemptedAt": "2026-12-07T00:42:59.754Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-07",
+    "imagesAttemptedAt": "2026-12-07T00:43:00.662Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-07"
   },
   {
     "id": "seed-055",
