@@ -7405,22 +7405,25 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-22",
-    "sourceUpdatedAt": "2026-11-23",
+    "sourceUpdatedAt": "2026-12-07",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/2257/458/screenshot-2026-11-22-175706-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/2257/458/screenshot-2026-11-22-175706-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1908/521/chatgpt-image-aug-31-2026-02_54_28-am-png.png",
       "https://media.forgecdn.net/attachments/2035/610/lumina-realism-minecraft-scenic-collage-png.png",
-      "https://media.forgecdn.net/attachments/1874/211/new-project-1-png.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-07",
     "fullDescription": "A Minecraft Bedrock resource pack that replaces the main menu with a 50-frame animated Ultra Ego Vegeta background and custom menu music.",
     "detailsFiltered": false,
-    "publishedAt": "2026-11-23 09:55:27Z",
-    "updatedAt": "2026-11-23 09:58:41Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2026-11-23",
+    "updatedAt": "2026-12-07",
+    "detailsFetchedAt": "2026-12-07",
+    "detailsAttemptedAt": "2026-12-07T10:15:37.617Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-07",
+    "imagesAttemptedAt": "2026-12-07T10:15:38.274Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-07"
   },
   {
     "id": "mcpedl-x-ray-works-in-original-patch-everywhere",
