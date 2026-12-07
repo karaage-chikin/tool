@@ -10086,11 +10086,11 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-21",
-    "sourceUpdatedAt": "2026-11-20",
+    "sourceUpdatedAt": "2026-12-07",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1507/420/mcpedl-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1507/420/mcpedl-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
       "https://r2.mcpedl.com/submissions/121174/129/picsart250424065328527_1-520x245.png",
       "https://r2.mcpedl.com/submissions/117635/106/picsart241219061754750_1-520x245.png",
@@ -10104,12 +10104,16 @@
       "https://r2.mcpedl.com/users/5143523/9369e43538ea6f3971eb9418238bb69f.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-07",
     "fullDescription": "I'm introducing my new project, which I've been investing a lot of time into, hence the name Definitive Vibrant Visuals. These realistic graphics will make y…",
     "detailsFiltered": false,
-    "publishedAt": "2025-10-16 10:17:49Z",
-    "updatedAt": "2026-11-20 04:30:46Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2025-10-16",
+    "updatedAt": "2026-12-07",
+    "detailsFetchedAt": "2026-12-07",
+    "detailsAttemptedAt": "2026-12-07T08:30:22.361Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-07",
+    "imagesAttemptedAt": "2026-12-07T08:30:23.242Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-07"
   },
   {
     "id": "mcpedl-bettervibrantvisuals",
@@ -10122,11 +10126,11 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-20",
-    "sourceUpdatedAt": "2026-11-20",
+    "sourceUpdatedAt": "2026-12-07",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1416/694/mcpedl-jpg.jpg",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1416/694/mcpedl-jpg.jpg",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
       "https://r2.mcpedl.com/submissions/121174/129/picsart250424065328527_1-520x245.png",
       "https://r2.mcpedl.com/submissions/117635/106/picsart241219061754750_1-520x245.png",
@@ -10141,12 +10145,16 @@
       "https://r2.mcpedl.com/users/4412846/440c7b6ccba9826d10e90af4af3abbe2.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-07",
     "fullDescription": "This is a pack that enhances the Vibrant Visuals Base by adding better colors, waters, sunbeams, and skies...",
     "detailsFiltered": false,
-    "publishedAt": "2025-06-22 13:15:59Z",
-    "updatedAt": "2026-11-20 04:23:48Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2025-06-22",
+    "updatedAt": "2026-12-07",
+    "detailsFetchedAt": "2026-12-07",
+    "detailsAttemptedAt": "2026-12-07T08:30:22.326Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-07",
+    "imagesAttemptedAt": "2026-12-07T08:30:23.242Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-07"
   },
   {
     "id": "mcpedl-dreamy-vibrant-visuals",
@@ -10159,11 +10167,11 @@
     "source": "MCPEDL",
     "sourceType": "automatic",
     "createdAt": "2026-11-20",
-    "sourceUpdatedAt": "2026-11-20",
+    "sourceUpdatedAt": "2026-12-07",
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1777/658/mcpedl-png.png",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1777/658/mcpedl-png.png",
-      "https://cdn.mcpedl.com/web/content/logo.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://r2.mcpedl.com/submissions/116828/113/picsart250319230637040_1-520x245.png",
       "https://r2.mcpedl.com/submissions/121174/129/picsart250424065328527_1-520x245.png",
       "https://r2.mcpedl.com/submissions/117635/106/picsart241219061754750_1-520x245.png",
@@ -10172,12 +10180,16 @@
       "https://r2.mcpedl.com/users/1276541/1a334a02bc47b606582d2ac6bc3fb644.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
+    "imagesFetchedAt": "2026-12-07",
     "fullDescription": "This new update to the Dreamy pack is infinitely better than the previous one; you could say it now rivals the Vibrant Visuals packs on the Marketplace",
     "detailsFiltered": false,
-    "publishedAt": "2025-08-21 12:20:00Z",
-    "updatedAt": "2026-11-20 04:17:48Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2025-08-21",
+    "updatedAt": "2026-12-07",
+    "detailsFetchedAt": "2026-12-07",
+    "detailsAttemptedAt": "2026-12-07T08:30:22.489Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-07",
+    "imagesAttemptedAt": "2026-12-07T08:30:23.242Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-07"
   },
   {
     "id": "mcpedl-trailer-visuals",
