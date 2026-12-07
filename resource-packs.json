@@ -2753,9 +2753,9 @@
     "thumbnailUrl": "https://media.forgecdn.net/attachments/1571/89/s-v-0-0-4-beta-_20260201_183038_0000-jpg.jpg",
     "galleryImages": [
       "https://media.forgecdn.net/attachments/1571/89/s-v-0-0-4-beta-_20260201_183038_0000-jpg.jpg",
-      "https://cdn.mcpedl.com/web/content/logo.png",
-      "https://media.forgecdn.net/attachments/2257/131/v-0-0-4-beta-png.png",
+      "https://cdn.mcpedl.com/web/content/logo-xmas.png",
       "https://media.forgecdn.net/attachments/1795/217/v-0-0-4-beta-_20260715_145058_0000-jpg.jpg",
+      "https://media.forgecdn.net/attachments/2257/131/v-0-0-4-beta-png.png",
       "https://media.forgecdn.net/attachments/2073/743/1000417428-jpg.jpg",
       "https://r2.mcpedl.com/users/5082649/c454fb3bc20965fd0e5a7a403444da36.png",
       "https://r2.mcpedl.com/users/202484/27305f3921f81ee53f579a66af8ba27f.png",
@@ -2763,13 +2763,17 @@
       "https://r2.mcpedl.com/users/4632427/6d446453f792da0930be99863a624ef7.png",
       "https://cdn.mcpedl.com/web/ow_logo.png"
     ],
-    "imagesFetchedAt": "2026-11-27",
-    "sourceUpdatedAt": "2026-11-07",
+    "imagesFetchedAt": "2026-12-07",
+    "sourceUpdatedAt": "2026-12-07",
     "fullDescription": "Simple Visuals is a lightweight Minecraft Bedrock texture pack designed to enhance your game without changing its original style. This pack focuses on cleane…",
     "detailsFiltered": false,
-    "publishedAt": "2025-12-06 10:59:11Z",
-    "updatedAt": "2026-11-07 16:11:20Z",
-    "detailsFetchedAt": "2026-11-27"
+    "publishedAt": "2025-12-06",
+    "updatedAt": "2026-12-07",
+    "detailsFetchedAt": "2026-12-07",
+    "detailsAttemptedAt": "2026-12-07T17:48:11.146Z",
+    "detailsAttemptedSourceUpdatedAt": "2026-12-07",
+    "imagesAttemptedAt": "2026-12-07T17:48:12.220Z",
+    "imagesAttemptedSourceUpdatedAt": "2026-12-07"
   },
   {
     "id": "seed-103",
